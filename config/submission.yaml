@@ -1,0 +1,45 @@
+submission:
+  repo: supportiv/ordinal-emotions
+  private: true
+  license: mit
+  datasets_config: config/datasets.yaml   # path to datasets registry; filters group: emotions
+
+  metadata:
+    name: "Ordinal Emotions Intensity Dataset"
+    description: >
+      A benchmark dataset of over 1k personal narratives annotated for
+      intensity across 10 emotions dimensions (sadness, anger, anxiety,
+      depression, despair, helplessness, hopelessness, loneliness,
+      optimism, stress) on a 1–10 ordinal scale. Designed to evaluate
+      LLM ordinal prediction, calibration, and agreement with human
+      expert judgment.
+    language: en
+    task_categories:
+      - text-classification
+
+  rai:
+    data_collection: >
+      Sentences were sourced from peer-support conversations on Supportiv
+      app where users share their personal struggles. Items were selected to span
+      the full 1–10 intensity range for each emotions dimension. No
+      personally identifiable information is included.
+    annotator_demographics: >
+      Three expert annotators per emotions dimension with backgrounds in
+      clinical psychology or affective science. Annotators worked
+      independently with no cross-rater discussion.
+    known_biases: >
+      Texts are in English and reflect predominantly Western cultural
+      expression of emotions. Sentence selection targeted even coverage of
+      intensity levels.
+    intended_uses: >
+      Benchmarking ordinal emotions intensity prediction by LLMs.
+      Evaluating calibration of model output distributions against
+      expert human judgement. Studying inter-rater agreement on
+      affective ordinal scales.
+    prohibited_uses: >
+      Not intended for clinical diagnosis or risk assessment, or any application that
+      makes consequential decisions about individuals based on model
+      predictions trained on this data.
+    maintenance: >
+      Maintained by the Supportiv machine learning research team. 
+      Issues and questions can be raised via the Hugging Face dataset discussion page.

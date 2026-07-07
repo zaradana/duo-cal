@@ -1,0 +1,67 @@
+# Sampling experiment config — Claude only, N=5 samples
+# Purpose: validate that sampling-only models work with real API calls (not simulation)
+# Run with: python -m src.cli.main run --config config/sampling/experiment.yaml --dataset asap_set3
+#           python -m src.cli.main run --config config/sampling/experiment.yaml --dataset asap_set5
+
+experiment_name: sampling_validation
+
+dataset:
+  emotions_config: config/sampling/datasets.yaml
+  split_ratio: 0.5
+  seed: 42
+
+inference:
+  greedy_temperature: 0.0
+  max_new_tokens: 2
+  max_concurrency: 10
+  max_retries: 3
+  top_logprobs: 20
+  fallback_sampling:
+    temperature: 1
+    n_samples: 3   # deliberately low — validating N=5 
+  learning_modes: [zero_shot]
+
+models:
+  - name: claude-sonnet-4
+    adapter: anthropic
+    model_id: claude-sonnet-4-0
+    max_temperature: 1.0
+    # supports_logprobs defaults to false — uses sampling fallback
+
+calibration:
+  # Only the methods we care about for this experiment
+  methods: [dirichlet]
+  objectives: [sce_orcu]
+  target_types: [hard]
+  soft_nll_sigma: 1.0
+  scalar_binning_n_bins: 10
+  histogram_binning_n_bins: 10
+  l2_lambda: 0.1   
+  l1_lambda: 0.1   
+  odir_lambda: 0.1 
+  unimodal_t: 2.0
+  unimodal_lambda: 0.1 
+  rps_ce_alpha: 0.2   
+  tau_search:
+    method: grid+refine
+    grid_values: [0.25, 0.5, 0.75, 1.0, 2.5, 5.0, 7.5]
+    refine_step: 0.1
+    refine_max: 10
+
+evaluation:
+  include_greedy: true         
+  decoders: [median] 
+  performance_metrics: [mae, rmse, accuracy, within_1] 
+  confidence_metrics: [top_prob, within_1_prob, ordinal_variance, interval_width_80]
+  distribution_metrics: [rps, wasserstein_1, manhattan, ece, sce, ace, unimodality] 
+  agreement_metrics: [kappa, alpha, spearman]  
+  seed: 42
+
+sampling_robustness:
+  n_values: [5, 10] 
+  n_trials: 50                       
+  seed: 42
+  metrics: [rps, wasserstein_1, mae, rmse, accuracy, within_1, kappa, ece, sce, ace, unimodality, top_prob, within_1_prob, ordinal_variance, interval_width_80]  
+  min_viable_n_threshold: 0.95         
+  simulate_methods: [dirichlet, isotonic_regression]  
+  simulate_objectives: [sce_orcu]     

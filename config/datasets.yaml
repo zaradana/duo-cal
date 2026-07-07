@@ -1,0 +1,252 @@
+# Dataset registry. Each entry defines one evaluation dataset.
+#
+# Fields per dataset:
+#   label_min / label_max : ordinal scale bounds
+#   description           : human-readable label
+#   prompt_template       : path to the prompt file for this dataset
+#   experts               : list of expert CSV stems (e.g. [expert1, expert2])
+#   crowd_raters          : list of crowd rater CSV stems (e.g. [crowd1, crowd2])
+#   internal              : if true, excluded from --dataset all; loadable by
+#                           name only. Use for test fixtures and development data.
+#   group                 : group name for --dataset <group> (e.g. "emotions")
+#
+# Ingestion fields (for external HuggingFace datasets):
+#   source                : dataset source identifier (yelp, amazon, onestop)
+#   source_category       : Amazon product category (only valid for source: amazon)
+#   sample_size           : number of items to sample (null = use all)
+#
+# To add a new dataset: drop a folder in data/<name>/ with expert CSVs,
+# then add an entry here. Run `python -m src.cli.main reference` to create
+# reference.csv before running the pipeline.
+# For external datasets: add an entry with source/sample_size, then run
+# `python -m src.cli.main ingest --emotion <name>` to download and convert.
+
+datasets:
+  # sadness:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of sadness expressed"
+  #   prompt_template: prompts/sadness.txt
+  #   experts: [expert1, expert2]
+  #   crowd_raters: [crowd1, crowd2]
+  #   group: emotions
+  # loneliness:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of loneliness expressed"
+  #   prompt_template: prompts/loneliness.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # optimism:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of optimism expressed"
+  #   prompt_template: prompts/optimism.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # anxiety:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of anxiety expressed"
+  #   prompt_template: prompts/anxiety.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # anger:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of anger expressed"
+  #   prompt_template: prompts/anger.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # depression:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of depression expressed"
+  #   prompt_template: prompts/depression.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # despair:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of despair expressed"
+  #   prompt_template: prompts/despair.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # helplessness:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of helplessness expressed"
+  #   prompt_template: prompts/helplessness.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # hopelessness:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of hopelessness expressed"
+  #   prompt_template: prompts/hopelessness.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  # stress:
+  #   label_min: 1
+  #   label_max: 10
+  #   description: "Intensity of stress expressed"
+  #   prompt_template: prompts/stress.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   group: emotions
+  sadness_test:  # stable fixture for integration tests — do not remove
+    label_min: 1
+    label_max: 10
+    description: "Intensity of sadness expressed"
+    prompt_template: prompts/sadness.txt
+    experts: [expert1, expert2]
+    crowd_raters: [crowd1, crowd2]
+    internal: true  # excluded from --emotion all; loadable by name only
+
+  # --- External datasets (use `ingest` command to download) ---
+  # yelp: (removed — redundant with Amazon, both K=5 review star ratings)
+  #   label_min: 1
+  #   label_max: 5
+  #   source: yelp
+  amazon:
+    label_min: 1
+    label_max: 5
+    description: "Amazon review star rating (1-5)"
+    prompt_template: prompts/amazon.txt
+    experts: [expert1]
+    crowd_raters: []
+    sample_size: 250
+    source: amazon
+  onestop:
+    label_min: 1
+    label_max: 3
+    description: "OneStopEnglish reading difficulty (1=Ele, 2=Int, 3=Adv)"
+    prompt_template: prompts/onestop.txt
+    experts: [expert1]
+    crowd_raters: []
+    sample_size: 150
+    source: onestop
+
+  # --- ASAP essay scoring (8 sets, normalized to label_min=1) ---
+  asap_set1:
+    label_min: 1
+    label_max: 6
+    description: "ASAP essay scoring set 1 (1=very poor, 6=excellent)"
+    prompt_template: prompts/asap.txt
+    experts: [rater1, rater2]
+    crowd_raters: []
+    sample_size: 300
+    source: asap
+    source_path: data/asap/training_set_rel3.tsv
+    # no group — sets have different label spaces, cannot be pooled
+  # asap_set2: (dropped — same K=6 as set 1, available for rebuttal)
+  #   label_min: 1
+  #   label_max: 6
+  #   source: asap
+  #   sample_size: 300
+  asap_set3:
+    label_min: 1
+    label_max: 4
+    description: "ASAP essay scoring set 3 (1=very poor, 4=excellent)"
+    prompt_template: prompts/asap.txt
+    experts: [rater1, rater2]
+    crowd_raters: []
+    sample_size: 200
+    source: asap
+    source_path: data/asap/training_set_rel3.tsv
+    # no group — sets have different label spaces, cannot be pooled
+  # asap_set4: (dropped — same K=4 as set 3, available for rebuttal)
+  #   label_min: 1
+  #   label_max: 4
+  #   source: asap
+  #   sample_size: 200
+  asap_set5:
+    label_min: 1
+    label_max: 5
+    description: "ASAP essay scoring set 5 (1=very poor, 5=excellent)"
+    prompt_template: prompts/asap.txt
+    experts: [rater1, rater2]
+    crowd_raters: []
+    sample_size: 250
+    source: asap
+    source_path: data/asap/training_set_rel3.tsv
+    # no group — sets have different label spaces, cannot be pooled
+  # asap_set6: (dropped — same K=5 as set 5, available for rebuttal)
+  #   label_min: 1
+  #   label_max: 5
+  #   source: asap
+  #   sample_size: 250
+  # asap_set7:  # 13 categories (actual scores 1-13)
+  #   label_min: 1
+  #   label_max: 13
+  #   description: "ASAP essay scoring set 7 (1=very poor, 13=excellent)"
+  #   prompt_template: prompts/asap.txt
+  #   experts: [rater1, rater2]
+  #   crowd_raters: []
+  #   sample_size: 750
+  #   source: asap
+  #   source_path: data/asap/training_set_rel3.tsv
+  #   # no group — sets have different label spaces, cannot be pooled
+  # asap_set8:  # 26 categories (actual scores 6-31, with some gaps)
+  #   label_min: 6
+  #   label_max: 31
+  #   description: "ASAP essay scoring set 8 (6=very poor, 31=excellent)"
+  #   prompt_template: prompts/asap.txt
+  #   experts: [rater1, rater2]
+  #   crowd_raters: []
+  #   sample_size: 750
+  #   source: asap
+  #   source_path: data/asap/training_set_rel3.tsv
+    # no group — sets have different label spaces, cannot be pooled
+
+  # --- CSC (LeWiDi Conversational Sarcasm Corpus, 4-6 annotators per item) ---
+  csc:
+    label_min: 1
+    label_max: 6
+    description: "Sarcasm rating on Likert 1-6 scale (1=not sarcastic, 6=extremely sarcastic)"
+    prompt_template: prompts/csc.txt
+    experts: [rater1, rater2, rater3, rater4, rater5, rater6]  # 4-6 crowd annotators per item
+    crowd_raters: []
+    sample_size: 300
+    source: csc
+
+  # --- Paraphrase (LeWiDi, 4 annotators, Likert -5 to +5 shifted to 1-11) ---
+  paraphrase:
+    label_min: 1
+    label_max: 11
+    description: "Question pair similarity on shifted Likert scale (1=completely different, 11=exact paraphrase)"
+    prompt_template: prompts/paraphrase.txt
+    experts: [rater1, rater2, rater3, rater4]  # 4 fixed annotators
+    crowd_raters: []
+    source: paraphrase
+    # no sample_size — only 500 items total
+
+  # --- IMDB movie reviews (1-10 star ratings) ---
+  imdb:
+    label_min: 1
+    label_max: 10
+    description: "IMDb movie review star rating (1-10)"
+    prompt_template: prompts/imdb.txt
+    experts: [expert1]
+    crowd_raters: []
+    sample_size: 500
+    source: imdb
+
+  # --- Civil Comments (removed: binary annotations binned into ordinal, not truly ordinal) ---
+  # civil_comments:
+  #   label_min: 1
+  #   label_max: 5
+  #   description: "Civil comments toxicity severity (1=non-toxic, 5=highly toxic)"
+  #   prompt_template: prompts/civil_comments.txt
+  #   experts: [expert1]
+  #   crowd_raters: []
+  #   sample_size: 250
+  #   source: civil_comments

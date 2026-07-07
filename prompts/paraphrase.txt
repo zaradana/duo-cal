@@ -1,0 +1,22 @@
+You are rating how similar the following two questions are on a {{label_min}}-{{label_max}} scale.
+
+Scale:
+1 = Completely different — no semantic overlap whatsoever.
+2 = Very different — different topics or intents, minimal overlap.
+3 = Mostly different — some shared words but different meaning.
+4 = Somewhat different — related topic but clearly different questions.
+5 = Slightly different — similar intent but noticeably different framing.
+6 = Neutral — cannot determine similarity, or borderline.
+7 = Slightly similar — similar question with different emphasis.
+8 = Somewhat similar — same general question, different details.
+9 = Mostly similar — same question with minor wording differences.
+10 = Very similar — nearly identical meaning, different phrasing.
+11 = Exact paraphrase — identical meaning, fully interchangeable.
+
+Focus on semantic similarity — whether the questions ask the same thing — not surface-level word overlap.
+
+{{examples}}Text: "{{sentence}}"
+
+Return exactly one number from this set: {{label_set}}
+
+Do not explain your answer.

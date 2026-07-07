@@ -1,0 +1,4973 @@
+[
+  {
+    "item_id": "item_0001",
+    "emotion": "amazon",
+    "sentence": "They were fine except that they died my tins purple",
+    "raw_themes": [
+      "product defect",
+      "dye transfer",
+      "laundry issue"
+    ]
+  },
+  {
+    "item_id": "item_0002",
+    "emotion": "amazon",
+    "sentence": "Arrived broken! Wanted to return it but the return was never processed the seller!",
+    "raw_themes": [
+      "broken item",
+      "return issue",
+      "seller problem"
+    ]
+  },
+  {
+    "item_id": "item_0003",
+    "emotion": "amazon",
+    "sentence": "I previously tried to give this product 3 stars because they kept falling out of my ears, but now they are giving me even more serious issues. Sometimes when I wear them, they literally will start shocking my ears, like when you touch something and get a shock because of static electricity. When this happens, they continuously shock my ears while I wear them and it kind of hurts, and also somehow they will turn the volume all the way up without me pressing any of the volume buttons on the ear phones or my phone. It's so weird. So I'll be walking around getting my ears shocked, and having to constantly turn the volume back down. I'm honestly a little afraid that they will explode or something... I don't know wtf is wrong with them. They don't do it all the time, but maybe 30% of the time I use these earphones I have this issue. Don't buy them.",
+    "raw_themes": [
+      "product issues",
+      "earphones",
+      "electric shock"
+    ]
+  },
+  {
+    "item_id": "item_0004",
+    "emotion": "amazon",
+    "sentence": "Worked for ten seconds",
+    "raw_themes": [
+      "brief success",
+      "short duration",
+      "limited functionality"
+    ]
+  },
+  {
+    "item_id": "item_0005",
+    "emotion": "amazon",
+    "sentence": "I'm not sure what is going on with these but this is the second one I've ordered and the powder has been a complete rock inside. It's totally unusable. Also this is supposed to be a replacement of one that was just delivered on sunday and it WAS THE SAME WAY!!! I'm not sure if these are coming directly from isagenix or Amazon is storing these in their warehouse...either way they are being improperly stored if the powder is turning into \"concrete\".",
+    "raw_themes": [
+      "product quality",
+      "damaged goods",
+      "improper storage"
+    ]
+  },
+  {
+    "item_id": "item_0006",
+    "emotion": "amazon",
+    "sentence": "This broke on me halfway through my trip. The silver prong part just screwed itself off. -_- thankfully most places now offer adapters...",
+    "raw_themes": [
+      "travel",
+      "product failure",
+      "adapters"
+    ]
+  },
+  {
+    "item_id": "item_0007",
+    "emotion": "amazon",
+    "sentence": "Two armchair covers that should have been same dimensions They were not!",
+    "raw_themes": [
+      "product discrepancy",
+      "quality control",
+      "customer complaint"
+    ]
+  },
+  {
+    "item_id": "item_0008",
+    "emotion": "amazon",
+    "sentence": "I am not terribly happy with the sharpener! It is OK but I have had better results over the past 25 years with a Norton tripple stone set. As a butcher I need SHARP knives and this sharpener just is not delivering the quality edge I have been able to get in the past. I watched all of the available videos before I ordered the sharpening system, when it arrived I read the manual a couple of times while looking at the system and then I watched all of the videos again as I set the sharpening system up. When I put my first knife on it I had a video playing so I could listen to it as I was going through the motions. I attempted to sharpen 6 Victorinox knives that are HC stainless and one carbon knife the carbon knife stained the stone so bad it no longer looks white it is red. I DID put dish soap in the lube water to make clean ip easier but it sis not help, even soaking the stone did not help. The entire ONE HUNDRED AND SIXTY FIVE DOLLAR system is sitting in a drawer right now and will likely never be used again. The money would have been better spent on a set of Norton Tri Hone Stones and holder!",
+    "raw_themes": [
+      "product dissatisfaction",
+      "knife sharpening",
+      "product comparison"
+    ]
+  },
+  {
+    "item_id": "item_0009",
+    "emotion": "amazon",
+    "sentence": "My phone just arrived today, all I want to say: JUST DON'T TRUST THOSE 5 STAR REVIEWS!!! JUST DON'T TRUST THOSE 5 STAR REVIEWS!!! JUST DON'T TRUST THOSE 5 STAR REVIEWS!!! NOT WORTHY!!!",
+    "raw_themes": [
+      "product review",
+      "customer dissatisfaction",
+      "misleading reviews"
+    ]
+  },
+  {
+    "item_id": "item_0010",
+    "emotion": "amazon",
+    "sentence": "Not even 4 months of use and the sound cuts in and out. It doesn't go silent, the sound gets flat and quiet. This goes in and out constantly. Changed optic cord, powered off and on, etc. nothing has worked. Looking into replacing this.",
+    "raw_themes": [
+      "audio issues",
+      "device malfunction",
+      "troubleshooting"
+    ]
+  },
+  {
+    "item_id": "item_0011",
+    "emotion": "amazon",
+    "sentence": "It did not come as pictured.",
+    "raw_themes": [
+      "misleading product image",
+      "product misrepresentation"
+    ]
+  },
+  {
+    "item_id": "item_0012",
+    "emotion": "amazon",
+    "sentence": "Didn\u2019t work for my 16 months old baby. He still sucks his thumb even if I just put a few coats on his nail. Sad.",
+    "raw_themes": [
+      "child development",
+      "parenting",
+      "habits"
+    ]
+  },
+  {
+    "item_id": "item_0013",
+    "emotion": "amazon",
+    "sentence": "Disappointed with the poor quality control this product has.",
+    "raw_themes": [
+      "product quality",
+      "quality control",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0014",
+    "emotion": "amazon",
+    "sentence": "I was pleased with the look of these upon arrival but one of the glasses cracked after one use. Very disappointed and would not recommend.",
+    "raw_themes": [
+      "product quality",
+      "disappointment",
+      "product recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0015",
+    "emotion": "amazon",
+    "sentence": "Picks up signal from other apartments.",
+    "raw_themes": [
+      "signal interference",
+      "apartment living",
+      "device performance"
+    ]
+  },
+  {
+    "item_id": "item_0016",
+    "emotion": "amazon",
+    "sentence": "Not comfortable. Notice ridges in front of seat -- they do not make for a pleasant ride. We returned it.",
+    "raw_themes": [
+      "product discomfort",
+      "design defect",
+      "product return"
+    ]
+  },
+  {
+    "item_id": "item_0017",
+    "emotion": "amazon",
+    "sentence": "purchased this to dye, and specifically looked for 100% cotton. After dying, I learned that this is not 100% cotton as advertised.",
+    "raw_themes": [
+      "product misrepresentation",
+      "dyeing",
+      "cotton"
+    ]
+  },
+  {
+    "item_id": "item_0018",
+    "emotion": "amazon",
+    "sentence": "It is A big pain to put together. still behind the couch.",
+    "raw_themes": [
+      "product assembly",
+      "product storage"
+    ]
+  },
+  {
+    "item_id": "item_0019",
+    "emotion": "amazon",
+    "sentence": "I have tried many detergents for my running gear and this is by far the worst. In an attempt to try and find a different, and better, detergent I decided to give this brand a try. After two long cycle washes with more than the recommended amount of detergent my running clothes smelled as if they had not been washed at all. Significantly inferior to other brands I have used.",
+    "raw_themes": [
+      "detergent review",
+      "laundry",
+      "running gear"
+    ]
+  },
+  {
+    "item_id": "item_0020",
+    "emotion": "amazon",
+    "sentence": "The wood is very light nothing like the picture",
+    "raw_themes": [
+      "product discrepancy",
+      "misleading representation",
+      "product appearance"
+    ]
+  },
+  {
+    "item_id": "item_0021",
+    "emotion": "amazon",
+    "sentence": "Product came and would not turn on. Called support, they were good but no help, send another . Had to throw out 25 cups of uncooked rice. We will see.",
+    "raw_themes": [
+      "defective product",
+      "customer support",
+      "food waste"
+    ]
+  },
+  {
+    "item_id": "item_0022",
+    "emotion": "amazon",
+    "sentence": "No matter the setting it wont turn on as it should. Even if you simply turn it to the \"on\" position, half the time it wont even do that. New batteries, set up per instructions. I wont ever trust it to do its thing while I am away.",
+    "raw_themes": [
+      "device malfunction",
+      "unreliable device",
+      "user frustration"
+    ]
+  },
+  {
+    "item_id": "item_0023",
+    "emotion": "amazon",
+    "sentence": "I also wanted to order and leave a review. But the stuff didn't arrive and I can't do anything about it. I would like to write a full review. However, it ended up being lost during delivery.",
+    "raw_themes": [
+      "lost package",
+      "unable to review",
+      "delivery issue"
+    ]
+  },
+  {
+    "item_id": "item_0024",
+    "emotion": "amazon",
+    "sentence": "The blanket never showed up. I\u2019m very disappointed with this company.",
+    "raw_themes": [
+      "shipping issue",
+      "customer dissatisfaction",
+      "missing order"
+    ]
+  },
+  {
+    "item_id": "item_0025",
+    "emotion": "amazon",
+    "sentence": "Purchased this for my daughter to use, we ordered the UV light as well and expecting the top coat but that did not arrive. Used the silver and blue colors separately and both colors caused burning on my daughter's nails. We immediately removed her hand from the UV light and returning the polish for a refund. The Silver Polish was very thick and smoked when we put it under the UV light and the blue started smoking. Definitely would NOT recommend this NOR buy it again!! Needs to be removed from Amazon!!",
+    "raw_themes": [
+      "product complaint",
+      "allergic reaction",
+      "product defect"
+    ]
+  },
+  {
+    "item_id": "item_0026",
+    "emotion": "amazon",
+    "sentence": "Stick these in your glove and your palm comes out covered with soot, or whatever it is. It does not come clean easily. Now the insides of my gloves are saturated with the soot. Who would make a product like this and say it is good to go?",
+    "raw_themes": [
+      "product quality",
+      "disappointment",
+      "stains"
+    ]
+  },
+  {
+    "item_id": "item_0027",
+    "emotion": "amazon",
+    "sentence": "So disappointed. I have had Samsung products for years but not only where all the directions in Spanish only, the darn thing won't charge! I can't even turn it on. I went on line to trouble shoot and apparently this is common but at least most people can get some sort of activity. Mine is just dead. Please save your money. I wish I had.",
+    "raw_themes": [
+      "product complaint",
+      "device malfunction",
+      "poor user experience"
+    ]
+  },
+  {
+    "item_id": "item_0028",
+    "emotion": "amazon",
+    "sentence": "Received and plugged into my laptop. Mouse would scroll and move across the screen but neither button worked. No troubleshooting information provided. Returned.",
+    "raw_themes": [
+      "faulty product",
+      "lack of instructions",
+      "product return"
+    ]
+  },
+  {
+    "item_id": "item_0029",
+    "emotion": "amazon",
+    "sentence": "These run extremely small and have very cheap elastic stay away",
+    "raw_themes": [
+      "product review",
+      "negative feedback",
+      "sizing issue",
+      "quality issue"
+    ]
+  },
+  {
+    "item_id": "item_0030",
+    "emotion": "amazon",
+    "sentence": "These are very poor quality would NOT RECOMMEND. AND NON-RETURNABLE",
+    "raw_themes": [
+      "poor quality",
+      "non-returnable",
+      "negative recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0031",
+    "emotion": "amazon",
+    "sentence": "I ordered the black Milanese band and it isn't fitting on my ticwatch Express (e).",
+    "raw_themes": [
+      "product compatibility",
+      "smartwatch accessory",
+      "fitting issue"
+    ]
+  },
+  {
+    "item_id": "item_0032",
+    "emotion": "amazon",
+    "sentence": "I didn\u2019t receive the purchase. In some place was lost.",
+    "raw_themes": [
+      "lost purchase",
+      "missing item",
+      "delivery issue"
+    ]
+  },
+  {
+    "item_id": "item_0033",
+    "emotion": "amazon",
+    "sentence": "I have liked other sleepers in different patterns but these particular ones have a massive horrible zipper that makes them unusable.",
+    "raw_themes": [
+      "product complaint",
+      "zipper issue",
+      "unusable product"
+    ]
+  },
+  {
+    "item_id": "item_0034",
+    "emotion": "amazon",
+    "sentence": "Received on time but it doesn\u2019t work at all. I tried multiple times and made sure everything was pushed all the way in but it would not work.",
+    "raw_themes": [
+      "defective product",
+      "troubleshooting",
+      "product failure"
+    ]
+  },
+  {
+    "item_id": "item_0035",
+    "emotion": "amazon",
+    "sentence": "I went to assemble the only part needed to make it \u201cstand\u201d, the pegs, and the base immediately fell apart. I tried the next board (there are 2) & was super gentle: fell apart & isn\u2019t worth your $20.",
+    "raw_themes": [
+      "product quality",
+      "assembly issues",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0036",
+    "emotion": "amazon",
+    "sentence": "I don\u2019t think this does what it say . no improvement after my religious use. it\u2019s nothing really something more than a moisturizer. And it\u2019s way overpriced! Sorry",
+    "raw_themes": [
+      "product review",
+      "disappointment",
+      "overpriced"
+    ]
+  },
+  {
+    "item_id": "item_0037",
+    "emotion": "amazon",
+    "sentence": "Definitely not self closing, and they were glossy black instead of flat black. The two things there were supposed to be, and they weren\u2019t.",
+    "raw_themes": [
+      "product discrepancy",
+      "unmet expectations",
+      "material quality"
+    ]
+  },
+  {
+    "item_id": "item_0038",
+    "emotion": "amazon",
+    "sentence": "Not we were looking for",
+    "raw_themes": [
+      "disappointment",
+      "unmet expectations"
+    ]
+  },
+  {
+    "item_id": "item_0039",
+    "emotion": "amazon",
+    "sentence": "returned. very cheap looking.",
+    "raw_themes": [
+      "product quality",
+      "return experience"
+    ]
+  },
+  {
+    "item_id": "item_0040",
+    "emotion": "amazon",
+    "sentence": "After receiving this item, I selected English as the language, and then plugged it in to charge overnight. When I came back in the morning, it was in Chinese - And now I can't get it back to English. Any suggestions? I'll revise my review if someone out there can help me...",
+    "raw_themes": [
+      "language settings",
+      "device malfunction",
+      "customer support"
+    ]
+  },
+  {
+    "item_id": "item_0041",
+    "emotion": "amazon",
+    "sentence": "B I do not recommend it. The quality is bad",
+    "raw_themes": [
+      "product review",
+      "negative feedback",
+      "quality issues"
+    ]
+  },
+  {
+    "item_id": "item_0042",
+    "emotion": "amazon",
+    "sentence": "Looks good but they are so restrictive when open they will cause a no fuel problem. has happened on 2 mowers and a small tractor till i figured out it was these.",
+    "raw_themes": [
+      "fuel delivery",
+      "engine problems",
+      "restrictive design"
+    ]
+  },
+  {
+    "item_id": "item_0043",
+    "emotion": "amazon",
+    "sentence": "I ordered this product 5 weeks ago, and it still has yet to arrive.",
+    "raw_themes": [
+      "shipping delay",
+      "order fulfillment",
+      "customer complaint"
+    ]
+  },
+  {
+    "item_id": "item_0044",
+    "emotion": "amazon",
+    "sentence": "Product was shipped with no care box damage. Product was shipped with no bubble wrap or anything to protect my item. Very unsatisfied with handling of my product that I purchased.....",
+    "raw_themes": [
+      "shipping damage",
+      "poor packaging",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0045",
+    "emotion": "amazon",
+    "sentence": "Very flimsy and cheap looking. I got another case instead because one drop in this case and my phone would be shattered. But I suppose it is what you should expect from the price.",
+    "raw_themes": [
+      "product review",
+      "phone case",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0046",
+    "emotion": "amazon",
+    "sentence": "Completely useless. I have another trap made of different materials that works very effectively. These have caught none at all. I suspect the bees are far less interested in the pine these are made of than in the other wood around.",
+    "raw_themes": [
+      "product review",
+      "product effectiveness",
+      "material quality"
+    ]
+  },
+  {
+    "item_id": "item_0047",
+    "emotion": "amazon",
+    "sentence": "Light flickers when the wire is being touched or tapped.",
+    "raw_themes": [
+      "electrical issue",
+      "flickering light",
+      "loose connection"
+    ]
+  },
+  {
+    "item_id": "item_0048",
+    "emotion": "amazon",
+    "sentence": "The box did not include the game. Help!",
+    "raw_themes": [
+      "missing item",
+      "customer support",
+      "product issue"
+    ]
+  },
+  {
+    "item_id": "item_0049",
+    "emotion": "amazon",
+    "sentence": "Aren't much bigger than a golf ball so they don't hold a lot of water. Didn't work as well as I thought they would.",
+    "raw_themes": [
+      "product review",
+      "product size",
+      "product effectiveness"
+    ]
+  },
+  {
+    "item_id": "item_0050",
+    "emotion": "amazon",
+    "sentence": "didnt work at all slide all over very uncomfortable...",
+    "raw_themes": [
+      "product feedback",
+      "discomfort",
+      "poor quality"
+    ]
+  },
+  {
+    "item_id": "item_0051",
+    "emotion": "amazon",
+    "sentence": "Dogs wouldn\u2019t touch these and my dogs eat EVERYTHING. VERY disappointing as I have bought a lot of products from BBS.",
+    "raw_themes": [
+      "pet food",
+      "product quality",
+      "customer disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0052",
+    "emotion": "amazon",
+    "sentence": "I purchased three of these towel warmers a year ago. Two of them are no longer working.",
+    "raw_themes": [
+      "product issues",
+      "device failure",
+      "warranty claim"
+    ]
+  },
+  {
+    "item_id": "item_0053",
+    "emotion": "amazon",
+    "sentence": "This is a soft flexible tubing made to extend misting systems. As presented it seemed to be a product that creates a mist. It does not.",
+    "raw_themes": [
+      "product review",
+      "misting systems",
+      "product misrepresentation"
+    ]
+  },
+  {
+    "item_id": "item_0054",
+    "emotion": "amazon",
+    "sentence": "Really poor product quality.. Adhesion / suction power does not hold even without the phone, let alone with the phone.. too cumbersome to handle.. bad purchase..",
+    "raw_themes": [
+      "poor product quality",
+      "adhesion/suction issues",
+      "cumbersome to handle"
+    ]
+  },
+  {
+    "item_id": "item_0055",
+    "emotion": "amazon",
+    "sentence": "Have not received my order",
+    "raw_themes": [
+      "order status",
+      "delivery issue"
+    ]
+  },
+  {
+    "item_id": "item_0056",
+    "emotion": "amazon",
+    "sentence": "the picture quality was so bad and about a 1/2 second behind the dialog no matter how many times i tried to restart it. i even switched browsers thinking maybe that would help.",
+    "raw_themes": [
+      "video quality",
+      "audio sync",
+      "troubleshooting"
+    ]
+  },
+  {
+    "item_id": "item_0057",
+    "emotion": "amazon",
+    "sentence": "The aluminum foil is very thin",
+    "raw_themes": [
+      "material quality",
+      "product description",
+      "physical properties"
+    ]
+  },
+  {
+    "item_id": "item_0058",
+    "emotion": "amazon",
+    "sentence": "I wish i would have known it was a used CD",
+    "raw_themes": [
+      "used product",
+      "product condition",
+      "buyer's remorse"
+    ]
+  },
+  {
+    "item_id": "item_0059",
+    "emotion": "amazon",
+    "sentence": "I bought this to apply sound damping material to my car doors. I made it through half a door before it fell apart.",
+    "raw_themes": [
+      "product failure",
+      "car maintenance",
+      "sound damping"
+    ]
+  },
+  {
+    "item_id": "item_0060",
+    "emotion": "amazon",
+    "sentence": "Did not like at all. Very dissapointed with product.",
+    "raw_themes": [
+      "product review",
+      "negative feedback",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0061",
+    "emotion": "amazon",
+    "sentence": "Three of the glasses were broken. Packing was terrible. I wouldn't recommend this item.",
+    "raw_themes": [
+      "broken items",
+      "poor packaging",
+      "negative recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0062",
+    "emotion": "amazon",
+    "sentence": "Looks like one from the dollar store. The bottles were empty. I think I received a defect one.",
+    "raw_themes": [
+      "product defect",
+      "empty packaging",
+      "dollar store"
+    ]
+  },
+  {
+    "item_id": "item_0063",
+    "emotion": "amazon",
+    "sentence": "Broke while trying to change sheets :/",
+    "raw_themes": [
+      "product breakage",
+      "household chores",
+      "accidental damage"
+    ]
+  },
+  {
+    "item_id": "item_0064",
+    "emotion": "amazon",
+    "sentence": "These do not work. One just stopped after a few days and another started to leak through the battery area. I have used other similar products with no problem these are inferior.",
+    "raw_themes": [
+      "product failure",
+      "poor quality",
+      "dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0065",
+    "emotion": "amazon",
+    "sentence": "What did it to use for an aide for my macular degeneration condition. Absolutely worthless!!!",
+    "raw_themes": [
+      "macular degeneration",
+      "medical devices",
+      "product dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0066",
+    "emotion": "amazon",
+    "sentence": "I have purchased these before with no issue. The packages I received today look as though they have been in the shelf for a long time and melted at one point. Some chips are light in color as if freezer burned or melted from heat exposure. Very disappointed",
+    "raw_themes": [
+      "product quality",
+      "shipping damage",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0067",
+    "emotion": "amazon",
+    "sentence": "charged it and it would not work",
+    "raw_themes": [
+      "device malfunction",
+      "charging issue"
+    ]
+  },
+  {
+    "item_id": "item_0068",
+    "emotion": "amazon",
+    "sentence": "This is the second bottle I've ordered in 3 days and both bottles I've received have arrived leaking. The second bottle is worse than the first. The caps are not on tight causing the frankincense to leak out all over the bottle and onto the kraft paper that the box is wrapped in. Before i got the box open that Amazon shipped the items in i could smell it. Not happy as this is now twice. Im afraid to order again",
+    "raw_themes": [
+      "leaking product",
+      "packaging issue",
+      "repeat problem"
+    ]
+  },
+  {
+    "item_id": "item_0069",
+    "emotion": "amazon",
+    "sentence": "Did not receive a black clip as the product and packaging advertises.",
+    "raw_themes": [
+      "missing parts",
+      "product discrepancy",
+      "packaging error"
+    ]
+  },
+  {
+    "item_id": "item_0070",
+    "emotion": "amazon",
+    "sentence": "When we first got this monitor it seemed to work well. After about 6 weeks of using it the screen became very dark and it is now impossible at night to see anything!",
+    "raw_themes": [
+      "product complaint",
+      "monitor issue",
+      "display problem"
+    ]
+  },
+  {
+    "item_id": "item_0071",
+    "emotion": "amazon",
+    "sentence": "With shipping and tax ,this cost me almost $30, for the most awful muffin I've ever had in my life... incredibly salty (despite no added salt to the mix), bitter, mushy texture.",
+    "raw_themes": [
+      "product complaint",
+      "food quality",
+      "negative experience"
+    ]
+  },
+  {
+    "item_id": "item_0072",
+    "emotion": "amazon",
+    "sentence": "I bought six of these bulbs. One bulb burnt out the instant I turned on the switch. Two more burnt out in two weeks, and another one burnt out after another week. Maybe it's just a bad batch.",
+    "raw_themes": [
+      "product failure",
+      "defective products",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0073",
+    "emotion": "amazon",
+    "sentence": "I receive the printer cartridges, installed them and printed out four photos. And then I got an alert that two of the three cartridges were low on ink. What a waste of money. Won\u2019t buy from you again.",
+    "raw_themes": [
+      "printer issues",
+      "low ink alert",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0074",
+    "emotion": "amazon",
+    "sentence": "It cost as much as crutches and lasted me less than a month.. not strong material",
+    "raw_themes": [
+      "product quality",
+      "durability",
+      "cost"
+    ]
+  },
+  {
+    "item_id": "item_0075",
+    "emotion": "amazon",
+    "sentence": "I ordered a medium but when I received the item the sweater was to small to fit my Yorkie so I returned it then ordered a large it was still to small to fit my Yorkie it was also very cheaply made in China.",
+    "raw_themes": [
+      "sizing",
+      "returns",
+      "quality"
+    ]
+  },
+  {
+    "item_id": "item_0076",
+    "emotion": "amazon",
+    "sentence": "remote holds a charge but the collar needs recharged every 2 days. Have had it 4 months and the collar is now broken where the transmitter and collar come together. Company doesn't want to replace or I even asked about a replacement part to see if it can be fixed. Will just buy another brand. Don't waste your money.",
+    "raw_themes": [
+      "product quality",
+      "customer service",
+      "product defect"
+    ]
+  },
+  {
+    "item_id": "item_0077",
+    "emotion": "amazon",
+    "sentence": "I bought this product 10 months ago and last night the gasket on the water tank failed and I woke up to a kitchen covered in water. It seems that the Capresso coffee makers (which I have bought for years) have become less reliable.",
+    "raw_themes": [
+      "product failure",
+      "brand reliability",
+      "water damage"
+    ]
+  },
+  {
+    "item_id": "item_0078",
+    "emotion": "amazon",
+    "sentence": "These bars have the same texture was quest bars, however they do not taste good. I tried 6 flavors and will never buy again.",
+    "raw_themes": [
+      "product review",
+      "negative feedback",
+      "food texture"
+    ]
+  },
+  {
+    "item_id": "item_0079",
+    "emotion": "amazon",
+    "sentence": "Never arrived dont waste your time. I ordered it for a photo shoot seller didnt reply to my msg and my baby was left with out his crown i was.",
+    "raw_themes": [
+      "shipping issues",
+      "poor customer service",
+      "missed event"
+    ]
+  },
+  {
+    "item_id": "item_0080",
+    "emotion": "amazon",
+    "sentence": "Bought this SOLELY for LS manifold bolts. 8mm bolt. 8mm tool doesnt grab. Use the Mac version. Works. Get what you pay for. Simple as that",
+    "raw_themes": [
+      "tool quality",
+      "product review",
+      "automotive repair"
+    ]
+  },
+  {
+    "item_id": "item_0081",
+    "emotion": "amazon",
+    "sentence": "Just purchased and wanted these sheets. Put them on a pillow to discover a giant hole in the first pillow case I put on. So disappointed.",
+    "raw_themes": [
+      "product defect",
+      "disappointment",
+      "new purchase"
+    ]
+  },
+  {
+    "item_id": "item_0082",
+    "emotion": "amazon",
+    "sentence": "Out of the pair of earphones, one pair was defective from the time of opening the package. Only the right side worked. The other pair worked for a couple of weeks before the cover sleeve came apart at the point where it hooks up to the phone. Bad quality. Looks good but does not work well. It is too late for a return unfortunately. I waited too long to open the package and use it, and now it's beyond the return window.",
+    "raw_themes": [
+      "defective product",
+      "poor quality",
+      "missed return window"
+    ]
+  },
+  {
+    "item_id": "item_0083",
+    "emotion": "amazon",
+    "sentence": "Its garbage...Nothing what it shows.. if I can return it I would but now I have to look for something else... :(...",
+    "raw_themes": [
+      "product dissatisfaction",
+      "return issues",
+      "negative experience"
+    ]
+  },
+  {
+    "item_id": "item_0084",
+    "emotion": "amazon",
+    "sentence": "I dont like it.. the cheap is expensive. Dont buy. No funciona",
+    "raw_themes": [
+      "negative review",
+      "poor quality",
+      "bad value"
+    ]
+  },
+  {
+    "item_id": "item_0085",
+    "emotion": "amazon",
+    "sentence": "The flashlight was great for a week... that was all it worked, and it was not the batteries. Amazon gave me a credit and I have since order another brand so I will try it again.",
+    "raw_themes": [
+      "product failure",
+      "customer service",
+      "brand change"
+    ]
+  },
+  {
+    "item_id": "item_0086",
+    "emotion": "amazon",
+    "sentence": "I literally didn\u2019t even get to wear these for one day.... mid day one dropped and broke.",
+    "raw_themes": [
+      "product quality",
+      "breakage",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0087",
+    "emotion": "amazon",
+    "sentence": "Was never delivered!!! And no refund ! Robbed of my money ! Don\u2019t buy",
+    "raw_themes": [
+      "delivery issue",
+      "refund dispute",
+      "negative recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0088",
+    "emotion": "amazon",
+    "sentence": "I've never written a product review before but want to warn people against these. Very stiff cheap cable, as other reviewers have mentioned - feels like it's 10-year old plastic. After less than a month the clear casing started turning green and cracking, with the wire splitting out in numerous locations. This may be a knockoff or perhaps shure quality has seriously declined but I've had many cables of various quality levels and never had one break down this quickly.",
+    "raw_themes": [
+      "product warning",
+      "poor quality",
+      "cable failure"
+    ]
+  },
+  {
+    "item_id": "item_0089",
+    "emotion": "amazon",
+    "sentence": "I am very unhappy with these socks. They are so small and tight -- and it was very, very difficult to put them on. They felt too tight once they were on -- and they did not stretch out. When I washed them in cold water, they shrank even more. I can't wear these and I would like a refund...please. David Peck",
+    "raw_themes": [
+      "product complaint",
+      "sizing issue",
+      "request for refund"
+    ]
+  },
+  {
+    "item_id": "item_0090",
+    "emotion": "amazon",
+    "sentence": "Paid for next day and it never came I still dont have it I will never order from them again they also gave me a tracking number that didn't work",
+    "raw_themes": [
+      "shipping issues",
+      "negative experience",
+      "tracking problems"
+    ]
+  },
+  {
+    "item_id": "item_0091",
+    "emotion": "amazon",
+    "sentence": "Not compatible with IOS - waste of money and the return window is closed",
+    "raw_themes": [
+      "iOS compatibility",
+      "product dissatisfaction",
+      "return policy"
+    ]
+  },
+  {
+    "item_id": "item_0092",
+    "emotion": "amazon",
+    "sentence": "Stopped working 3 months later. Wiring is not protected from corrosion and disconnected. Don\u2019t buy and waste your money. Made very poor!",
+    "raw_themes": [
+      "product failure",
+      "poor quality",
+      "corrosion"
+    ]
+  },
+  {
+    "item_id": "item_0093",
+    "emotion": "amazon",
+    "sentence": "Bought the X-Large Nylabone for my daughter's 1 year old Rottweiler. The pup loved the bone ... for about 1 hour. In that hour, she started tearing the green rubber off of the shank. There was a smooth metal tube under the rubber. I had to take the bone away to prevent her from swallowing the green rubber pieces or breaking her teeth on the metal tube. Does the dog love it, Yes. Is it durable, NO. Is it dangerous, Possibly; if she swallows the rubber or breaks her teeth on the metal tube. Not something you can leave with the dog and walk away.",
+    "raw_themes": [
+      "pet products",
+      "product safety",
+      "dog toys"
+    ]
+  },
+  {
+    "item_id": "item_0094",
+    "emotion": "amazon",
+    "sentence": "This is a No for me. The material felt like a rough, thick sheet. Not what I had expected based off other reviews. I wanted this to work - but it didn't for me.",
+    "raw_themes": [
+      "material quality",
+      "unmet expectations",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0095",
+    "emotion": "amazon",
+    "sentence": "support couldnt help me get product working... product came with NO DIRECTIONS... Wacom is incapable of helping get their product working. suport staff is hard to understand, and incapable of understanding their consumers needs.... I am returning with glee that they are nnot going to get MY money..... do your self a favor and chose ANY other pad...",
+    "raw_themes": [
+      "product issues",
+      "poor customer support",
+      "negative experience"
+    ]
+  },
+  {
+    "item_id": "item_0096",
+    "emotion": "amazon",
+    "sentence": "This product was destroyed in shipping and the seller doesn\u2019t take returns. I\u2019ll never buy this product again. Terribly disappointed",
+    "raw_themes": [
+      "damaged product",
+      "no returns",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0097",
+    "emotion": "amazon",
+    "sentence": "Had to return unit and pay for shipping. Got a refund but after paying for shipping my refund was a bbn out 2 bucks.",
+    "raw_themes": [
+      "product return",
+      "shipping cost",
+      "partial refund"
+    ]
+  },
+  {
+    "item_id": "item_0098",
+    "emotion": "amazon",
+    "sentence": "This compressor no good the ac clutch shorted and seized the compressor",
+    "raw_themes": [
+      "AC compressor",
+      "clutch failure",
+      "mechanical issue"
+    ]
+  },
+  {
+    "item_id": "item_0099",
+    "emotion": "amazon",
+    "sentence": "When I opened the bag the product smelled of chemical. Which isn't very surprising. Thought I just may have to wash it. I held it up and the fabric was awful. Itchy feeling and very heavy. I tried it on anyway once again I thought after wash this may change. Well it felt heavy on and it has no shape. This is not breathable fabric at all. So I did not wash it repackaged it and sent it back. I bought it to hang around the water park or beach with the kids as a cover up. Nope",
+    "raw_themes": [
+      "product quality",
+      "fabric issues",
+      "return experience"
+    ]
+  },
+  {
+    "item_id": "item_0100",
+    "emotion": "amazon",
+    "sentence": "Feels cheap, looks cheap, was not what I expected from the description. Had to return it.",
+    "raw_themes": [
+      "product quality",
+      "customer dissatisfaction",
+      "product return"
+    ]
+  },
+  {
+    "item_id": "item_0101",
+    "emotion": "amazon",
+    "sentence": "Unlike all my other chrome powders, this started to come off my nails on the same day it was applied. No other powders disappear so quickly.",
+    "raw_themes": [
+      "product defect",
+      "chrome powder",
+      "poor durability"
+    ]
+  },
+  {
+    "item_id": "item_0102",
+    "emotion": "amazon",
+    "sentence": "Fit well and looks good, but shrunk by a good 5-6 inches in length after just 2 washings.",
+    "raw_themes": [
+      "product review",
+      "clothing shrinkage",
+      "laundry issues"
+    ]
+  },
+  {
+    "item_id": "item_0103",
+    "emotion": "amazon",
+    "sentence": "very stiff, still can't shape it well",
+    "raw_themes": [
+      "stiffness",
+      "shaping difficulty"
+    ]
+  },
+  {
+    "item_id": "item_0104",
+    "emotion": "amazon",
+    "sentence": "So I give a quick twist to them a bit to loosen cubes to pop out. Broke one in half within two weeks. Cracked another a week later. It broke in half tonight. Look, I get it\u2019s plastic. But if it can\u2019t handle a quick twist (and I mean a quick, short duration twist. I am not trying to wring the thing out). Durability is horrible.",
+    "raw_themes": [
+      "product durability",
+      "plastic quality",
+      "product defects"
+    ]
+  },
+  {
+    "item_id": "item_0105",
+    "emotion": "amazon",
+    "sentence": "Product arrived on time, looked great. But the zipper almost immediately broke. Returned with refund",
+    "raw_themes": [
+      "broken product",
+      "product return",
+      "refund"
+    ]
+  },
+  {
+    "item_id": "item_0106",
+    "emotion": "amazon",
+    "sentence": "Didn't do anything for my hair or nails. I really think the positive reviews are from people that just have naturally fast growing hair. Save your money.",
+    "raw_themes": [
+      "ineffective product",
+      "product review",
+      "beauty supplement"
+    ]
+  },
+  {
+    "item_id": "item_0107",
+    "emotion": "amazon",
+    "sentence": "The heading says \"Adult\" suspenders. They must have meant an adult who was 3 foot tall or shorter. I'm not a big guy but I'm not a shorty either and these scrunched down so tight on me I looked like the hunchback of Notre Dame when I finally got them unlatched. These are a stretchy material too, they failed to mention that in the description. So if you're looking for the professional cloth suspenders, these ain't them. If I had known these suspenders were both stretchy AND made to fit a young woman, I wouldn't have purchased.",
+    "raw_themes": [
+      "product quality",
+      "product description",
+      "sizing issue"
+    ]
+  },
+  {
+    "item_id": "item_0108",
+    "emotion": "amazon",
+    "sentence": "Maybe some people react differently than others to things like this but I used it for more then four weeks and I can't honestly say it really did anything except make my skin soft..",
+    "raw_themes": [
+      "product review",
+      "skincare",
+      "user experience"
+    ]
+  },
+  {
+    "item_id": "item_0109",
+    "emotion": "amazon",
+    "sentence": "Make an annoying hum when you leave them plugged in to a socket. Tried different sockets in my house and they still continued to buzz this annoying little sound.",
+    "raw_themes": [
+      "device noise",
+      "troubleshooting",
+      "electrical issue"
+    ]
+  },
+  {
+    "item_id": "item_0110",
+    "emotion": "amazon",
+    "sentence": "Did not receive a power cord with product",
+    "raw_themes": [
+      "missing parts",
+      "product issue",
+      "power cord"
+    ]
+  },
+  {
+    "item_id": "item_0111",
+    "emotion": "amazon",
+    "sentence": "Cheap material. Fit as expected but the dress is full of lint balls after one wash. Won\u2019t hold up for very long.",
+    "raw_themes": [
+      "poor quality",
+      "durability",
+      "laundry issues"
+    ]
+  },
+  {
+    "item_id": "item_0112",
+    "emotion": "amazon",
+    "sentence": "I just opened this pack of legal pads that I ordered about two months ago. I've ordered these before, but the current package is defective. The binding was not done correctly and the pages don't tear cleanly. There is either no perforation of the pages or the perforation is back under the stapled part of the binding. Unfortunately, these were ordered more than 30 days ago, so I can't return them. I'm stuck with defective legal pads :-(",
+    "raw_themes": [
+      "defective product",
+      "return policy",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0113",
+    "emotion": "amazon",
+    "sentence": "I don\u2019t like the sleeve fit. The under part of the sleeve is much shorter than the top making it uncomfortable for me. Otherwise the shirt looked okay but cheap.",
+    "raw_themes": [
+      "sleeve fit",
+      "uncomfortable clothing",
+      "clothing quality"
+    ]
+  },
+  {
+    "item_id": "item_0114",
+    "emotion": "amazon",
+    "sentence": "So far my squirrel doesn't like it.",
+    "raw_themes": [
+      "pet care",
+      "animal behavior",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0115",
+    "emotion": "amazon",
+    "sentence": "Description stated 2 pillows would be included. Only one was in package.Quality of the one pillow is good.",
+    "raw_themes": [
+      "missing item",
+      "product discrepancy",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0116",
+    "emotion": "amazon",
+    "sentence": "My dog chewed this to shreds within a week, but he really liked it! Maybe if it were made of rubber...",
+    "raw_themes": [
+      "pet supplies",
+      "product review",
+      "durability"
+    ]
+  },
+  {
+    "item_id": "item_0117",
+    "emotion": "amazon",
+    "sentence": "The backpack was perfect and good quality but bag inside was horrible the first day I got it i went out for a hike with it and got water all over my back from the bag leaking , now I have to order a new one from a different company .",
+    "raw_themes": [
+      "product complaint",
+      "leaking bag",
+      "poor quality"
+    ]
+  },
+  {
+    "item_id": "item_0118",
+    "emotion": "amazon",
+    "sentence": "One of the pocket is torn after less than a month of use",
+    "raw_themes": [
+      "product defect",
+      "durability",
+      "wear and tear"
+    ]
+  },
+  {
+    "item_id": "item_0119",
+    "emotion": "amazon",
+    "sentence": "The high waist is great but the leggings are thinner than expected and pilled badly after just one wash. They\u2019re ok, but I\u2019ve ordered better in the same price range so I wouldn\u2019t recommend these.",
+    "raw_themes": [
+      "product review",
+      "quality issues",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0120",
+    "emotion": "amazon",
+    "sentence": "These were very flimsy and the small post that holds the rear of the seat to the frame broke within a couple uses. They definitely will not hold a 260lb person as I am 210 and my husband is 190 and they broke, several of them. If you are buying them for children or small adults, they will be perfect.",
+    "raw_themes": [
+      "product quality",
+      "durability",
+      "weight capacity"
+    ]
+  },
+  {
+    "item_id": "item_0121",
+    "emotion": "amazon",
+    "sentence": "Confusing to use....",
+    "raw_themes": [
+      "usability",
+      "confusion"
+    ]
+  },
+  {
+    "item_id": "item_0122",
+    "emotion": "amazon",
+    "sentence": "Not good quality! Stitching is totally off!!",
+    "raw_themes": [
+      "poor quality",
+      "stitching",
+      "manufacturing defect"
+    ]
+  },
+  {
+    "item_id": "item_0123",
+    "emotion": "amazon",
+    "sentence": "These are tiny cups. Read the size before you buy :) ..rating is because value just isn't there",
+    "raw_themes": [
+      "product review",
+      "product size",
+      "product value"
+    ]
+  },
+  {
+    "item_id": "item_0124",
+    "emotion": "amazon",
+    "sentence": "I like the round, O shape tong from the Prepworks by Progressive Appetizer Tongs, hate the square one in that set. I like the spoon shape tong from Prepworks by Progressive Vegetable Tongs, hate the spiky one from that set. So why cant I buy a set of the round O shape and the spoon shape together? Call it whatever you like. Call it The Only Good Tongs by Progressive. I hate the square and spiky tongs and resent having to buy them just to get a good round or spoon shape tong. If you sold the round O and spoon shape together I would buy lots of them. As it is, I am putting in a large order today to a different seller who offers the round O shape one by itself. Only two stars for making me buy the useless square and spiky tongs to get the good ones. You can't grip anything with the square and spiky tongs.",
+    "raw_themes": [
+      "product feedback",
+      "product design",
+      "customer satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0125",
+    "emotion": "amazon",
+    "sentence": "One of the belts on the front that loops through the decorative metal was not fixed like the other so it constantly slips out. Also when I open the front flap it is very stiff. It has formed an awkward crease in the top of the bag. The fabric lining is not secured so I have often pulled out the fabric when trying to get my wallet out.",
+    "raw_themes": [
+      "product defects",
+      "poor quality",
+      "design flaws"
+    ]
+  },
+  {
+    "item_id": "item_0126",
+    "emotion": "amazon",
+    "sentence": "This is tiny. Barely covers a small basket. It certainly didn\u2019t look that way in the pictures. Also, very see through. You can almost see where the fur was glued to the sheet holding it together. Pretty color though, I will give it that. I can\u2019t afford much as I have just stated photography so I will Have to make it work. I just Stuffed a bunch of blankets in the basket and layed this on top so you can\u2019t see how small it is.",
+    "raw_themes": [
+      "product review",
+      "product quality",
+      "photography prop"
+    ]
+  },
+  {
+    "item_id": "item_0127",
+    "emotion": "amazon",
+    "sentence": "I am sorry but this product was made out of very cheap material. I feel like I wasted my money.",
+    "raw_themes": [
+      "product quality",
+      "customer dissatisfaction",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0128",
+    "emotion": "amazon",
+    "sentence": "Missing bottoms, returned. Tried on the top but it seems as though it would pull/lift up easily in water, maybe bc it was too big? There were no bottoms. Purchased xl - should've gone w a large, I think. 5'6, 160lbs.",
+    "raw_themes": [
+      "missing items",
+      "sizing issue",
+      "product fit"
+    ]
+  },
+  {
+    "item_id": "item_0129",
+    "emotion": "amazon",
+    "sentence": "Left side defect. One hook missing so it was unhinged.",
+    "raw_themes": [
+      "product defect",
+      "missing part",
+      "damaged product"
+    ]
+  },
+  {
+    "item_id": "item_0130",
+    "emotion": "amazon",
+    "sentence": "This is extremely too small.",
+    "raw_themes": [
+      "size",
+      "negative feedback"
+    ]
+  },
+  {
+    "item_id": "item_0131",
+    "emotion": "amazon",
+    "sentence": "I received This item on Saturday and one of the charges broke all ready very disappointed I spent $16 on this and it broke the quality is is poor and it all do take a while for my phone to charge I would send it back but I need it with that being said I will be looking for a new one",
+    "raw_themes": [
+      "broken item",
+      "poor quality",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0132",
+    "emotion": "amazon",
+    "sentence": "Product stopped working completely. Won\u2019t read weight any longer",
+    "raw_themes": [
+      "product failure",
+      "device malfunction",
+      "weight scale"
+    ]
+  },
+  {
+    "item_id": "item_0133",
+    "emotion": "amazon",
+    "sentence": "Not worth what I paid for this product.",
+    "raw_themes": [
+      "product dissatisfaction",
+      "value for money",
+      "customer complaint"
+    ]
+  },
+  {
+    "item_id": "item_0134",
+    "emotion": "amazon",
+    "sentence": "I really don't think I could tell a difference after giving this to my dog. In fact I almost feel like it made him more active rather than calming him. He did enjoy eating the treat size morsel so it wasn't difficult to get my dog to eat.",
+    "raw_themes": [
+      "pet behavior",
+      "product effectiveness",
+      "palatability"
+    ]
+  },
+  {
+    "item_id": "item_0135",
+    "emotion": "amazon",
+    "sentence": "I give this razor low marks. Was hoping to be able to use it between blade shavings but it takes several passes over the same area to cut fully. I tried several different methods: circular, side to side, up and down, against the grain, you name it, usually all of the above each time. Then after a year the head has begun to corrode, with holes in it. didnt realize the tiny holes at first til i cut myself. I do not recommend this razor. I expected much much more from Braun. I've long thought they were the king of razors. No more. Im looking for a way to return it.",
+    "raw_themes": [
+      "product review",
+      "product complaint",
+      "razor"
+    ]
+  },
+  {
+    "item_id": "item_0136",
+    "emotion": "amazon",
+    "sentence": "Love everything about the watch EXCEPT for the fact that despite only three months of gentle use, the \"mineral crystal\" as described in product specs has scratched up so much it's getting almost impossible to read the time! Very disappointed with this flaw, which was noted by several other reviewers.",
+    "raw_themes": [
+      "product quality",
+      "durability",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0137",
+    "emotion": "amazon",
+    "sentence": "I bought a size up for a halloween costume and thankfully I bought a tutu to cover how see through these pants are",
+    "raw_themes": [
+      "costume quality",
+      "clothing fit",
+      "halloween costume"
+    ]
+  },
+  {
+    "item_id": "item_0138",
+    "emotion": "amazon",
+    "sentence": "It is an excellent graphics card, but it came to me used, or is what I think, when it opened it was missing the backplate protector and also lacked the serial number that is also attached to the backplate, talk to Amazon about this problem. and they told me that all the products they were selling were new, it is very rare because they did not even open it.",
+    "raw_themes": [
+      "graphics card",
+      "missing parts",
+      "used product"
+    ]
+  },
+  {
+    "item_id": "item_0139",
+    "emotion": "amazon",
+    "sentence": "cap that came with wig too small, more for children size, good thing I had one of my own. Wig itself was pretty, looks really nice, but a bit on the smaller side, so wasn't comfortable for me.",
+    "raw_themes": [
+      "wig sizing",
+      "comfort",
+      "accessories"
+    ]
+  },
+  {
+    "item_id": "item_0140",
+    "emotion": "amazon",
+    "sentence": "The pie irons I received were round not square as pictured.",
+    "raw_themes": [
+      "product discrepancy",
+      "incorrect item",
+      "misleading image"
+    ]
+  },
+  {
+    "item_id": "item_0141",
+    "emotion": "amazon",
+    "sentence": "Had high hopes for these; the only things I likd were the peanuts and peanut butter. The actual brownie itself i did not favor the after taste. My spouse wasn\u2019t too into these either.",
+    "raw_themes": [
+      "food review",
+      "negative experience",
+      "dessert"
+    ]
+  },
+  {
+    "item_id": "item_0142",
+    "emotion": "amazon",
+    "sentence": "Quality is fine, fit was a bit small. Order 1 size up unless you\u2019re ok with a snug fit",
+    "raw_themes": [
+      "product review",
+      "sizing",
+      "fit"
+    ]
+  },
+  {
+    "item_id": "item_0143",
+    "emotion": "amazon",
+    "sentence": "The boxes are great but came missing one lid!",
+    "raw_themes": [
+      "missing parts",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0144",
+    "emotion": "amazon",
+    "sentence": "I needed covers to protect my seats when I go to beach...these match my car...cheap and will suit my need, but probably will not last long... I only put on front seats and did not use headrest covers...no way was I going to figure how to get them on the back seat and still use the armrest. Steering wheel cover is good to keep my leather safe from sun damage for 2 weeks... All will probably come off when I get back.",
+    "raw_themes": [
+      "seat protection",
+      "temporary use",
+      "ease of installation"
+    ]
+  },
+  {
+    "item_id": "item_0145",
+    "emotion": "amazon",
+    "sentence": "Looks great, item worked for about 6-7 charges, all of a sudden stopped working, not worth the money.",
+    "raw_themes": [
+      "product review",
+      "product failure",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0146",
+    "emotion": "amazon",
+    "sentence": "It doesn\u2019t look horrible but it doesn\u2019t stay closed no matter how hard I pull the strings.",
+    "raw_themes": [
+      "product defect",
+      "closure mechanism",
+      "frustration"
+    ]
+  },
+  {
+    "item_id": "item_0147",
+    "emotion": "amazon",
+    "sentence": "I like the feel of the material but its just not stretchy enough to make a more comfortable fit...",
+    "raw_themes": [
+      "material quality",
+      "comfort",
+      "fit"
+    ]
+  },
+  {
+    "item_id": "item_0148",
+    "emotion": "amazon",
+    "sentence": "Nope. Would not recommend. Very superficial and full of fluff. She is making money off of you. Don't buy what she is selling.",
+    "raw_themes": [
+      "negative review",
+      "financial exploitation",
+      "deception"
+    ]
+  },
+  {
+    "item_id": "item_0149",
+    "emotion": "amazon",
+    "sentence": "It only took my 2 year old 3 days to figure out how to work this lock. I did a lot of research before buying this lock because I read it was really tough to figure out (from a toddler's perspective). Either she is too smart or the lock is not as child proof as it should be.",
+    "raw_themes": [
+      "child safety",
+      "product effectiveness",
+      "toddler development"
+    ]
+  },
+  {
+    "item_id": "item_0150",
+    "emotion": "amazon",
+    "sentence": "These looked so nice in the picture, but they are much larger than you would think. I threw them away because with the type of knitting I do, with mostly worsted weight yarn (probably the most common thickness), they are much too clunky.",
+    "raw_themes": [
+      "product review",
+      "knitting",
+      "product dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0151",
+    "emotion": "amazon",
+    "sentence": "Suction is fairly good. Hose broke off attachment on first use. Tried to re-attach and it would hold for a bit, then come off again. Yellow rubber around end of attachments rubs off on car interior.",
+    "raw_themes": [
+      "product quality",
+      "product defects",
+      "poor durability"
+    ]
+  },
+  {
+    "item_id": "item_0152",
+    "emotion": "amazon",
+    "sentence": "Only 2 stars, because of the poor packing job. They were sent in a padded envelope, and the marshmallows are completely mashed. I love these marshmallows, but I will not buy them through Amazon again.",
+    "raw_themes": [
+      "poor packaging",
+      "damaged product",
+      "negative buying experience"
+    ]
+  },
+  {
+    "item_id": "item_0153",
+    "emotion": "amazon",
+    "sentence": "It didn't fit my 7 inch tablet. Should be more specific about 7th generation or 5th generation tablet. How do you tell the difference??",
+    "raw_themes": [
+      "product compatibility",
+      "product specifications",
+      "product identification"
+    ]
+  },
+  {
+    "item_id": "item_0154",
+    "emotion": "amazon",
+    "sentence": "Does not get hot enough to curl barely gets hot enough to straighten hair. To bad I waited to long to try it out. Smh.",
+    "raw_themes": [
+      "hair styling tool",
+      "product performance",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0155",
+    "emotion": "amazon",
+    "sentence": "Fogs up every single time!",
+    "raw_themes": [
+      "fogging",
+      "condensation",
+      "recurring problem"
+    ]
+  },
+  {
+    "item_id": "item_0156",
+    "emotion": "amazon",
+    "sentence": "Remote stopped working and we\u2019ve only had it a couple months. It stays in a bin too so it doesn\u2019t get used a ton",
+    "raw_themes": [
+      "remote control",
+      "device malfunction",
+      "product durability"
+    ]
+  },
+  {
+    "item_id": "item_0157",
+    "emotion": "amazon",
+    "sentence": "If you're looking for a cheap bed ruffle just to have a bed ruffle, then this item is OK. But it really does look cheap. The tension on the stitching on the hem is too tight so it looks very puckered, even before washing. The fabric is very thin too. I wish I would have spent a little bit more to get something nicer.",
+    "raw_themes": [
+      "product review",
+      "bedding",
+      "quality"
+    ]
+  },
+  {
+    "item_id": "item_0158",
+    "emotion": "amazon",
+    "sentence": "I wanted to love this pan, but I don't. The size is perfect, it's a very attractive pan. However, EVERYTHING sticks to the bottom of this pan. Yes, I am using oil on the bottom when cooking, but things still stick. Now, I hardly ever use the pan.",
+    "raw_themes": [
+      "product review",
+      "sticking issue",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0159",
+    "emotion": "amazon",
+    "sentence": "I always date the Stephanie Plum books as four or even five stars because I laugh out loud when I'm reading them. This one might have even been a five, until it ended with a CLIFFHANGER! Obviously Janet Evanovich no longer has any respect for her readers - just greed. I have purchased and read all 25 books in this series, putting money in this author's pocket! Makes me so mad I could spit! Not one more cent to this author!",
+    "raw_themes": [
+      "reader frustration",
+      "series fatigue",
+      "author criticism"
+    ]
+  },
+  {
+    "item_id": "item_0160",
+    "emotion": "amazon",
+    "sentence": "Pretty flimsy dog bed. If my 10 pound dog even moves slightly, the bed will tip. Decent for the price I guess but not really what I was looking for.",
+    "raw_themes": [
+      "dog bed",
+      "product review",
+      "stability"
+    ]
+  },
+  {
+    "item_id": "item_0161",
+    "emotion": "amazon",
+    "sentence": "Hand to return this cutie...was way to small to even fit my phone (xMax)",
+    "raw_themes": [
+      "product review",
+      "sizing issue",
+      "phone accessory"
+    ]
+  },
+  {
+    "item_id": "item_0162",
+    "emotion": "amazon",
+    "sentence": "The layout/design is good. Quality, however is another matter. I have had it carefully stored, never over stuffed it - but outer fabric has totally ripped away from the zipper.",
+    "raw_themes": [
+      "product quality",
+      "fabric damage",
+      "zipper failure"
+    ]
+  },
+  {
+    "item_id": "item_0163",
+    "emotion": "amazon",
+    "sentence": "Material is see through.",
+    "raw_themes": [
+      "material quality",
+      "transparency",
+      "fabric"
+    ]
+  },
+  {
+    "item_id": "item_0164",
+    "emotion": "amazon",
+    "sentence": "Very difficult to assemble",
+    "raw_themes": [
+      "assembly difficulty",
+      "product assembly",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0165",
+    "emotion": "amazon",
+    "sentence": "I purchase this item June 22, and it stopped working four months later. It does not charge.",
+    "raw_themes": [
+      "item malfunction",
+      "charging issue",
+      "product complaint"
+    ]
+  },
+  {
+    "item_id": "item_0166",
+    "emotion": "amazon",
+    "sentence": "The tabs one is required to pull out or push in are not the good. They can easily slide into the unwanted position or even partially in or out. If I would recommend buying this product, which I do not, I'd put the basic operating instruction on the back. Based on other reviews, I'd say others would agree. I plan on searching for and getting a better made and easier to use product.",
+    "raw_themes": [
+      "product design",
+      "ease of use",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0167",
+    "emotion": "amazon",
+    "sentence": "While I thought the cinnamon would add a bit of taste it did not. Until this company can come up with a more appealing and satisfying taste factor it is not worth the money. Taste like eating nothing and is not filling.",
+    "raw_themes": [
+      "product review",
+      "taste",
+      "dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0168",
+    "emotion": "amazon",
+    "sentence": "I have tried every way possible and the connections won't fit. I have used a different style/product that is similar in that it can connect to the shower head or sink, this won't do either at this point. Returning product.",
+    "raw_themes": [
+      "product return",
+      "incompatible product",
+      "product issue"
+    ]
+  },
+  {
+    "item_id": "item_0169",
+    "emotion": "amazon",
+    "sentence": "Went to use it the other day and after filling it with water I couldn't get the top to go back on. Only had it a month and never used it that much. Very disappointed.",
+    "raw_themes": [
+      "product defect",
+      "disappointment",
+      "new product issue"
+    ]
+  },
+  {
+    "item_id": "item_0170",
+    "emotion": "amazon",
+    "sentence": "I'm not condemning the pump. It requires more power than my batteries can supply for boon docking even with my solar panels. I need a pump that draws less power and provides the same flow so my propane shower will function.",
+    "raw_themes": [
+      "power consumption",
+      "off-grid living",
+      "pump efficiency"
+    ]
+  },
+  {
+    "item_id": "item_0171",
+    "emotion": "amazon",
+    "sentence": "Had to return, it was way too tiny. Seller graciously took it back.",
+    "raw_themes": [
+      "product return",
+      "customer satisfaction",
+      "seller responsiveness"
+    ]
+  },
+  {
+    "item_id": "item_0172",
+    "emotion": "amazon",
+    "sentence": "There is no where to put the battery compartment without it being seen and they don't lay flat because of the weight of the battery box.",
+    "raw_themes": [
+      "battery compartment",
+      "design flaw",
+      "product weight"
+    ]
+  },
+  {
+    "item_id": "item_0173",
+    "emotion": "amazon",
+    "sentence": "Very disappointed. This size is made to get close to scalp. So surprised when the last 3\" where the plates are was so hot on the outside it burns. Even the rubber finger grips get extremely hot.",
+    "raw_themes": [
+      "product defect",
+      "overheating",
+      "safety concern"
+    ]
+  },
+  {
+    "item_id": "item_0174",
+    "emotion": "amazon",
+    "sentence": "I had my heart set on this beautiful but appear to be monarch butterfly charm I've had it less than a month and it's already starting to turn and that disappoints me",
+    "raw_themes": [
+      "product quality",
+      "disappointment",
+      "jewelry"
+    ]
+  },
+  {
+    "item_id": "item_0175",
+    "emotion": "amazon",
+    "sentence": "Case is very protective, but it does muffle sound so much you have to remove the case to make a phone call",
+    "raw_themes": [
+      "protective case",
+      "sound muffling",
+      "call quality"
+    ]
+  },
+  {
+    "item_id": "item_0176",
+    "emotion": "amazon",
+    "sentence": "You get what you pay for. It works, BUT I have major concern with the kind of metal used in the filter holder. First, the shiny finish disappeared after a few washes. Then, the material that is made of started showing some type of dark corrosion that came off when I tried to wipe it clean. This so to speak, stuff, was dark and had a strange smell. This made me smell the holder at the tip end, and it had a strange smell that I could not figure out what it was. I don't know what kind of metal this holder is made of, but that's enough for me. I will not use this again. I will have to spend the money and get something with a brand name that I can trust. You hear all the time how people have been poisoned over the years by using cheap metal pots. Well, I am not taking any chances.",
+    "raw_themes": [
+      "material quality",
+      "product safety",
+      "corrosion"
+    ]
+  },
+  {
+    "item_id": "item_0177",
+    "emotion": "amazon",
+    "sentence": "It said they fit a Corolla and they do but not well and it's work to get them on. The head rest covers do not fit the front seats.",
+    "raw_themes": [
+      "product fit",
+      "installation difficulty",
+      "auto accessories"
+    ]
+  },
+  {
+    "item_id": "item_0178",
+    "emotion": "amazon",
+    "sentence": "Like the strings but hear are not LED lights. Need to return.",
+    "raw_themes": [
+      "product issue",
+      "return request",
+      "misleading description"
+    ]
+  },
+  {
+    "item_id": "item_0179",
+    "emotion": "amazon",
+    "sentence": "The product that came did not match the picture.",
+    "raw_themes": [
+      "product discrepancy",
+      "misleading advertisement"
+    ]
+  },
+  {
+    "item_id": "item_0180",
+    "emotion": "amazon",
+    "sentence": "It made me look even larger than I am. I looked like a giant cupcake. No. A big no.",
+    "raw_themes": [
+      "body image",
+      "self-perception",
+      "clothing fit"
+    ]
+  },
+  {
+    "item_id": "item_0181",
+    "emotion": "amazon",
+    "sentence": "Too small for my use.",
+    "raw_themes": [
+      "size",
+      "usability"
+    ]
+  },
+  {
+    "item_id": "item_0182",
+    "emotion": "amazon",
+    "sentence": "the back separated from the frame in like 2 months",
+    "raw_themes": [
+      "product defect",
+      "device failure",
+      "poor quality"
+    ]
+  },
+  {
+    "item_id": "item_0183",
+    "emotion": "amazon",
+    "sentence": "Unfortunately the dress was way too baggy. I ordered a size medium but it fit like a large. I was locked out of my Amazon account for a while so by the time I got back in, it was too late to return it",
+    "raw_themes": [
+      "ill-fitting clothing",
+      "missed return window",
+      "account lockout"
+    ]
+  },
+  {
+    "item_id": "item_0184",
+    "emotion": "amazon",
+    "sentence": "Within 2 days that leather was all marked up and looked like it had been through a tornado. All I did was have it in my pocket, but the soft leather is too susceptible to marks and nicks making it look terrible way too quickly. Not happy with the product and wouldn't recommend it.",
+    "raw_themes": [
+      "product quality",
+      "durability",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0185",
+    "emotion": "amazon",
+    "sentence": "Parts are too stiff for ease of installation. Device is rigid and one cannot swivel the phone in order to see better",
+    "raw_themes": [
+      "device stiffness",
+      "installation difficulty",
+      "lack of maneuverability"
+    ]
+  },
+  {
+    "item_id": "item_0186",
+    "emotion": "amazon",
+    "sentence": "My 4 year old wears a size 9 and these 10s were too small.",
+    "raw_themes": [
+      "children's shoe sizes",
+      "product sizing",
+      "toddler apparel"
+    ]
+  },
+  {
+    "item_id": "item_0187",
+    "emotion": "amazon",
+    "sentence": "The carts can be difficult to remove from some of the slots.",
+    "raw_themes": [
+      "product design",
+      "usability issues",
+      "physical difficulty"
+    ]
+  },
+  {
+    "item_id": "item_0188",
+    "emotion": "amazon",
+    "sentence": "The design of the frame matches my bathroom fixtures details but the site did not state it had NO wall mounting ability (I wanted to hang it on the wall in my bathroom). Otherwise the frame is nice.",
+    "raw_themes": [
+      "product design",
+      "missing features",
+      "product dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0189",
+    "emotion": "amazon",
+    "sentence": "I downloaded the game this morning and before breakfast and was done by the afternoon with breaks to cook and eat! I Loved the first one it kept me enthralled this one not so much. Hope the next one will be better.",
+    "raw_themes": [
+      "game review",
+      "disappointment",
+      "future expectations"
+    ]
+  },
+  {
+    "item_id": "item_0190",
+    "emotion": "amazon",
+    "sentence": "Not easy to clean , bad product.",
+    "raw_themes": [
+      "product quality",
+      "cleaning",
+      "negative feedback"
+    ]
+  },
+  {
+    "item_id": "item_0191",
+    "emotion": "amazon",
+    "sentence": "Disappointed in the sizing, had to exchange",
+    "raw_themes": [
+      "product sizing",
+      "exchange",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0192",
+    "emotion": "amazon",
+    "sentence": "My Dad's PT recommended this item who had a massive stroke. The shipment arrived on time and nicely packaged. The cane is good quality and it appears as is described on Amazon, however, it was shaky and not stable. We ensured that the tips are equally inserted, didn't make a difference. Then replaced them with a pack of tips that I bought along with it, still wasn't sturdy and stable. It's a real disappointment and will be returning it.",
+    "raw_themes": [
+      "product quality",
+      "product return",
+      "medical equipment"
+    ]
+  },
+  {
+    "item_id": "item_0193",
+    "emotion": "amazon",
+    "sentence": "It is very nice but isn't doing much for my nails. Given the high price and good reviews, I expected more. Have been using it for a month; no change in ridges or health of my nails.",
+    "raw_themes": [
+      "product review",
+      "disappointment",
+      "nail care"
+    ]
+  },
+  {
+    "item_id": "item_0194",
+    "emotion": "amazon",
+    "sentence": "I never received the Item the wrong one was sent and did not re-order it",
+    "raw_themes": [
+      "wrong item",
+      "no re-order",
+      "item not received"
+    ]
+  },
+  {
+    "item_id": "item_0195",
+    "emotion": "amazon",
+    "sentence": "2nd review. After having a shop put on this axle back kit, it became very apparent that they were not gonna line up no way and no how. The left side looked ok, only because the right side was so far out of alignment. The right side came out from underneath the car at an angle. Then innermost exhaust pipe on the right is about 2\" off, turning inward. It is not pretty for somebody as picky as me. I just want things right. I thought that is what I was paying for but evidently not. The bad part, the shop had to cut my old system out, so there is no going back. The only plus side is they really sound good, and hp increase was very noticeable.",
+    "raw_themes": [
+      "product review",
+      "installation issues",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0196",
+    "emotion": "amazon",
+    "sentence": "Nothing special that I could see. OK crayons, but that's it.",
+    "raw_themes": [
+      "product review",
+      "negative feedback"
+    ]
+  },
+  {
+    "item_id": "item_0197",
+    "emotion": "amazon",
+    "sentence": "After 3 days or so it fell by itself avoid this. 15 dollars thrown to the trash",
+    "raw_themes": [
+      "product failure",
+      "waste of money",
+      "poor quality"
+    ]
+  },
+  {
+    "item_id": "item_0198",
+    "emotion": "amazon",
+    "sentence": "All 3 cords have stopped working within 90 days of receiving them. Incredibly disappointing.",
+    "raw_themes": [
+      "product failure",
+      "warranty claim",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0199",
+    "emotion": "amazon",
+    "sentence": "Cheaply made. Zipper wouldn\u2019t stay closed.",
+    "raw_themes": [
+      "poor quality",
+      "zipper issue",
+      "product defect"
+    ]
+  },
+  {
+    "item_id": "item_0200",
+    "emotion": "amazon",
+    "sentence": "Not as flexible as made out to be. It is not my grand daughters favorite that is for sure.",
+    "raw_themes": [
+      "product disappointment",
+      "negative review",
+      "child's preference"
+    ]
+  },
+  {
+    "item_id": "item_0201",
+    "emotion": "amazon",
+    "sentence": "Bottom line is it's probably just not for me but after spending 240 bucks and testing it in every way i can think of it gives me a lot to think about. From my experience it does allow pass through charging (so you can charge it and use it to power something else at the same time) which is great but i only had it powering a small fan and it essentially held the same percentage charge without change while plugged into my wall which is an ideal scenario so i can't imagine it powering anything so well with a solar panel. The I/O is pretty decent and well laid out and the digital read out is pretty nice but the downside is that even tho this whole thing is a matte finish plastic the I/O area is all a really SOFT shiny plastic. most electronics come with a protective film barrier you can peel off and really take in the brand new perfect just out of the box view of your new toy then scratch it up yourself over a long period of time, this came out of the box all scratched up and looking like a beat up floor model at some random store within arms reach of little kids who love to destroy things. And upon inspection it is REALLY easy to add more scratches and gouges just with bare fingers and nails. Looking back i wish i would have gone with my gut and just returned it then. Now i spend more time thinking about what i could use it for than ever actually using it. But if all you need is emergency portable charging for phone's, tablets, laptop, fans, etc then sure it's not bad. Honestly i'm having a hard time finding a use for this thing, for normal every day battery emergencies its too big for convenience so you probably won't have it on you anyway, and i just end up using my small 10,000mah battery packs cuz they're pocket size and can be used anywhere like work in a front pocket, desk or locker. for real battery emergencies like car or motorcycle it doesn't help either, even tho i had this thing with me at the time, there's no way to jump start or charge even my tiny motorcycle battery with this model and i was left stranded. for flashlight emergency, i just use a flashlight. if driving i just use car chargers. if i'm too far from an outlet i can get a longer charging cord or power strips or extension cords. if i need to power anything on a more permanent basis with back up there are better options like for cpap machines, computers, fridges, etc. if it's living out of a van you're after then solar panel the roof and make your own battery array.. if it's big camping we just ended up using the RV's generator for everything, for average camping and really need power get a decent whisper quiet gas generator and maybe use this over night to have some silent power if you chronically forget to charge phones during the day, for light camping or even hiking it would probably be pretty good for an all around power source if you don't mind the extra weight. but even for longer motorcycle rides were i would like to use this in a backpack or saddle bag to keep things 100% the i'd be worried about the I/O arrangement on the front, i imagine i'd be snapping off cables pretty often with all the right angle plugs on the front instead of it all being protected behind a trap door like on some models, and the soft plastic across the front will eventually make all the labels unreadable through the haze of scratches. i had hopes for this thing but i've run into a lot of road blocks, it's decent power for the price but basically for any application i can imagine i'd either go much bigger or much smaller. i guess it's pretty nice for what it is, but for what it is i also never use it. It'll probably end up as a surprise gift to a family member and i'll see what they come up with for it. =)",
+    "raw_themes": [
+      "product review",
+      "portability",
+      "durability"
+    ]
+  },
+  {
+    "item_id": "item_0202",
+    "emotion": "amazon",
+    "sentence": "My dog who will eat anything would gag every time I came near her with these. Even covering the pill in peanut butter did nothing. Her previous multivitamins she would take without anything just chew the pill and be done. She does like the treat ones from this company but I was bummed about these considering it\u2019s way more for the same price the treat ones are.",
+    "raw_themes": [
+      "pet care",
+      "medication",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0203",
+    "emotion": "amazon",
+    "sentence": "This product is ok. Does not really have the results, I was looking for. Not strong enough...",
+    "raw_themes": [
+      "product review",
+      "product effectiveness",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0204",
+    "emotion": "amazon",
+    "sentence": "This seemed like a really great buy but I was disappointed that I wasn't able to obtain network coverage in my area for this device. My 6 year old didn't seem to be too bothered by that though. He played with this item for about two weeks before his older brother accidentally knocked it off the stand it was situated on while charging. After that the screen no longer worked.",
+    "raw_themes": [
+      "network coverage",
+      "device durability",
+      "child's play"
+    ]
+  },
+  {
+    "item_id": "item_0205",
+    "emotion": "amazon",
+    "sentence": "Ordered size 6 and were too small. Ordered size 7 but the 7s were worn in. Received replacement and one boot is soft suede like and one was harder leather. I really wanted to love these but will be returning.",
+    "raw_themes": [
+      "product issues",
+      "sizing",
+      "returns"
+    ]
+  },
+  {
+    "item_id": "item_0206",
+    "emotion": "amazon",
+    "sentence": "Battery only lasted a few months. Worked well before that.",
+    "raw_themes": [
+      "battery life",
+      "product quality",
+      "device performance"
+    ]
+  },
+  {
+    "item_id": "item_0207",
+    "emotion": "amazon",
+    "sentence": "Does not have a suction cup. It is for the cup holder. Installed it in cup holder in 2019 Nissan Altima. Does not stay down in hole. The tighter I make it the more it pops out. When it is in holder with my iPhone XS Max plus, it bounces around while driving. What hoping it was better than my vent mount holder but not better. Probably worse.",
+    "raw_themes": [
+      "product review",
+      "car accessories",
+      "product issues"
+    ]
+  },
+  {
+    "item_id": "item_0208",
+    "emotion": "amazon",
+    "sentence": "I really like his, good smooth draw and seems to somethings work but sometimes not :/ it lasted me one day. One single day. I like it I just wish that it lasted longer, no signature required, the flavor is ok, makes my head hurt after a few seconds though. Overall an average product in the sense that it has good qualities and bad :)",
+    "raw_themes": [
+      "product review",
+      "vaping",
+      "product durability"
+    ]
+  },
+  {
+    "item_id": "item_0209",
+    "emotion": "amazon",
+    "sentence": "This conditioner worked well to get out tangles. Unfortunately I found the scent to be way too overpowering and strong.",
+    "raw_themes": [
+      "hair care product",
+      "detangling",
+      "product scent"
+    ]
+  },
+  {
+    "item_id": "item_0210",
+    "emotion": "amazon",
+    "sentence": "They do the job but are not a quality product. I noticed one of the containers has a crack in it. I didn\u2019t notice it right away so I am not returning them.",
+    "raw_themes": [
+      "product quality",
+      "damaged goods",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0211",
+    "emotion": "amazon",
+    "sentence": "They work well for washing my dog but the pair I bought to wash dishes won't work out dishes slip out of your hands. All in All I like them and I'm sure I'll find many good usages for this buy.",
+    "raw_themes": [
+      "product review",
+      "dishwashing gloves",
+      "pet care"
+    ]
+  },
+  {
+    "item_id": "item_0212",
+    "emotion": "amazon",
+    "sentence": "I bought this thinking it was easy to put on but it is complicated.",
+    "raw_themes": [
+      "product experience",
+      "ease of use",
+      "customer feedback"
+    ]
+  },
+  {
+    "item_id": "item_0213",
+    "emotion": "amazon",
+    "sentence": "First of all you can't put it down! Great read lots of suspense! But I literally get angry when the story abruptly ends. You read the entire book and still don't know how it end",
+    "raw_themes": [
+      "abrupt ending",
+      "reader frustration",
+      "suspenseful"
+    ]
+  },
+  {
+    "item_id": "item_0214",
+    "emotion": "amazon",
+    "sentence": "I saw a lot of reviews about dribbling an streaming and then the ones about the spraying .. The spraying is what we want right? The trick is to get the pressure just right and to press the button down HARD. Then it sprays perfectly!",
+    "raw_themes": [
+      "product use",
+      "troubleshooting",
+      "technique"
+    ]
+  },
+  {
+    "item_id": "item_0215",
+    "emotion": "amazon",
+    "sentence": "Somewhat bulkier than expected",
+    "raw_themes": [
+      "product size",
+      "expectations",
+      "physical attributes"
+    ]
+  },
+  {
+    "item_id": "item_0216",
+    "emotion": "amazon",
+    "sentence": "I have had issues with stress and anxiety from my cat. We thought we corrected the issue and learned we had not. To attempt to find something that works for my cat, the vet suggested calming treats. After some research on different brands I found these and the price was right. I ordered them. They are too big for most cats to take straight, so I have to cut one treat up. We only use them every other weekend when we have the BFs daughter. My cat doesn\u2019t particularly care for them and won\u2019t eat them freely. I have to come up with creative ways for him to ingest them. I paired these treats, with a diffuser, and a calming collar. That seemed to relax him to the point he wasn\u2019t aggressive and urinating outside the box. I think a combo of these treats and the diffusers really helped. I would give him one in the AM And then another in the PM, unless he displayed behavior that required an earlier dosage.",
+    "raw_themes": [
+      "cat anxiety",
+      "calming treats",
+      "behavioral issues"
+    ]
+  },
+  {
+    "item_id": "item_0217",
+    "emotion": "amazon",
+    "sentence": "I bought this upon recommendation. Maybe it's just me, but I really don't love the smell, I can't WAIT until I use this up so it's gone. Also, the tingling feels creepy and see no difference in my hair. Again, maybe it's just me.",
+    "raw_themes": [
+      "product review",
+      "negative experience",
+      "hair care"
+    ]
+  },
+  {
+    "item_id": "item_0218",
+    "emotion": "amazon",
+    "sentence": "Doesn't hang right. I think I can fix it with a few stitches.",
+    "raw_themes": [
+      "clothing repair",
+      "sewing",
+      "DIY"
+    ]
+  },
+  {
+    "item_id": "item_0219",
+    "emotion": "amazon",
+    "sentence": "One rotor was damaged and I discovered it only after installing the first one. The screws are lower quality (rust prone) and require #4 hex wrench. Brake cables created enormous friction and grinding sound. Replacing the housing to a good one solved the problem. To sum it up: a single rotor and the calipers were only usable parts from the all set.",
+    "raw_themes": [
+      "product issues",
+      "installation problems",
+      "part quality"
+    ]
+  },
+  {
+    "item_id": "item_0220",
+    "emotion": "amazon",
+    "sentence": "I love how it goes through my hair and how it makes my hair look. However, the handle length and shape is horrible. I think they picked form over function on this one. It\u2019s impossible to hold, and I\u2019m not arthritic or weak-handed. Wouldn\u2019t buy it again and may look for something similar in function, but with a more user friendly handle.",
+    "raw_themes": [
+      "hair care",
+      "product design",
+      "usability"
+    ]
+  },
+  {
+    "item_id": "item_0221",
+    "emotion": "amazon",
+    "sentence": "The retaining nuts that loosen/tighten the braces fell out and I can't find where to contact them for any warranty support. Google can't even find them so where is their support folks? Warranty? Anyone? The lock nuts should be \"captive\" in the bracket and not able to just fall out on the road.",
+    "raw_themes": [
+      "missing parts",
+      "warranty support",
+      "product design"
+    ]
+  },
+  {
+    "item_id": "item_0222",
+    "emotion": "amazon",
+    "sentence": "I was pretty happy with these at first. I followed the instructions which emphasize not to leave the lid off for any amount of time. Well, on a rainy day, I took one out and replaced the lid right away. The next day, all the strips were pink. My house has no leaks or anything; the ambient humidity was just higher. It was not even especially humid. And I was quick about opening the bottle, getting the strip, and replacing the lid. Apparently my house is in mild ketosis! Here's the thing. All 150 strips are in the same bottle. If the bottle fails, all 150 strips are gone. I wish I could get 150 strips, only groups would be packaged in cellophane, much as crunchy seaweed snacks are. That way, if one pack is exposed to moisture, you still have the remaining wrapped strips. I don't know if there is such a thing. These might work if you live in a dry climate. Waste of time if you live with rain or humidity.",
+    "raw_themes": [
+      "product design",
+      "humidity",
+      "packaging"
+    ]
+  },
+  {
+    "item_id": "item_0223",
+    "emotion": "amazon",
+    "sentence": "really I don't think works., not for me anyways.",
+    "raw_themes": [
+      "ineffectiveness",
+      "personal experience"
+    ]
+  },
+  {
+    "item_id": "item_0224",
+    "emotion": "amazon",
+    "sentence": "There are no instructions for how to use I hoped there would be much more efficient",
+    "raw_themes": [
+      "missing instructions",
+      "inefficiency",
+      "user frustration"
+    ]
+  },
+  {
+    "item_id": "item_0225",
+    "emotion": "amazon",
+    "sentence": "Can\u2019t believe how flimsy these feel and how much flex they have. They actually took more effort to snap a porcelain tile than my old basic ones. Also there\u2019s not a lot of jaw movement for the amount of handle articulation required. Very poor design. Lots of flex and still lots of hand shock snapping hard porcelain. Jaws are crappy too. I\u2019d recommend these to no one.",
+    "raw_themes": [
+      "product review",
+      "negative feedback",
+      "tool quality"
+    ]
+  },
+  {
+    "item_id": "item_0226",
+    "emotion": "amazon",
+    "sentence": "works 50% of the time on the 1st try. must keep at it to accomplish the job.",
+    "raw_themes": [
+      "intermittent success",
+      "persistence",
+      "task completion"
+    ]
+  },
+  {
+    "item_id": "item_0227",
+    "emotion": "amazon",
+    "sentence": "This is not my first purchase of this item. The first one I bought was perfect! It\u2019s black and I wanted a nude one this time instead. I ordered the same size as last time and I couldn\u2019t even get it around my thighs.. same company maybe a year apart, the black one still fits me just fine. I\u2019m 5\u20199 150lbs and I ordered a medium. I will be ordering either a large or extra large next time around.",
+    "raw_themes": [
+      "product sizing",
+      "repeat purchase",
+      "inconsistent manufacturing"
+    ]
+  },
+  {
+    "item_id": "item_0228",
+    "emotion": "amazon",
+    "sentence": "Cheap practice paper; tears when removing tape despite how gingerly I try. I purchased this for watercolor practice and work a lot with wet on wet. I would not consider this paper for anything except for practice. Too smooth for certain watercolor techniques. Doesn\u2019t even feel like 140 paper?",
+    "raw_themes": [
+      "art supplies",
+      "product review",
+      "watercolor paper"
+    ]
+  },
+  {
+    "item_id": "item_0229",
+    "emotion": "amazon",
+    "sentence": "I received the outfit two days ago and the bow is not of good quality and not properly sewen and the 18 month size is a little small on my son, won\u2019t complain as he is 92 %tile. I want to exchange for the 24 months size buy the price has increased by $4.00 :|",
+    "raw_themes": [
+      "product quality",
+      "sizing issue",
+      "price change"
+    ]
+  },
+  {
+    "item_id": "item_0230",
+    "emotion": "amazon",
+    "sentence": "With the good reviews this wig has, I did get my hopes up for better quality. The fibers are hard, and the layers that are built into the wig make it look like a hot mess. It will need a lot of work, but it is doable.",
+    "raw_themes": [
+      "product review",
+      "product quality",
+      "customer disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0231",
+    "emotion": "amazon",
+    "sentence": "For a 170 inches rod, they only gave three brackets. The rod hangs down in the middle. I ended up buying two extra brackets for support. It cannot support the weight of curtains with just one middle bracket. It looks good, finials are nice.",
+    "raw_themes": [
+      "product quality",
+      "missing parts",
+      "product support"
+    ]
+  },
+  {
+    "item_id": "item_0232",
+    "emotion": "amazon",
+    "sentence": "It worked to keep our child entertained for a few minutes. It's not very bright and she still prefers actual coloring supplies and paper over it, but it works and has held up for a while.",
+    "raw_themes": [
+      "child entertainment",
+      "toy review",
+      "product durability"
+    ]
+  },
+  {
+    "item_id": "item_0233",
+    "emotion": "amazon",
+    "sentence": "You have to assemble yourself and it can come apart easily. Legs on these dolls come a apart.",
+    "raw_themes": [
+      "product assembly",
+      "product durability",
+      "dolls"
+    ]
+  },
+  {
+    "item_id": "item_0234",
+    "emotion": "amazon",
+    "sentence": "I was so excited about this bag. I was looking to replace another crossbody shoulder bag I had. When I got the bag it was a perfect size, but then I realized about the snap hook at the top of the bag which meant I was going to have to completely remove from my body to unhook and get into the bag. This defeated the purpose of my need for this type of bag (I have a toddler and always need to be ready to grab a hand).",
+    "raw_themes": [
+      "product design",
+      "ease of access",
+      "parenting needs"
+    ]
+  },
+  {
+    "item_id": "item_0235",
+    "emotion": "amazon",
+    "sentence": "A cautionary tale about the possible future of a technology-driven society in the form of AI that learns from exposure to the worst instincts of man. Somewhat predictable but nicely done. I liked it enough to rate it a three out of five in spite of the fact that I was distracted by the lack of proofreading.",
+    "raw_themes": [
+      "AI ethics",
+      "dystopian future",
+      "movie review"
+    ]
+  },
+  {
+    "item_id": "item_0236",
+    "emotion": "amazon",
+    "sentence": "Could not repair the wound on my heart that my ex girlfriend Sally Sue Janie made when she left me for Roger Lee Stevens.",
+    "raw_themes": [
+      "romantic betrayal",
+      "heartbreak",
+      "emotional pain"
+    ]
+  },
+  {
+    "item_id": "item_0237",
+    "emotion": "amazon",
+    "sentence": "had to shut lane alert off...kept going off when on lowest setting....",
+    "raw_themes": [
+      "lane assist",
+      "false alarms",
+      "driver assist features"
+    ]
+  },
+  {
+    "item_id": "item_0238",
+    "emotion": "amazon",
+    "sentence": "Everything looks fine,but I did not get the ebook. I contacted Amazon and the seller, but haven't heard back, yet",
+    "raw_themes": [
+      "missing item",
+      "customer support",
+      "unresponsive seller"
+    ]
+  },
+  {
+    "item_id": "item_0239",
+    "emotion": "amazon",
+    "sentence": "They are stiffer and will be hard to break in. Will need lots of wear to do so. Will possibly try an sole insert to see it that makes them feel better.",
+    "raw_themes": [
+      "shoe comfort",
+      "breaking in shoes",
+      "shoe inserts"
+    ]
+  },
+  {
+    "item_id": "item_0240",
+    "emotion": "amazon",
+    "sentence": "These do not last long. The plug into the phone gets loose very easily",
+    "raw_themes": [
+      "product durability",
+      "loose connection",
+      "charging cable"
+    ]
+  },
+  {
+    "item_id": "item_0241",
+    "emotion": "amazon",
+    "sentence": "They are extremely fragile! If you do pretty much ANYTHING with your hands, the nails will split VERY easily. So sad, because they really do look nice after they are applied, and polished.",
+    "raw_themes": [
+      "fragile nails",
+      "nail splitting",
+      "product disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0242",
+    "emotion": "amazon",
+    "sentence": "These are great but two of them arrived broken \u2639\ufe0f",
+    "raw_themes": [
+      "product review",
+      "damaged in transit",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0243",
+    "emotion": "amazon",
+    "sentence": "I thought this tapestry was grey and blue but it turns out the outer part is a navy blue, won\u2019t be keeping it because of that but it is pretty. However, it is a weird plastic material and is different from all others i\u2019ve ever seen.",
+    "raw_themes": [
+      "product dissatisfaction",
+      "material quality",
+      "color discrepancy"
+    ]
+  },
+  {
+    "item_id": "item_0244",
+    "emotion": "amazon",
+    "sentence": "It works OK for me at home, it is not a quality built item, no instructions you have to figure it out. There is a bit wobble on Knox stand both bottom and top tier. If i was gonna go on stage and do gigs I would not get this.",
+    "raw_themes": [
+      "product review",
+      "assembly issues",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0245",
+    "emotion": "amazon",
+    "sentence": "It\u2019s a garlic smasher , it\u2019s a ok tool ,deffinately not mush to have . Quality is so so , top came off after first use on the upper part , I needed to glue it back together .",
+    "raw_themes": [
+      "tool quality",
+      "product review",
+      "repair"
+    ]
+  },
+  {
+    "item_id": "item_0246",
+    "emotion": "amazon",
+    "sentence": "Package came completely beat up, I got this as a gift and the presentation is not what I want to present to my daughter as a gift. Truly disappointed!",
+    "raw_themes": [
+      "damaged packaging",
+      "gift",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0247",
+    "emotion": "amazon",
+    "sentence": "FLIMSY NOT VERY STICKY",
+    "raw_themes": [
+      "product quality",
+      "adhesion",
+      "material weakness"
+    ]
+  },
+  {
+    "item_id": "item_0248",
+    "emotion": "amazon",
+    "sentence": "Make sure you test this and test it again before using. I tested it but didnt think to flip it over and used it and there was a tiny pin hole that must have been on the flip side and ended up having to buy a new phone. Works great though if its not damaged/defective. I bought 2 and one worked great",
+    "raw_themes": [
+      "product testing",
+      "product defect",
+      "user error"
+    ]
+  },
+  {
+    "item_id": "item_0249",
+    "emotion": "amazon",
+    "sentence": "Smells good. It was smaller than expected therefore way overpriced for what you get. Not happy with it.",
+    "raw_themes": [
+      "product review",
+      "negative feedback",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0250",
+    "emotion": "amazon",
+    "sentence": "My Frenchie had no problems with the green color. He can hardly wait for his dinner. He\u2019s not a picky eater so he had no issue with the texture or color. He didn\u2019t chew dry kibble so he would always get choked and spit whole pieces up hours later. I switched him to canned food about 2 months ago. I found this food online and it seems to be a healthier option. Update: After about a month, my dog lost interest in this food. He would never walk away from his bowl with food still in it but he started doing that with this food. Unfortunately, the food search continues.",
+    "raw_themes": [
+      "pet food",
+      "picky eater",
+      "food aversion"
+    ]
+  },
+  {
+    "item_id": "item_0251",
+    "emotion": "amazon",
+    "sentence": "Sturdy but didn't help with my daughters servers disease.",
+    "raw_themes": [
+      "product review",
+      "medical condition",
+      "child health"
+    ]
+  },
+  {
+    "item_id": "item_0252",
+    "emotion": "amazon",
+    "sentence": "I'm giving this review 3-stars because it is a very well made bathing suit, very thick and good material but I ordered an xl and it was too small to even try on, I am a 40D bust and am 5 foot 3 inches usually fitting into a size 14 but this would fit someone more like a size 10, I am going to keep searching for one that will fit!",
+    "raw_themes": [
+      "sizing discrepancy",
+      "product review",
+      "material quality"
+    ]
+  },
+  {
+    "item_id": "item_0253",
+    "emotion": "amazon",
+    "sentence": "Love the colors and variety in colors, however, both packages were short by 10 pieces.",
+    "raw_themes": [
+      "product review",
+      "missing parts",
+      "customer dissatisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0254",
+    "emotion": "amazon",
+    "sentence": "Not alot of flavor, better to add to coffee",
+    "raw_themes": [
+      "flavor",
+      "coffee",
+      "additives"
+    ]
+  },
+  {
+    "item_id": "item_0255",
+    "emotion": "amazon",
+    "sentence": "I guess if you like to sink into a bed as opposed to staying on a soft top...this is for you. I thought it was hot and way too soft. And...it was not the super high density viscous elastic memory foam I had purchased 2 years ago. But, I was able to send it back with free shipping so I really appreciate that!",
+    "raw_themes": [
+      "product review",
+      "memory foam mattress",
+      "return policy"
+    ]
+  },
+  {
+    "item_id": "item_0256",
+    "emotion": "amazon",
+    "sentence": "When you brew coffee it\u2019s not hot, have to microwave it to heat it up!!",
+    "raw_themes": [
+      "coffee maker issue",
+      "appliance malfunction",
+      "beverage temperature"
+    ]
+  },
+  {
+    "item_id": "item_0257",
+    "emotion": "amazon",
+    "sentence": "Got it for layovers, haven't tried it yet",
+    "raw_themes": [
+      "travel",
+      "product review",
+      "anticipation"
+    ]
+  },
+  {
+    "item_id": "item_0258",
+    "emotion": "amazon",
+    "sentence": "Brown is faded and much smaller than anticipated. Would not recommend. Appear cheaply made.",
+    "raw_themes": [
+      "product quality",
+      "disappointment",
+      "negative review"
+    ]
+  },
+  {
+    "item_id": "item_0259",
+    "emotion": "amazon",
+    "sentence": "Got this for my daughter for Christmas. Doesn\u2019t really look like a unicorn...the. Ode looks like it\u2019s from a pig. But it\u2019s fluffy, colorful and warm.",
+    "raw_themes": [
+      "product review",
+      "gift",
+      "child"
+    ]
+  },
+  {
+    "item_id": "item_0260",
+    "emotion": "amazon",
+    "sentence": "Did not seem very sturdy and color seemed a bit distorted.",
+    "raw_themes": [
+      "product quality",
+      "color accuracy",
+      "durability"
+    ]
+  },
+  {
+    "item_id": "item_0261",
+    "emotion": "amazon",
+    "sentence": "Leaves residue on glass ware",
+    "raw_themes": [
+      "residue",
+      "glassware",
+      "cleaning issues"
+    ]
+  },
+  {
+    "item_id": "item_0262",
+    "emotion": "amazon",
+    "sentence": "I had to return this product as the screwdriver supplied was worthless to unscrew the screws on my Fitbit.",
+    "raw_themes": [
+      "product return",
+      "defective tool",
+      "fitbit repair"
+    ]
+  },
+  {
+    "item_id": "item_0263",
+    "emotion": "amazon",
+    "sentence": "I would buy it again.",
+    "raw_themes": [
+      "product satisfaction",
+      "repurchase intent"
+    ]
+  },
+  {
+    "item_id": "item_0264",
+    "emotion": "amazon",
+    "sentence": "I don't know if I am using them correctly but if you use them while welding you're going to get burned",
+    "raw_themes": [
+      "welding safety",
+      "product usage",
+      "burn hazard"
+    ]
+  },
+  {
+    "item_id": "item_0265",
+    "emotion": "amazon",
+    "sentence": "While this product arrives at an expected size, they shrunk to being too tight after just 1 wash",
+    "raw_themes": [
+      "product quality",
+      "laundry issues",
+      "sizing discrepancy"
+    ]
+  },
+  {
+    "item_id": "item_0266",
+    "emotion": "amazon",
+    "sentence": "Very flimsy not what I expected",
+    "raw_themes": [
+      "product quality",
+      "disappointment",
+      "flimsiness"
+    ]
+  },
+  {
+    "item_id": "item_0267",
+    "emotion": "amazon",
+    "sentence": "With this purchase I've learnt the poly isn't for me. I prefer cotton sheets. Some say these are breathable but I'm not a fan,",
+    "raw_themes": [
+      "product review",
+      "material preference",
+      "breathability"
+    ]
+  },
+  {
+    "item_id": "item_0268",
+    "emotion": "amazon",
+    "sentence": "Needs more earring space.",
+    "raw_themes": [
+      "earring storage",
+      "jewelry organization",
+      "space constraints"
+    ]
+  },
+  {
+    "item_id": "item_0269",
+    "emotion": "amazon",
+    "sentence": "Doesn\u2019t last even in small spaces.",
+    "raw_themes": [
+      "product quality",
+      "durability",
+      "small spaces"
+    ]
+  },
+  {
+    "item_id": "item_0270",
+    "emotion": "amazon",
+    "sentence": "First of all, ZAGG is not affiliated with amazon, so any zagg products listed on amazon are from 3rd party sellers. That being said-I was so disappointed when I got this keyboard as after 5 DAYS of charging it still would not work. I should\u2019ve taken the hint after the first 24 hours but I wanted it to work so badly. It was a faulty product, from a third party seller. Which is why I was going to give it one star, BUT I contacted zagg and told them the situation. They were happy to send me a replacement free of charge, and since the model I got was discontinued they sent me the updated model. All I had to do was send back my faulty keyboard. So for zagg customer service I\u2019ll give a couple stars.",
+    "raw_themes": [
+      "faulty product",
+      "customer service",
+      "third-party seller"
+    ]
+  },
+  {
+    "item_id": "item_0271",
+    "emotion": "amazon",
+    "sentence": "Great product and Quality. Not as deep as I would like: Optimistic is going to be perfect, but I would have bought the next size up:",
+    "raw_themes": [
+      "product review",
+      "product size",
+      "customer feedback"
+    ]
+  },
+  {
+    "item_id": "item_0272",
+    "emotion": "amazon",
+    "sentence": "This umbrella was fantastic at filtering the 110 degree AZ heat. It kept me from getting sunburned and also reduced the amount of heat coming through. However, it broke after one week of use. Returning it as a defective product. :(",
+    "raw_themes": [
+      "product review",
+      "product defect",
+      "return"
+    ]
+  },
+  {
+    "item_id": "item_0273",
+    "emotion": "amazon",
+    "sentence": "The shipping took forever. I was really appalled at the slow shipping -- as a Primer member. The feeder works. Saxton says it will be fine. The audio on the announcement should have just been omitted from the design, b/c it is terrible quality. Other than that, the feeder works correctly. You have to know military time to set it up. One last negative point: the operation buttons are TINY for setting it up, etc. Very small, so if you can't see well, it will be difficult. I have not bought batteries yet, but intend to. Saxton says, \"Quit complaining Mom, it's works great!\"",
+    "raw_themes": [
+      "shipping issues",
+      "product review",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0274",
+    "emotion": "amazon",
+    "sentence": "This slime was.... okay, but it does not have any shaving cream on top..which was disappointing.This slime also smells so much of chemicals it is hard to play with.Otherwise this feels very good.",
+    "raw_themes": [
+      "slime review",
+      "product quality",
+      "scent"
+    ]
+  },
+  {
+    "item_id": "item_0275",
+    "emotion": "amazon",
+    "sentence": "The material is thin and doesn\u2019t breath. Pretty sure they\u2019re not cotton.",
+    "raw_themes": [
+      "material quality",
+      "fabric type",
+      "breathability"
+    ]
+  },
+  {
+    "item_id": "item_0276",
+    "emotion": "amazon",
+    "sentence": "My hands don\u2019t work well so I have a hard time getting the lid locked on. Otherwise I like it. Holds a good amount and looks good.",
+    "raw_themes": [
+      "accessibility",
+      "ease of use",
+      "product design"
+    ]
+  },
+  {
+    "item_id": "item_0277",
+    "emotion": "amazon",
+    "sentence": "This clock is great for the price, I especially like how the text is white instead of a traditional red. However, the plug to it is rather cheap. It comes with a micro USB instead of a normal plug. It also doesn't come with an adapter.",
+    "raw_themes": [
+      "product review",
+      "electronics",
+      "power supply"
+    ]
+  },
+  {
+    "item_id": "item_0278",
+    "emotion": "amazon",
+    "sentence": "I bought the wrong insert, not their fault.",
+    "raw_themes": [
+      "customer error",
+      "product issue"
+    ]
+  },
+  {
+    "item_id": "item_0279",
+    "emotion": "amazon",
+    "sentence": "they pant legs are a lot wider then I expected.. ok for around the house.. I recently started buying clothes on amazon I think this was the last thing.. I end up returning most of the things I buy.. I feel like I'm only keeping these because the other stuff I recently ordered is even worse.",
+    "raw_themes": [
+      "clothing fit",
+      "online shopping experience",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0280",
+    "emotion": "amazon",
+    "sentence": "It wasn't the model number I ordered. I was looking for a office size keyboard. But it works.",
+    "raw_themes": [
+      "incorrect item received",
+      "keyboard",
+      "customer satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0281",
+    "emotion": "amazon",
+    "sentence": "It\u2019s a great product but my order came as 3 giant clumps that are difficult to break apart.",
+    "raw_themes": [
+      "product quality",
+      "packaging issue",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0282",
+    "emotion": "amazon",
+    "sentence": "The price was great, but yes, you get what you pay for. This is the thinnest paper I have ever purchased. I will not purchase due to that fact. If that is what you want, maybe to trace things, purchase. This is just my opinion.",
+    "raw_themes": [
+      "product review",
+      "paper quality",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0283",
+    "emotion": "amazon",
+    "sentence": "Yeah I figured it connects to the stand. Do you have a diagram you can send me?",
+    "raw_themes": [
+      "technical support",
+      "diagram request",
+      "device connection"
+    ]
+  },
+  {
+    "item_id": "item_0284",
+    "emotion": "amazon",
+    "sentence": "Takes two hands to assemble, but it is a good bargain greenhouse for my orchid.",
+    "raw_themes": [
+      "assembly",
+      "greenhouse",
+      "orchids"
+    ]
+  },
+  {
+    "item_id": "item_0285",
+    "emotion": "amazon",
+    "sentence": "I had a Solid State Drive failure within a few weeks of delivery. Called the service number, and it was replaced immediately with a new system install--still I had to transfer files, which I fortunately was able to recover with CHKDSK from the failed disk. (Though that took hours). The replacement drive was half the size of the original, however.",
+    "raw_themes": [
+      "SSD failure",
+      "data recovery",
+      "replacement issues"
+    ]
+  },
+  {
+    "item_id": "item_0286",
+    "emotion": "amazon",
+    "sentence": "The shell doesn't perfectly. it's not molded the same as the OEM shell, so I had to cut away a few small pieces to make it fit, and even after that it still doesn't fit quite right. I used triggers from a different kit and they rub up against the shell a bit, making them stick a little and feel iffy. The description also mentioned it would come with screws, but there were none packaged. It only came with the 2 screwdrivers required and a plastic lifter tool.",
+    "raw_themes": [
+      "product modification",
+      "ill-fitting parts",
+      "missing accessories"
+    ]
+  },
+  {
+    "item_id": "item_0287",
+    "emotion": "amazon",
+    "sentence": "My dog has noooo interest in this toy. It smells horrible of rubber. After cleaning it with water and airing it out for 3days it still smells to my nose. I tried adding a yummy cheese to entice my dog to play tug with me but nothing. If your dog is a heavy chewer than he might love this. For medium chewing dogs like mine even with me trying to turn it into a great game he has no interest. I don\u2019t know if it\u2019s the rubber smell as he will play with his Kong\u2019s just fine.",
+    "raw_themes": [
+      "dog toys",
+      "product review",
+      "smell"
+    ]
+  },
+  {
+    "item_id": "item_0288",
+    "emotion": "amazon",
+    "sentence": "Great toy for my son that is obsessed with Sesame Street. It is very quiet. You can barely hear it while the room is silent.",
+    "raw_themes": [
+      "children's toys",
+      "quiet operation",
+      "Sesame Street"
+    ]
+  },
+  {
+    "item_id": "item_0289",
+    "emotion": "amazon",
+    "sentence": "For $200 it looks like cheap metal. Does what it needs to but we still have someone push on the other end so we don't break the axle. It's almost just being used as a handle to pull. Other than that, I'm pleased.",
+    "raw_themes": [
+      "product quality",
+      "ease of use",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0290",
+    "emotion": "amazon",
+    "sentence": "Has a plastic tip in the top that scrapes the top of whatever you\u2019re trying to dust. Needs a lot more \u201cfluff\u201d to completely cover& pad the plastic point. I would\u2019ve kept it otherwise",
+    "raw_themes": [
+      "product design",
+      "design flaw",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0291",
+    "emotion": "amazon",
+    "sentence": "Does not roast coffee well",
+    "raw_themes": [
+      "coffee roasting",
+      "appliance performance"
+    ]
+  },
+  {
+    "item_id": "item_0292",
+    "emotion": "amazon",
+    "sentence": "Not fit for an adult but it\u2019s just right for a kid.... product is as expected though...",
+    "raw_themes": [
+      "product review",
+      "child suitability",
+      "adult suitability"
+    ]
+  },
+  {
+    "item_id": "item_0293",
+    "emotion": "amazon",
+    "sentence": "This game is so nostalgic. I bought it because I loved this game as a kid, but it is SO MUCH more difficult than I remember! Get ready for a challenge!",
+    "raw_themes": [
+      "nostalgia",
+      "difficulty",
+      "childhood memories"
+    ]
+  },
+  {
+    "item_id": "item_0294",
+    "emotion": "amazon",
+    "sentence": "I loved the way these socks felt. My only problem was the ankle part was too tight and made my ankles swell by the end of the day.",
+    "raw_themes": [
+      "sock comfort",
+      "tight fit",
+      "swelling"
+    ]
+  },
+  {
+    "item_id": "item_0295",
+    "emotion": "amazon",
+    "sentence": "Washed my car with this and its mostly hot and sunny here in arizona. so when i applied this and it dried it would leave dry water spots i dont know why. But it smells really good it just didnt work for me.",
+    "raw_themes": [
+      "car wash",
+      "product review",
+      "hard water spots"
+    ]
+  },
+  {
+    "item_id": "item_0296",
+    "emotion": "amazon",
+    "sentence": "The biggest flaw of this game are the pictures themselves. The title of the game is 4 Pics 1 Word but the picture quality is terrible. I have tried this game on multiple devices thinking it is the device but it is the game. If the picture quality were better I would give the game a higher rating.",
+    "raw_themes": [
+      "picture quality",
+      "game flaw",
+      "rating"
+    ]
+  },
+  {
+    "item_id": "item_0297",
+    "emotion": "amazon",
+    "sentence": "Not as big as I thought it was, but good enough for the price that I paid",
+    "raw_themes": [
+      "product review",
+      "value for money",
+      "customer satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0298",
+    "emotion": "amazon",
+    "sentence": "Not enough small rollers",
+    "raw_themes": [
+      "product feedback",
+      "missing parts",
+      "product design"
+    ]
+  },
+  {
+    "item_id": "item_0299",
+    "emotion": "amazon",
+    "sentence": "This is a cool organizer but it had a terrible smell for days after arrival. I bought two and put them outside for several days and the stench eventually dissipated.",
+    "raw_themes": [
+      "product review",
+      "odor",
+      "off-gassing"
+    ]
+  },
+  {
+    "item_id": "item_0300",
+    "emotion": "amazon",
+    "sentence": "Super cute... if I could get it on. Looked at the measurements and when it came in... the torso was short and it was soooo small.",
+    "raw_themes": [
+      "clothing fit",
+      "sizing discrepancy",
+      "disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0301",
+    "emotion": "amazon",
+    "sentence": "Updated Review August 2019 - The seller reached out to me very quickly and kindly sent me a newer replacement of these frames. He also explained the problem with the older version I had: the caps were causing the rust. In the newer version, apparently everything is stainless steel. It was really hard to get some of the old caps off (anti-theft did it's job pretty well) - not sure if it's worth the hassle. Though It's unfortunate I had to replace these, I'm really appreciative of the seller's support and hopeful these new ones hold up longer! Kudos to the seller for wanting to make things right in this situation. ORIGINAL REVIEW - July 2019: I was amazed how badly these rusted during the winter. They lasted a little over a year but didn't expect to replace them so soon. Also, the caps don't seem to stay on too well. Unfortunately I have to agree with other reviews - if you live in the snow, avoid these.",
+    "raw_themes": [
+      "product review",
+      "customer service",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0302",
+    "emotion": "amazon",
+    "sentence": "Good add on purchase",
+    "raw_themes": [
+      "product review",
+      "purchase experience"
+    ]
+  },
+  {
+    "item_id": "item_0303",
+    "emotion": "amazon",
+    "sentence": "The earrings are pretty, and they also came in a good packaging. I bought these earrings for my girlfriend as a surprise and she liked them.She really liked the unique design and how it was a four piece set. I liked them because of the price, it was a good gift for her and I'm satisfied with it.One thing to note though is that they might look really small on some peoples ears.",
+    "raw_themes": [
+      "product review",
+      "gift",
+      "earrings"
+    ]
+  },
+  {
+    "item_id": "item_0304",
+    "emotion": "amazon",
+    "sentence": "I should\u2019ve measured my cabinets before making the purchase because it was a lot smaller than I expected. But with that said, it\u2019s still a sturdy product and great for the price! I can keep a large and two small fry pans in the one, and a bunch of cutting boards/cookie sheet in the other.",
+    "raw_themes": [
+      "product review",
+      "kitchen organization",
+      "storage solution"
+    ]
+  },
+  {
+    "item_id": "item_0305",
+    "emotion": "amazon",
+    "sentence": "Haven't made any recipes yet. But it looks like a great cook book.",
+    "raw_themes": [
+      "cookbook review",
+      "first impressions"
+    ]
+  },
+  {
+    "item_id": "item_0306",
+    "emotion": "amazon",
+    "sentence": "This books consisted of a novella and a short story. The novella, as a stand alone, earns 5 stars in my opinion. I was not as interested in the short story; therefore, I gave the book as a whole only 4 stars. I will definitely look into more stories from Tessa Dare.",
+    "raw_themes": [
+      "book review",
+      "author recommendation",
+      "story rating"
+    ]
+  },
+  {
+    "item_id": "item_0307",
+    "emotion": "amazon",
+    "sentence": "Fun to play. Not too easy, but not too hard. Very addictive",
+    "raw_themes": [
+      "addictive",
+      "game difficulty",
+      "enjoyment"
+    ]
+  },
+  {
+    "item_id": "item_0308",
+    "emotion": "amazon",
+    "sentence": "My daughter really loves these. She's allergic to down and feather pillows but the typical poly FIL pillows are too high or too flat or don't give enough to make her comfy. These were perfect and affordable. Well done here!!",
+    "raw_themes": [
+      "allergies",
+      "product review",
+      "comfort"
+    ]
+  },
+  {
+    "item_id": "item_0309",
+    "emotion": "amazon",
+    "sentence": "There's a reason I stopped wearing one of these years ago. To be effective, they are impossible to get on and forget going to the ladies room! I will wear only when I have to for a brief time.",
+    "raw_themes": [
+      "discomfort",
+      "impracticality",
+      "limited use"
+    ]
+  },
+  {
+    "item_id": "item_0310",
+    "emotion": "amazon",
+    "sentence": "I enjoyed the book it just seemed to start out a little slow but the descriptions of the island with beautiful",
+    "raw_themes": [
+      "book review",
+      "pacing",
+      "descriptive language"
+    ]
+  },
+  {
+    "item_id": "item_0311",
+    "emotion": "amazon",
+    "sentence": "This product definitely works, but there's a little blue light that's always on. You can turn off the red light, but I can't find a way to turn off the blue one. Used it when I was trying to sell my home.",
+    "raw_themes": [
+      "product feedback",
+      "light indicator",
+      "user experience"
+    ]
+  },
+  {
+    "item_id": "item_0312",
+    "emotion": "amazon",
+    "sentence": "For some reason at my age, coffee doesn't work like it used to, so I have ONE piece of this gum with my coffee and it mildly wakes me up. I wouldn't suggest any more than one piece at a time.",
+    "raw_themes": [
+      "caffeine",
+      "energy",
+      "moderation"
+    ]
+  },
+  {
+    "item_id": "item_0313",
+    "emotion": "amazon",
+    "sentence": "Action packed movie with a great storyline.",
+    "raw_themes": [
+      "action film",
+      "storytelling",
+      "movie review"
+    ]
+  },
+  {
+    "item_id": "item_0314",
+    "emotion": "amazon",
+    "sentence": "Love it. Just wish the chain was a little longer and stronger.",
+    "raw_themes": [
+      "product feedback",
+      "jewelry",
+      "durability"
+    ]
+  },
+  {
+    "item_id": "item_0315",
+    "emotion": "amazon",
+    "sentence": "I saw reviews that stated this wig needed some trimming and minimal to no styling.. this couldn't be any more misleading! While the wig certainly did need some trimming but it was not styled at all. Shaking it around and ruffling it fresh out of the package does yield some very small results but be prepared to channel your inner hair stylist if you want this week to look perfect! I did the best I could.. and may have used some very unconventional methods to keep the wig styled.. but I am ultimately satisfied with the product and would totally recommend this to any of my cosplaying friends, especially at its price!",
+    "raw_themes": [
+      "wig styling",
+      "product review",
+      "cosplay"
+    ]
+  },
+  {
+    "item_id": "item_0316",
+    "emotion": "amazon",
+    "sentence": "Milano dark chocolate cookies never disappoint. Consistently good..Packing 2 in a bag with plastic \"boat\" guarantees no crumbled cookies when you take them on a hike",
+    "raw_themes": [
+      "product review",
+      "packaging",
+      "snack food"
+    ]
+  },
+  {
+    "item_id": "item_0317",
+    "emotion": "amazon",
+    "sentence": "The seller offers a great service. She helped me a lot. The product is very good. Perfect condition, didn't know how much I would enjoy this amusing and effective Does the job fine. Simple product but very effective.",
+    "raw_themes": [
+      "product review",
+      "seller praise",
+      "product satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0318",
+    "emotion": "amazon",
+    "sentence": "This product works great except for one thing. I have to get within 20 ft. of the thermometer to get the Bluetooth to connect. This works for me though because my greenhouse is very close to my house and I don't have to actually go outside to read it. But I only have one spot in the house to connect... I have only had this product for a short time so I'm not sure about the battery life yet.",
+    "raw_themes": [
+      "bluetooth connectivity",
+      "product range",
+      "battery life"
+    ]
+  },
+  {
+    "item_id": "item_0319",
+    "emotion": "amazon",
+    "sentence": "It is very nice but just wish it was softer fabric, kind of scratchy",
+    "raw_themes": [
+      "fabric quality",
+      "comfort",
+      "material feel"
+    ]
+  },
+  {
+    "item_id": "item_0320",
+    "emotion": "amazon",
+    "sentence": "I searched for a set up headphones for a long time and then I saw a YouTube video about these. The price point was the thing that got me first then I received them and was astounded by the sound quality. The only issue for me is that I think the ear cups could be a little bigger because extended wear causes me a little discomfort. I simply pull one ear off for a little bit. The battery life is incredible! It lasts for days with me listening to them on and for hours at a time. I would definitely purchase these again if I ever need to. You will be happy if you pull the trigger with your purchase. Oh and I forgot...your ears will get a little warm while wearing them because of the material.",
+    "raw_themes": [
+      "headphones",
+      "product review",
+      "sound quality"
+    ]
+  },
+  {
+    "item_id": "item_0321",
+    "emotion": "amazon",
+    "sentence": "Only had them installed for about a week and seems to work fine. I replaced the branded covers for generic ones though. The tamper resistant is kind of a pain if the plug is not 100% straight.",
+    "raw_themes": [
+      "installation experience",
+      "product modification",
+      "tamper resistance"
+    ]
+  },
+  {
+    "item_id": "item_0322",
+    "emotion": "amazon",
+    "sentence": "It is made well and adds fun to bath tub time.",
+    "raw_themes": [
+      "product review",
+      "bath time",
+      "childhood"
+    ]
+  },
+  {
+    "item_id": "item_0323",
+    "emotion": "amazon",
+    "sentence": "Easy to use and makes eating fresh pineapple more pleasurable.",
+    "raw_themes": [
+      "ease of use",
+      "food enjoyment",
+      "fresh produce"
+    ]
+  },
+  {
+    "item_id": "item_0324",
+    "emotion": "amazon",
+    "sentence": "It is great because it takes up less room but hard to pick up the marbles to move them. Wish it was a little bigger.",
+    "raw_themes": [
+      "product design",
+      "usability",
+      "size"
+    ]
+  },
+  {
+    "item_id": "item_0325",
+    "emotion": "amazon",
+    "sentence": "Good sprinkler, as described. Is pretty light weight, so think it might break easily, bu so far, so good, covers a large area.",
+    "raw_themes": [
+      "sprinkler review",
+      "product quality",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0326",
+    "emotion": "amazon",
+    "sentence": "Not as sticky as I would Have liked.",
+    "raw_themes": [
+      "product quality",
+      "adhesion",
+      "user satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0327",
+    "emotion": "amazon",
+    "sentence": "This product was super easy to install and mount to my Can-am 570 . I did need two washers to help with the mounting for the bolts but no big deal. Brightness was great and above my expectations. Really glad I bought a wiring harness to complete my installation.",
+    "raw_themes": [
+      "Product installation",
+      "Brightness",
+      "Wiring harness"
+    ]
+  },
+  {
+    "item_id": "item_0328",
+    "emotion": "amazon",
+    "sentence": "I ORDERED 2 OF THESE IN SILVER GREY THEY WERE TAUPE. I GAVE ONE SET AS A GIFT....SHE LOVED THEM THEY ARE REALLY NICE PILLOW CASES. WANTED TO ORDER TWO MORE BUT HAVE'NT BEEN ABLE TO CONNECT WITH THE SUPPLIER??",
+    "raw_themes": [
+      "product discrepancy",
+      "customer satisfaction",
+      "supplier contact issue"
+    ]
+  },
+  {
+    "item_id": "item_0329",
+    "emotion": "amazon",
+    "sentence": "I SAW THIS ON TV NOT BAD PORTRAYAL OF SUPERGIRL",
+    "raw_themes": [
+      "superhero",
+      "television",
+      "character portrayal"
+    ]
+  },
+  {
+    "item_id": "item_0330",
+    "emotion": "amazon",
+    "sentence": "Have used this for a few years before purchasing online. Same product, affordable and lasting size. Very content.",
+    "raw_themes": [
+      "product review",
+      "customer satisfaction",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0331",
+    "emotion": "amazon",
+    "sentence": "I really like the purse. Good size, fits perfect, and cute. One thing I wish was that it had a zipper. There is a flap to close it but a zipper would be better.",
+    "raw_themes": [
+      "product review",
+      "fashion accessory",
+      "feature request"
+    ]
+  },
+  {
+    "item_id": "item_0332",
+    "emotion": "amazon",
+    "sentence": "I used this to hang wedding keepsakes. I like that I can put irregularly sized things on it, like my brooch bouquet, and it has some flexibility. I was not sure how to assemble as it did not have instructions and that is why I gave 4 stars. The quality and appearance are great.",
+    "raw_themes": [
+      "product review",
+      "wedding keepsakes",
+      "assembly difficulty"
+    ]
+  },
+  {
+    "item_id": "item_0333",
+    "emotion": "amazon",
+    "sentence": "I really like the look of this. The size is less square than I thought it would be but I didn't really read the description. It came in a plastic bag and when I opened it the smell was strong. I'm not sure what the smell is. Dye? Packaging? It is currently airing out in hopes the smell will calm down. *its been over a week and this still has a significant chemical/due smell to it.",
+    "raw_themes": [
+      "product review",
+      "unpleasant odor",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0334",
+    "emotion": "amazon",
+    "sentence": "After seeing that the Garmin titanium band was $150, I picked one of these bad bois up for 30 bucks and it was a great choice. Build quality is pretty good, I\u2019m sure Garmin is better, but you can\u2019t beat the price. Only negative thing I have to say is that I had to take 5 links out of it for sizing and I have normal sized wrists.",
+    "raw_themes": [
+      "product review",
+      "value for money",
+      "watch accessories"
+    ]
+  },
+  {
+    "item_id": "item_0335",
+    "emotion": "amazon",
+    "sentence": "This book is really a well written.Everyone who will read this book will get pleasure to read this book.There are lots of valuable information on this book. The writer done a great job on this book.Read more",
+    "raw_themes": [
+      "book review",
+      "positive feedback",
+      "information"
+    ]
+  },
+  {
+    "item_id": "item_0336",
+    "emotion": "amazon",
+    "sentence": "This has a snug and comfortable fitting and secures on my ear. I can listen to music secretly while working. Pairing is easy. There is no indicator light after pairing, totally invisible. With one earbud, it leaves one ear open to keep aware of my surroundings.",
+    "raw_themes": [
+      "comfort and fit",
+      "discreet use",
+      "situational awareness"
+    ]
+  },
+  {
+    "item_id": "item_0337",
+    "emotion": "amazon",
+    "sentence": "I could get them to fit my seats in my 2016 Buick Encore cause of the arm rest on the driver seat plus they went on to tight.",
+    "raw_themes": [
+      "product fit",
+      "car accessories",
+      "installation issues"
+    ]
+  },
+  {
+    "item_id": "item_0338",
+    "emotion": "amazon",
+    "sentence": "The cat loves this. It created a great new perch for him and he spends a lot of time trying to get the pompoms. Just what I needed for him at a good price. I suggest this for medium to small cats.",
+    "raw_themes": [
+      "cat accessories",
+      "pet enrichment",
+      "product recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0339",
+    "emotion": "amazon",
+    "sentence": "U might need two cans if you have average sized rims 18s and up. So you will definitely need two cans to cover all rims and the everything evenly.",
+    "raw_themes": [
+      "product quantity",
+      "rim size",
+      "even coverage"
+    ]
+  },
+  {
+    "item_id": "item_0340",
+    "emotion": "amazon",
+    "sentence": "Great product! Strong detergent cleaning action. Read directions and follow. Be sure to wear gloves!",
+    "raw_themes": [
+      "product review",
+      "safety instructions",
+      "detergent"
+    ]
+  },
+  {
+    "item_id": "item_0341",
+    "emotion": "amazon",
+    "sentence": "Cheap, easy to use if not often. I used it once for a cosplay or two with a wig, and it didnt offer problems, but i noticed major ware to it after.",
+    "raw_themes": [
+      "product review",
+      "cosplay",
+      "wear and tear"
+    ]
+  },
+  {
+    "item_id": "item_0342",
+    "emotion": "amazon",
+    "sentence": "Use as sunscreen and instead of foundation",
+    "raw_themes": [
+      "sunscreen",
+      "foundation",
+      "cosmetics"
+    ]
+  },
+  {
+    "item_id": "item_0343",
+    "emotion": "amazon",
+    "sentence": "Nora Roberts wrote another good Eve and Rourke book. It kept my interest and I enjoyed the relationship of Eve and Rourke.",
+    "raw_themes": [
+      "book review",
+      "character relationship",
+      "author"
+    ]
+  },
+  {
+    "item_id": "item_0344",
+    "emotion": "amazon",
+    "sentence": "Isn\u2019t built the best. The rubber heads detached within the first use. Nothing glue can\u2019t solve, but not too happy. Other than that, you get a good variety of sizes for this price.",
+    "raw_themes": [
+      "product quality",
+      "minor defect",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0345",
+    "emotion": "amazon",
+    "sentence": "ended up being way larger than I thought, even though two sizes. The smaller ones fit my jeans and pants. The larger ones will have to be used on longer trips for my husbands jeans and pants. They are very floppy even when filled unless fully filled. They can be rolled up for storage when not in use.",
+    "raw_themes": [
+      "product review",
+      "sizing",
+      "storage"
+    ]
+  },
+  {
+    "item_id": "item_0346",
+    "emotion": "amazon",
+    "sentence": "Item served it\u2019s purpose and good price for the quantity. I don\u2019t think I would describe these as heavy duty.",
+    "raw_themes": [
+      "product review",
+      "value for money",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0347",
+    "emotion": "amazon",
+    "sentence": "There was a permanent air leak and I could not get a reading toward the end. I will say, however, that I did love this thing. I feel like I got my money's worth for the price. WHen my BP was in turmoil this got me through some tough times by keeping me informed of my state. Now that I have stabilized it doesnt work so great. Ultimately, I do feel i got my money's worth but if i needed this for long term BP monitoring, i would be giving a different review.",
+    "raw_themes": [
+      "product review",
+      "blood pressure monitor",
+      "customer satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0348",
+    "emotion": "amazon",
+    "sentence": "Some good and bad rocks, but enough good to make it worth it.",
+    "raw_themes": [
+      "mixed results",
+      "worthwhile",
+      "perseverance"
+    ]
+  },
+  {
+    "item_id": "item_0349",
+    "emotion": "amazon",
+    "sentence": "This one is action packed and so cool. It's even better than the first book because it brings the characters back to their disreputable roots. So fun!",
+    "raw_themes": [
+      "character development",
+      "action",
+      "sequel"
+    ]
+  },
+  {
+    "item_id": "item_0350",
+    "emotion": "amazon",
+    "sentence": "I cram a lot of cards in it with no problem, and use it primarily as a long wallet with the added bonus of holding the iPhone if I choose. I want fast access to my phone and don\u2019t want to fumble around in a pocket and try to pull out the wallet, and risk dropping the wallet and/or the phone on the ground. Purses \ud83d\udc5c probably OK",
+    "raw_themes": [
+      "wallet functionality",
+      "phone accessibility",
+      "storage capacity"
+    ]
+  },
+  {
+    "item_id": "item_0351",
+    "emotion": "amazon",
+    "sentence": "This is very basic switch, i need to get another cord to connect it to the tv, but otherwise I\u2019m very happy. I do wish it came with a short connection cord to the tv, it does not.",
+    "raw_themes": [
+      "product review",
+      "missing accessories",
+      "customer satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0352",
+    "emotion": "amazon",
+    "sentence": "Arrived in the condition it was advertised as. Quick and easy delivery",
+    "raw_themes": [
+      "product condition",
+      "delivery experience"
+    ]
+  },
+  {
+    "item_id": "item_0353",
+    "emotion": "amazon",
+    "sentence": "Love the actual product itself. What I don\u2019t like is the bottle. You can\u2019t squeeze the contents out. As for the wash and conditioner it\u2019s the best product on the market at an unbeatable price",
+    "raw_themes": [
+      "product review",
+      "packaging",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0354",
+    "emotion": "amazon",
+    "sentence": "I like the power of it, it's enough, but not too much that you will heat up your nail bed. The white high shine polisher wore after doing my 10 fingernails. There is a seam that curls up and separates, therefore then peels up. Even considering this, I would purchase again for the price.",
+    "raw_themes": [
+      "product review",
+      "nail care",
+      "product defect"
+    ]
+  },
+  {
+    "item_id": "item_0355",
+    "emotion": "amazon",
+    "sentence": "Not as much mint as I would prefer.",
+    "raw_themes": [
+      "taste",
+      "preference",
+      "mint"
+    ]
+  },
+  {
+    "item_id": "item_0356",
+    "emotion": "amazon",
+    "sentence": "Wish they held a charge longer than 3-4 hours as I really like then. But I need something that is at least 5-6 as I work 10-11 hour days. I don\u2019t mind charging once. But don\u2019t want to have to over and over each day. They are light, fit well and have a good sound. Will have to return and am sad to have to",
+    "raw_themes": [
+      "battery life",
+      "product return",
+      "daily use"
+    ]
+  },
+  {
+    "item_id": "item_0357",
+    "emotion": "amazon",
+    "sentence": "This is a very nice looking cane that gets attention. There was a label on it that was almost impossible to remove. The cane tip cracked the first time I used it.",
+    "raw_themes": [
+      "product review",
+      "product quality",
+      "packaging"
+    ]
+  },
+  {
+    "item_id": "item_0358",
+    "emotion": "amazon",
+    "sentence": "Very good size (larger than I expected) and the material seems sturdy. It would be nice if there was a little bit more support. Still does the job though!",
+    "raw_themes": [
+      "product review",
+      "material quality",
+      "product support"
+    ]
+  },
+  {
+    "item_id": "item_0359",
+    "emotion": "amazon",
+    "sentence": "Overall liked the product. As stated in other reviews, easy to remove and must remove to charge. Pros: feel like watch is protected, easy to remove, clear so watch color still visible. Cons: must remove for activities in the water or water gets under and reduces vision and touch screen capability. Inside scratched when drying, and is now visible on the screen. When removed can be hard to find due to clear color.",
+    "raw_themes": [
+      "product review",
+      "product design",
+      "usability issues"
+    ]
+  },
+  {
+    "item_id": "item_0360",
+    "emotion": "amazon",
+    "sentence": "Worked well but the XL was a little small for our large 100 lb. Lab.",
+    "raw_themes": [
+      "product sizing",
+      "pet supplies",
+      "customer feedback"
+    ]
+  },
+  {
+    "item_id": "item_0361",
+    "emotion": "amazon",
+    "sentence": "Larger than I thought",
+    "raw_themes": [
+      "size",
+      "expectation vs. reality"
+    ]
+  },
+  {
+    "item_id": "item_0362",
+    "emotion": "amazon",
+    "sentence": "I wish these companies would offer these in a wider variaty of colors. I hated the fact that it only came in black.",
+    "raw_themes": [
+      "product colors",
+      "limited options",
+      "customer feedback"
+    ]
+  },
+  {
+    "item_id": "item_0363",
+    "emotion": "amazon",
+    "sentence": "It compresses well, very comfortable to wear walking around, it does ride up often if you bend over,very stretchy I am a size 50 chest 300 pounds I\u2019m 5\u201d10 and I got a 2x it\u2019s pretty decent",
+    "raw_themes": [
+      "product review",
+      "sizing",
+      "comfort"
+    ]
+  },
+  {
+    "item_id": "item_0364",
+    "emotion": "amazon",
+    "sentence": "The mirror and the wood surface are at the same level. The mirror can easily be scratch, should be recessed a bit. Otherwise nicely done.",
+    "raw_themes": [
+      "product design",
+      "product feedback",
+      "product improvement"
+    ]
+  },
+  {
+    "item_id": "item_0365",
+    "emotion": "amazon",
+    "sentence": "Would fit a 5.5 or 6 shoe size.",
+    "raw_themes": [
+      "shoe size",
+      "footwear",
+      "sizing"
+    ]
+  },
+  {
+    "item_id": "item_0366",
+    "emotion": "amazon",
+    "sentence": "Cheaply built. Works great for the price. Does not hold up for more than 3 to 4 years in the shower.",
+    "raw_themes": [
+      "product review",
+      "durability",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0367",
+    "emotion": "amazon",
+    "sentence": "I actually installed this unit on a tractor instead, kind of test-driving a theory... Turned out that it really offers a nice view off to the side as well as rearward, so it worked out like I hoped for watching offset implements not directly behind the tractor. I'm still getting used to where not to look when backing up though - only one close call backing into a building so far. No substitute for physically turning around.",
+    "raw_themes": [
+      "product review",
+      "farm equipment",
+      "installation"
+    ]
+  },
+  {
+    "item_id": "item_0368",
+    "emotion": "amazon",
+    "sentence": "This case is very light but completely protective of the phone. All of the openings built into the case allow full access to all the phone's features.",
+    "raw_themes": [
+      "phone case",
+      "protection",
+      "accessibility"
+    ]
+  },
+  {
+    "item_id": "item_0369",
+    "emotion": "amazon",
+    "sentence": "This was gift for my grandson. He loved it!",
+    "raw_themes": [
+      "gift",
+      "grandson",
+      "positive feedback"
+    ]
+  },
+  {
+    "item_id": "item_0370",
+    "emotion": "amazon",
+    "sentence": "This is a beautiful good quality nice bangle! but for my small wrist it won't stay in one place it will definitely fits for someone who has a medium sized wrist. So I'll keep this nice gift to give to my family who can use it.",
+    "raw_themes": [
+      "product review",
+      "gift giving",
+      "wrist size"
+    ]
+  },
+  {
+    "item_id": "item_0371",
+    "emotion": "amazon",
+    "sentence": "I bought both the black and grey versions in size medium. I imagined that might be snug but not uncomfortable (postpartum tummy). I\u2019m am losing weight and didn\u2019t want to chance the large being too big in a few months. However the black fit as expected while the grey is tighter. I\u2019m keeping both as I do think I can wear the grey, I\u2019ll just have to wear tops to camouflage the muffin top it creates. I am 5\u2019 2\u201d and they both go to just below my knee and they fall from the waist nicely with good draping. For the price, these skirts are a good deal depending on what you need (and if the sizing works). I needed basic neutrals in a fabric suitable for work. The fabric isn\u2019t super great, but it\u2019s comfortable and seems durable. Jersey knit skirts are great but they often don\u2019t pair well with a blouse in dressier fabrics. I also needed skirts at or just below the knee so I could comfortably wear them to work. I can mix and match enough tops with these to be able to get a lot of wear out of them without tights and still look professional/business casual. But I can also wear these in the cooler months with tights and/or knee boots. Without tights I can wear a dressier shoe like a kitten heel or wedge. But I can also wear less dressy sandals. I hope this review is helpful.",
+    "raw_themes": [
+      "clothing fit",
+      "workwear",
+      "versatility"
+    ]
+  },
+  {
+    "item_id": "item_0372",
+    "emotion": "amazon",
+    "sentence": "It was bigger than I expected. However good quality.",
+    "raw_themes": [
+      "product review",
+      "quality",
+      "size"
+    ]
+  },
+  {
+    "item_id": "item_0373",
+    "emotion": "amazon",
+    "sentence": "Got it fast. Great to carry on your lanyard, struggling a little bit to open and close, maybe because it\u2019s new and needs to be broken in. Wish there were more colors to choose from. I\u2019d order all pink!",
+    "raw_themes": [
+      "product review",
+      "ease of use",
+      "color options"
+    ]
+  },
+  {
+    "item_id": "item_0374",
+    "emotion": "amazon",
+    "sentence": "took 2 of these and stay up 40 hours, but very jittery",
+    "raw_themes": [
+      "insomnia",
+      "side effects",
+      "stimulants"
+    ]
+  },
+  {
+    "item_id": "item_0375",
+    "emotion": "amazon",
+    "sentence": "This device is functional and has nice features. The clips are small and a bit hard to attach to anything of size but you can do what you need to do. Fantastic value.",
+    "raw_themes": [
+      "device review",
+      "usability",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0376",
+    "emotion": "amazon",
+    "sentence": "During the cold war people were given some training on how to react. In this day and age we are more divided and therefore more vulnerable than ever before. This book is a warning, it does not have to be prophecy. Americans in general have been encouraged to let others take control and tell them what to do. If there is no telephone or internet to follow, would you know what to do?",
+    "raw_themes": [
+      "cold war",
+      "vulnerability",
+      "preparedness"
+    ]
+  },
+  {
+    "item_id": "item_0377",
+    "emotion": "amazon",
+    "sentence": "Beautiful color and very soft! Even gave it 4 stars. I absolutely loved this wig but I had to return it because the cut is too choppy in the back.",
+    "raw_themes": [
+      "product review",
+      "wig",
+      "haircut"
+    ]
+  },
+  {
+    "item_id": "item_0378",
+    "emotion": "amazon",
+    "sentence": "Quick read which gives a good first introduction to Blockchain. It motivates to read and learn more in different areas. Thanks Artemis Caro for wrote a helpful book. Thanks .",
+    "raw_themes": [
+      "blockchain",
+      "book review",
+      "introduction to technology"
+    ]
+  },
+  {
+    "item_id": "item_0379",
+    "emotion": "amazon",
+    "sentence": "Fits Pixel 3a perfectly. Could have sworn the description said doesn't show finger prints but it absolutely does.",
+    "raw_themes": [
+      "product review",
+      "fingerprints",
+      "product description"
+    ]
+  },
+  {
+    "item_id": "item_0380",
+    "emotion": "amazon",
+    "sentence": "Just what I need to get telemetry from my Frsky receiver to the F4 flight controller.",
+    "raw_themes": [
+      "RC telemetry",
+      "Frsky receiver",
+      "F4 flight controller"
+    ]
+  },
+  {
+    "item_id": "item_0381",
+    "emotion": "amazon",
+    "sentence": "This product would interfere with my vision to the point I had to stop using it.",
+    "raw_themes": [
+      "product defect",
+      "vision impairment",
+      "discontinued use"
+    ]
+  },
+  {
+    "item_id": "item_0382",
+    "emotion": "amazon",
+    "sentence": "good/different pics daily",
+    "raw_themes": [
+      "daily content",
+      "photography",
+      "variety"
+    ]
+  },
+  {
+    "item_id": "item_0383",
+    "emotion": "amazon",
+    "sentence": "Have been using it for about 2 weeks and see some changes. Excited to see more changes by the time I finish the bottle.",
+    "raw_themes": [
+      "product satisfaction",
+      "early results",
+      "future expectations"
+    ]
+  },
+  {
+    "item_id": "item_0384",
+    "emotion": "amazon",
+    "sentence": "Nice entertaining toy. My nephew loved the item and engaged in building the toy",
+    "raw_themes": [
+      "toy",
+      "child engagement",
+      "positive experience"
+    ]
+  },
+  {
+    "item_id": "item_0385",
+    "emotion": "amazon",
+    "sentence": "Love these bowls This is the second set I have bought. They work great. They are microwave safe.",
+    "raw_themes": [
+      "product review",
+      "kitchenware",
+      "microwave safe"
+    ]
+  },
+  {
+    "item_id": "item_0386",
+    "emotion": "amazon",
+    "sentence": "It does great most of the year. We live in Illinois so between September and December the fleas get pretty bad. We still have some problems with the fleas during these months. Overall its a good product.",
+    "raw_themes": [
+      "product review",
+      "seasonal pest issues",
+      "flea control"
+    ]
+  },
+  {
+    "item_id": "item_0387",
+    "emotion": "amazon",
+    "sentence": "This book is really great especially for beginners. I like this book in light of the fact that there are numerous certainties and thoughts regarding air fryer.",
+    "raw_themes": [
+      "book review",
+      "air fryer",
+      "beginner friendly"
+    ]
+  },
+  {
+    "item_id": "item_0388",
+    "emotion": "amazon",
+    "sentence": "very good, but pricey.",
+    "raw_themes": [
+      "product review",
+      "cost",
+      "quality"
+    ]
+  },
+  {
+    "item_id": "item_0389",
+    "emotion": "amazon",
+    "sentence": "Sounds good and fits my hand well!!!",
+    "raw_themes": [
+      "product satisfaction",
+      "ergonomics",
+      "comfort"
+    ]
+  },
+  {
+    "item_id": "item_0390",
+    "emotion": "amazon",
+    "sentence": "(it was the downloaded app that was the problem) The price was definitely right for my \"excursion\" into mart plugs. With what I thought was the GOSUND APP, I almost returned thee plugs: I am glad I did not. (Use the Smart life app by TUYA and not the GOSUND app) I looked up \"smart life/go smart app\" and downloaded the GOSUND app and, had nothing but problems trying to connect. I was frustrated, as the app would not connect or, would freeze. after reading the comments, and seeing many bad reviews I decided to download the smart life app by TUYA and it connected easily and now works great. Its a nice \"toy\" and addition to a seldom used living room, and now my bedroom. the only problem might be that once turned off, you cannot manually turn ON a device connected to the plug if needed.",
+    "raw_themes": [
+      "smart plug app issues",
+      "GOSUND app problems",
+      "Smart Life app solution"
+    ]
+  },
+  {
+    "item_id": "item_0391",
+    "emotion": "amazon",
+    "sentence": "I loved this product and have expanded my workouts thanks to these babies",
+    "raw_themes": [
+      "product satisfaction",
+      "workout improvement",
+      "fitness expansion"
+    ]
+  },
+  {
+    "item_id": "item_0392",
+    "emotion": "amazon",
+    "sentence": "This is so pretty. I love the color! I do wish it was more of an oversized king quilt but it\u2019s still gorgeous. It\u2019s nice and light which is why I bought it.",
+    "raw_themes": [
+      "product review",
+      "aesthetics",
+      "size"
+    ]
+  },
+  {
+    "item_id": "item_0393",
+    "emotion": "amazon",
+    "sentence": "Good coffee for the $",
+    "raw_themes": [
+      "coffee",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0394",
+    "emotion": "amazon",
+    "sentence": "A bit more noisy than my other ceiling fans.",
+    "raw_themes": [
+      "noise",
+      "ceiling fans",
+      "product comparison"
+    ]
+  },
+  {
+    "item_id": "item_0395",
+    "emotion": "amazon",
+    "sentence": "This product is fine for the price. It charges the device. The charger is about 3-4x lighter than a apple's original charger. This usually indicates that they skimped out on parts inside. Feels ~50% of it is empty. Just unplug it when you're not using it to be safe. I saw people had sparking issues, they likely don't have a good power regulator in the charger and it might only work for 60w.",
+    "raw_themes": [
+      "product review",
+      "charger issues",
+      "product safety"
+    ]
+  },
+  {
+    "item_id": "item_0396",
+    "emotion": "amazon",
+    "sentence": "Would have been 5 star but the adhesive they use on the label was impossible for me to get fully removed I love this thing, it is a great quality board. I needed a smaller board to go with my big one. This is a perfect compliment to the large one I have When I replace that large board,l I will be looking to this company for its replacement",
+    "raw_themes": [
+      "product review",
+      "adhesive issue",
+      "product satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0397",
+    "emotion": "amazon",
+    "sentence": "This does exactly what it is supposed to do. It's plastic, as are many products these days. I have no problems with it, yet, but since it's plastic, I cannot see this lasting forever like old metal tools used to. Also, it would be nice if it was designed with a cutout / opening so the measurement could be read from both sides.",
+    "raw_themes": [
+      "product review",
+      "material quality",
+      "design suggestion"
+    ]
+  },
+  {
+    "item_id": "item_0398",
+    "emotion": "amazon",
+    "sentence": "This is currently my favorite exfoliator. It leaves my skin very smooth. I like the smell and grainy texture. The one thing I don't like is the packaging. It comes in wasteful little pods that have to be taped shut to use more than once.",
+    "raw_themes": [
+      "exfoliator review",
+      "product packaging",
+      "skin smoothness"
+    ]
+  },
+  {
+    "item_id": "item_0399",
+    "emotion": "amazon",
+    "sentence": "Love these little mugs. I was looking for a new coffee mug and picked it for the flip top lid because I find the other styles too hard to keep clean. This mug keeps drinks warm for hours! And seals really well too. We have four of these now because we like back ups when we inevitably leave one at work. I will say that one of the mugs had a sealing issue at first because the rubber insert was different from the others we received, but we ended up swapping it out for the rubber band on the straw lid top and it now works just fine to keep our coffee from spilling!",
+    "raw_themes": [
+      "product review",
+      "coffee mug",
+      "product satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0400",
+    "emotion": "amazon",
+    "sentence": "Like any good Biblical fiction, this makes me want to re read the Biblical account. Thank you for the hours of research this novel shows.",
+    "raw_themes": [
+      "biblical fiction",
+      "research",
+      "novel appreciation"
+    ]
+  },
+  {
+    "item_id": "item_0401",
+    "emotion": "amazon",
+    "sentence": "Ah! So excited that I bought this. It looks amazing just sitting at home in my pool. It's so cute to just have floating around during a party. I love this! My daughter's are thrilled as well.",
+    "raw_themes": [
+      "product satisfaction",
+      "pool accessory",
+      "family enjoyment"
+    ]
+  },
+  {
+    "item_id": "item_0402",
+    "emotion": "amazon",
+    "sentence": "Excellent with good potency. I'd buy again.",
+    "raw_themes": [
+      "product review",
+      "potency",
+      "repurchase intent"
+    ]
+  },
+  {
+    "item_id": "item_0403",
+    "emotion": "amazon",
+    "sentence": "The most comfortable sneakers I ever have",
+    "raw_themes": [
+      "comfort",
+      "sneakers",
+      "positive experience"
+    ]
+  },
+  {
+    "item_id": "item_0404",
+    "emotion": "amazon",
+    "sentence": "Sister needed these and i found them on Amazon. Vary happy",
+    "raw_themes": [
+      "online shopping",
+      "family",
+      "satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0405",
+    "emotion": "amazon",
+    "sentence": "I bought this seat cover, and I can see and feel the superior quality. It can protect my original leather seat cover from dog\u2019s paws. I bought my new car recently, and I accidentally spilled juice on the seat cover. With a wet paper towel, I wiped it off very easily with no grease remained. The product comes with a barrier bag that can store little things which can be lost easily. Putting the storage bag between car seats can stop dog leaning their heads to the front seats. Overall, this seat cover is a great design that is durable, useful and pretty. Highly recommend :)",
+    "raw_themes": [
+      "product review",
+      "car accessories",
+      "pet accessories"
+    ]
+  },
+  {
+    "item_id": "item_0406",
+    "emotion": "amazon",
+    "sentence": "My floors look shiny and new! My only recommendation would be to wait as long as possible before moving furniture back on to the floor. I waited the recommended time, and put some scratches into the wax. All I had to do was go over it again.",
+    "raw_themes": [
+      "floor care",
+      "product recommendation",
+      "scratches"
+    ]
+  },
+  {
+    "item_id": "item_0407",
+    "emotion": "amazon",
+    "sentence": "I love this make up brushes. I had my other set for years and I needed new ones. The color is really pretty and it\u2019s good quality. The handles have this notch that make applying make up easy.",
+    "raw_themes": [
+      "makeup brushes",
+      "product quality",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0408",
+    "emotion": "amazon",
+    "sentence": "I absolutely loved this dress in red!! I ordered a Medium and so glad I did. I did have to adjust a bit because of the bra I wore but if I had gotten a small it would've been too tight for me. I will definitely order this dress again in a different color!!",
+    "raw_themes": [
+      "product review",
+      "sizing",
+      "repurchase intent"
+    ]
+  },
+  {
+    "item_id": "item_0409",
+    "emotion": "amazon",
+    "sentence": "Disposable cutlery reminds me of my previous employer and is not cost-effective and is \"disposable.\" Half the time, I would find the plastic cutlery breaking on me. This portable cutlery set is amazing! The utensils are durable, convenient, easy to clean, and better for the environment. Thank you!",
+    "raw_themes": [
+      "cutlery",
+      "product review",
+      "sustainability"
+    ]
+  },
+  {
+    "item_id": "item_0410",
+    "emotion": "amazon",
+    "sentence": "This extender does exactly what I hoped for. The U.S. company is fantastic to talk to and their tech support easily walked me through the one set up question I had. This it AC750 Dual Band Wi-Fi Range Extender is as described.",
+    "raw_themes": [
+      "Wi-Fi extender",
+      "tech support",
+      "product satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0411",
+    "emotion": "amazon",
+    "sentence": "If you're looking to class up your whiskey and you are one of discerning tastes but limited financial resources, get this set. It won't break the bank, so you can go ahead and splurge on that top shelf bourbon and a box of nice cigars. It will perform the task at hand in classing up your drinking time. That being said, it cannot help you if you're a hipster... in which case you'd probably just be drinking your whiskey with a mixer and smoking a menthol cigarette, because you really don't like the taste of your sin, but you think it makes your mustache look cool. You should probably go back to drinking vodka- cran through a tiny straw anyway. For everyone else, this is a great buy. You will not be disappointed.",
+    "raw_themes": [
+      "whiskey accessories",
+      "affordability",
+      "gifting"
+    ]
+  },
+  {
+    "item_id": "item_0412",
+    "emotion": "amazon",
+    "sentence": "Ai like everything and am delighted with the quality, look and fit.",
+    "raw_themes": [
+      "product satisfaction",
+      "positive feedback",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0413",
+    "emotion": "amazon",
+    "sentence": "Great folders. Durable, colorful, and perfect for storing individual assignments.",
+    "raw_themes": [
+      "durable folders",
+      "colorful folders",
+      "assignment storage"
+    ]
+  },
+  {
+    "item_id": "item_0414",
+    "emotion": "amazon",
+    "sentence": "These screen protectors work well. They were the correct size and easy to install",
+    "raw_themes": [
+      "screen protector",
+      "ease of use",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0415",
+    "emotion": "amazon",
+    "sentence": "I use this product to light a glass sculpture. The sculpture weights 25lbs and this plate holds up well to the weight. The description on Amazon is not quite correct. The Amazon description says the light plate uses four AA batteries. It actually uses three. Also, the plate I received also has a USB plug and cord. The Amazon description does not include this.",
+    "raw_themes": [
+      "product review",
+      "product description accuracy",
+      "battery life"
+    ]
+  },
+  {
+    "item_id": "item_0416",
+    "emotion": "amazon",
+    "sentence": "I like the double wall design. It's very beautiful. It also suits the use of hot and cold. Clean cups by hand or in the dishwasher",
+    "raw_themes": [
+      "double wall design",
+      "hot and cold use",
+      "cleaning options"
+    ]
+  },
+  {
+    "item_id": "item_0417",
+    "emotion": "amazon",
+    "sentence": "Looks perfect in my warm industrial living room",
+    "raw_themes": [
+      "interior design",
+      "industrial style",
+      "living room"
+    ]
+  },
+  {
+    "item_id": "item_0418",
+    "emotion": "amazon",
+    "sentence": "I really like this stop watch! I bought it to help my great nephew train for track. He's only 6 but has taken a liking to running and always wants to know how well he's doing and how much he's improving. Love that it's waterproof and shockproof and the large display makes it easy for my old eyes to see the numbers lol! The price was very reasonable and it arrived on time!",
+    "raw_themes": [
+      "product review",
+      "youth sports",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0419",
+    "emotion": "amazon",
+    "sentence": "I bought this for my friends 5 year old kid. His mom told me yesterday that hes been playing non stop and throwing away all his other toys. hes been playing for at least 2 hours a day. This is also a great toy for thinking and exercises childrens mind. Thinking about buying another one .",
+    "raw_themes": [
+      "child development",
+      "gift ideas",
+      "toy review"
+    ]
+  },
+  {
+    "item_id": "item_0420",
+    "emotion": "amazon",
+    "sentence": "I like how easy it is to charge and to connect to my phone. Now I don\u2019t have to worry about my phone dying all the time.",
+    "raw_themes": [
+      "charging",
+      "connectivity",
+      "battery life"
+    ]
+  },
+  {
+    "item_id": "item_0421",
+    "emotion": "amazon",
+    "sentence": "The fit like a dream. The 2x is def a 3x but fit me perfect.",
+    "raw_themes": [
+      "clothing fit",
+      "sizing discrepancy",
+      "positive experience"
+    ]
+  },
+  {
+    "item_id": "item_0422",
+    "emotion": "amazon",
+    "sentence": "Exactly as pictured. Easy to use and looks great.",
+    "raw_themes": [
+      "product review",
+      "ease of use",
+      "aesthetics"
+    ]
+  },
+  {
+    "item_id": "item_0423",
+    "emotion": "amazon",
+    "sentence": "Seems very durable for so many pockets",
+    "raw_themes": [
+      "durability",
+      "pockets",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0424",
+    "emotion": "amazon",
+    "sentence": "Love this! Good quality and seems to be working very well. No issues yet",
+    "raw_themes": [
+      "product satisfaction",
+      "positive review",
+      "product quality"
+    ]
+  },
+  {
+    "item_id": "item_0425",
+    "emotion": "amazon",
+    "sentence": "My son is very picky. And he loves these boots. That makes me very happy, not to mention they are very warm.",
+    "raw_themes": [
+      "product review",
+      "parental satisfaction",
+      "children's apparel"
+    ]
+  },
+  {
+    "item_id": "item_0426",
+    "emotion": "amazon",
+    "sentence": "Works great, Arrived super quick, would buy from again.",
+    "raw_themes": [
+      "product review",
+      "shipping speed",
+      "customer satisfaction"
+    ]
+  },
+  {
+    "item_id": "item_0427",
+    "emotion": "amazon",
+    "sentence": "Probably one of the best units out there...Keep it charged and stored in your vehicle...If your ever in a situation were your vehicle's battery went dead and your somewhat stranded without assistants...this HALO Bolt Charger saves the day. Would keep one in every vehicle...",
+    "raw_themes": [
+      "car battery charger",
+      "emergency preparedness",
+      "product recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0428",
+    "emotion": "amazon",
+    "sentence": "Really handy to have. Wound up using a lot since having to cut wires for fuses and kill switches. Got real good at crimping",
+    "raw_themes": [
+      "electrical work",
+      "tool use",
+      "skill development"
+    ]
+  },
+  {
+    "item_id": "item_0429",
+    "emotion": "amazon",
+    "sentence": "Easy to clean and use.",
+    "raw_themes": [
+      "ease of use",
+      "cleaning"
+    ]
+  },
+  {
+    "item_id": "item_0430",
+    "emotion": "amazon",
+    "sentence": "They are a bright red and are not to long.",
+    "raw_themes": [
+      "color",
+      "length",
+      "physical description"
+    ]
+  },
+  {
+    "item_id": "item_0431",
+    "emotion": "amazon",
+    "sentence": "Have been used my new headphones for a period of time. So far so good. Sound is not the best but good enough to listen to some normal music. (If you are a music lover, I think you should spend more over 30 dollars.) This earbuds works fine with my iPhone 7, easy to pair and connect. Wear them every day when I was free, listening to music will put me in a good mood. I do enjoy with this headphones. Recommend it to some people who just want to get for daily use like me. 5 stars without doubt.",
+    "raw_themes": [
+      "product review",
+      "headphones",
+      "daily use"
+    ]
+  },
+  {
+    "item_id": "item_0432",
+    "emotion": "amazon",
+    "sentence": "They were a little tough to get on. But then again all compression socks are. They are working wonders on my daughters feet and legs, in 3 days the swelling has gone down and they are almost back to normal. She said they are comfortable too.",
+    "raw_themes": [
+      "compression socks",
+      "swelling reduction",
+      "comfort"
+    ]
+  },
+  {
+    "item_id": "item_0433",
+    "emotion": "amazon",
+    "sentence": "Thank you, have it on RIGHT NOW.... Love It!",
+    "raw_themes": [
+      "gratitude",
+      "satisfaction",
+      "immediate experience"
+    ]
+  },
+  {
+    "item_id": "item_0434",
+    "emotion": "amazon",
+    "sentence": "Stopped high eye pressure. Doctor made it sound like it was not possible but this product cut my eye pressure in half.",
+    "raw_themes": [
+      "eye pressure",
+      "alternative medicine",
+      "doctor skepticism"
+    ]
+  },
+  {
+    "item_id": "item_0435",
+    "emotion": "amazon",
+    "sentence": "Awesome product. As seen in my picture, you can tell where I stopped for a photo opp. Made my 1987 Bayliner look new again!",
+    "raw_themes": [
+      "product review",
+      "boat restoration",
+      "nostalgia"
+    ]
+  },
+  {
+    "item_id": "item_0436",
+    "emotion": "amazon",
+    "sentence": "Bought this for a colleague and she really liked it.",
+    "raw_themes": [
+      "gift",
+      "positive feedback"
+    ]
+  },
+  {
+    "item_id": "item_0437",
+    "emotion": "amazon",
+    "sentence": "we use it 2-3 times a week. Its quick and good",
+    "raw_themes": [
+      "frequency of use",
+      "product satisfaction",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0438",
+    "emotion": "amazon",
+    "sentence": "27. active for 11 years. never had one break on me",
+    "raw_themes": [
+      "product durability",
+      "long-term use",
+      "reliability"
+    ]
+  },
+  {
+    "item_id": "item_0439",
+    "emotion": "amazon",
+    "sentence": "This heater is great. Fits right in the cup holder and stays on even when its bumpy. Highly recommended.",
+    "raw_themes": [
+      "product review",
+      "car accessory",
+      "heater"
+    ]
+  },
+  {
+    "item_id": "item_0440",
+    "emotion": "amazon",
+    "sentence": "This product is everything that it said it was. I am very happy with the product and and the shipper.",
+    "raw_themes": [
+      "product satisfaction",
+      "shipping experience",
+      "customer review"
+    ]
+  },
+  {
+    "item_id": "item_0441",
+    "emotion": "amazon",
+    "sentence": "Holds tons of memory",
+    "raw_themes": [
+      "memory capacity",
+      "storage"
+    ]
+  },
+  {
+    "item_id": "item_0442",
+    "emotion": "amazon",
+    "sentence": "Love this! Like the different speeds it offers and the extra long air cord. Use this compressor over the luminess compressor that I received with the kit I purchased.",
+    "raw_themes": [
+      "product review",
+      "airbrush compressor",
+      "product comparison"
+    ]
+  },
+  {
+    "item_id": "item_0443",
+    "emotion": "amazon",
+    "sentence": "For upcoming Forth of July. Love it.",
+    "raw_themes": [
+      "holiday",
+      "positive sentiment"
+    ]
+  },
+  {
+    "item_id": "item_0444",
+    "emotion": "amazon",
+    "sentence": "A little thicker than the stock cover and helps to protect the camera lens a little better as well.",
+    "raw_themes": [
+      "camera protection",
+      "lens protection",
+      "product comparison"
+    ]
+  },
+  {
+    "item_id": "item_0445",
+    "emotion": "amazon",
+    "sentence": "Good quality and would recommend to anyone",
+    "raw_themes": [
+      "product recommendation",
+      "positive feedback",
+      "quality"
+    ]
+  },
+  {
+    "item_id": "item_0446",
+    "emotion": "amazon",
+    "sentence": "So soft, so comfortable and excellent quality. The best winter sheet for sure.",
+    "raw_themes": [
+      "Product Review",
+      "Comfort",
+      "Quality"
+    ]
+  },
+  {
+    "item_id": "item_0447",
+    "emotion": "amazon",
+    "sentence": "We have 3 bulldogs in our house (tough chewers). Most toys and things last less than 4 weeks before they are seriously incapacitated. Not so with these. And all the dogs love them. We will buy more - but fortunately not as often as we have to replace balls and soft toys.",
+    "raw_themes": [
+      "durable dog toys",
+      "dog owner recommendation",
+      "tough chewers"
+    ]
+  },
+  {
+    "item_id": "item_0448",
+    "emotion": "amazon",
+    "sentence": "Great stuff with high quality.",
+    "raw_themes": [
+      "product quality",
+      "positive feedback"
+    ]
+  },
+  {
+    "item_id": "item_0449",
+    "emotion": "amazon",
+    "sentence": "Great for travel!!! I used it to my recent trip to Rome and work great!!!",
+    "raw_themes": [
+      "travel",
+      "product review",
+      "positive experience"
+    ]
+  },
+  {
+    "item_id": "item_0450",
+    "emotion": "amazon",
+    "sentence": "Light, fine mist. Great product.",
+    "raw_themes": [
+      "product review",
+      "positive feedback",
+      "product features"
+    ]
+  },
+  {
+    "item_id": "item_0451",
+    "emotion": "amazon",
+    "sentence": "Love this for working out.The fabric and zipper are durable. Makes my middle section sweat on the elliptical. I have lost weight and needed a smaller size and the brand I got previously was here anymore. This is almost exactly the same. Zippers on these are good.",
+    "raw_themes": [
+      "workout gear",
+      "product review",
+      "weight loss"
+    ]
+  },
+  {
+    "item_id": "item_0452",
+    "emotion": "amazon",
+    "sentence": "The quality as well as the value for the money makes this duvet cover a great find. I also like that it has a zipper rather than buttons. There were some comments on previous reviews that made me think the texture would be on the rough side but I think it's just fine.",
+    "raw_themes": [
+      "product review",
+      "duvet cover",
+      "product features"
+    ]
+  },
+  {
+    "item_id": "item_0453",
+    "emotion": "amazon",
+    "sentence": "Durable and withstand wear and tear",
+    "raw_themes": [
+      "durability",
+      "resilience",
+      "wear and tear"
+    ]
+  },
+  {
+    "item_id": "item_0454",
+    "emotion": "amazon",
+    "sentence": "Beautiful. I love these but they are pretty expensive for the amount you get.",
+    "raw_themes": [
+      "product review",
+      "price",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0455",
+    "emotion": "amazon",
+    "sentence": "Exactly what I needed. Fit. And works perfectly.",
+    "raw_themes": [
+      "product satisfaction",
+      "ease of use",
+      "product fit"
+    ]
+  },
+  {
+    "item_id": "item_0456",
+    "emotion": "amazon",
+    "sentence": "Walkers Shortbread is always a delightful companion to a cuppa tea. The ones in this little tin are even neater because they have the Union Jack stamped on them. The tin is sitting on my nightstand to hold hair ties now. I highly recommend this product.",
+    "raw_themes": [
+      "product review",
+      "shortbread",
+      "collectible tin"
+    ]
+  },
+  {
+    "item_id": "item_0457",
+    "emotion": "amazon",
+    "sentence": "I am very pleased with this purchase. Many compliments and likes about it.",
+    "raw_themes": [
+      "product satisfaction",
+      "positive feedback",
+      "social validation"
+    ]
+  },
+  {
+    "item_id": "item_0458",
+    "emotion": "amazon",
+    "sentence": "These go great in our bathroom",
+    "raw_themes": [
+      "home decor",
+      "bathroom",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0459",
+    "emotion": "amazon",
+    "sentence": "I love it !! It works soo good \uff01I highly recommend this facial steamer to anyone looking for facial steamer.",
+    "raw_themes": [
+      "product review",
+      "facial steamer",
+      "recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0460",
+    "emotion": "amazon",
+    "sentence": "perfect to keep your baby tiny socks from wandering off in lala land...",
+    "raw_themes": [
+      "baby socks",
+      "laundry",
+      "organization"
+    ]
+  },
+  {
+    "item_id": "item_0461",
+    "emotion": "amazon",
+    "sentence": "This collar does a pretty good job for my dogs. I've been buying them for a few years, and they beat any others I have tried, other than the super expensive products.",
+    "raw_themes": [
+      "pet supplies",
+      "product review",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0462",
+    "emotion": "amazon",
+    "sentence": "Awesome sound and comfy!",
+    "raw_themes": [
+      "sound quality",
+      "comfort"
+    ]
+  },
+  {
+    "item_id": "item_0463",
+    "emotion": "amazon",
+    "sentence": "Pro: It really does work. You connect it to your computer and it looks like a flash drive. I created a folder on my computer that I put doorbell sounds in. Then I cut out the sounds that came with this, storing them there, just in case. Then I uploaded the doorbell sounds I wanted. Easy as pie. Also, the doorbell button doesn't require batteries. I assume it's piezoelectric, which means it translates the mechanical energy of pressing the doorbell button into enough electricity to send a signal to the receiver. No batteries to replace, and the button is rated at 200,000 presses before failure. Con: Whoever \"wrote\" the manual didn't speak English. They probably ran it through Google Translate and published that. It's not difficult for a tech to figure out, but if you aren't a tech, find a tech friend before you buy it. For example, the procedure to link the doorbell button to the receiver is very like the procedure to link two Bluetooth devices together. (In fact it may be Bluetooth, not that I am claiming it is.)",
+    "raw_themes": [
+      "custom sounds",
+      "battery-free",
+      "poor documentation"
+    ]
+  },
+  {
+    "item_id": "item_0464",
+    "emotion": "amazon",
+    "sentence": "After unboxing a mini PC that surprisingly came with a European power cable, I was happy to be able to purchase this product at a reasonable price with Prime shipping. It works fine.",
+    "raw_themes": [
+      "power cable",
+      "mini PC",
+      "online shopping"
+    ]
+  },
+  {
+    "item_id": "item_0465",
+    "emotion": "amazon",
+    "sentence": "Very Nice appearing and durable product at very good price. I gave it as gift when my daughter indicated she would like to own one for her out of town work.",
+    "raw_themes": [
+      "product review",
+      "gifting",
+      "work travel"
+    ]
+  },
+  {
+    "item_id": "item_0466",
+    "emotion": "amazon",
+    "sentence": "I have been using this for about a week straight, works great! Would like a slightly longer cord but it is working great for me even with a shorter cord. Great buy for the price!!!!This has made a world of difference. I got so tired of holding the receiver up to my ear.",
+    "raw_themes": [
+      "product review",
+      "cord length",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0467",
+    "emotion": "amazon",
+    "sentence": "These fit perfectly. I'm an XL and these leggings fit like a dream. I love how lightweight they are and buttery soft. Definitely buying more colors.",
+    "raw_themes": [
+      "product review",
+      "clothing fit",
+      "fabric quality"
+    ]
+  },
+  {
+    "item_id": "item_0468",
+    "emotion": "amazon",
+    "sentence": "Easy to put on and take off",
+    "raw_themes": [
+      "ease of use",
+      "installation",
+      "removal"
+    ]
+  },
+  {
+    "item_id": "item_0469",
+    "emotion": "amazon",
+    "sentence": "Nice lights work well, really bright for the power",
+    "raw_themes": [
+      "lighting",
+      "product review",
+      "brightness"
+    ]
+  },
+  {
+    "item_id": "item_0470",
+    "emotion": "amazon",
+    "sentence": "Worked fine . Pre drilled hole and screwed it right in.",
+    "raw_themes": [
+      "installation",
+      "ease of use",
+      "drilling"
+    ]
+  },
+  {
+    "item_id": "item_0471",
+    "emotion": "amazon",
+    "sentence": "I plopped this in my oversized leather tote and it\u2019s been a game-changer. I can find my keys and instantly feel like a more organized human. Totally recommend! If this review was helpful please let me know by clicking the \u201cHelpful\u201d button below the review.",
+    "raw_themes": [
+      "product review",
+      "organization",
+      "recommendation"
+    ]
+  },
+  {
+    "item_id": "item_0472",
+    "emotion": "amazon",
+    "sentence": "I got this to replace my 4 years old Lacie Rugged Mini USB. It works faster than the old one. And USB-C makes it perfect for 2018.",
+    "raw_themes": [
+      "device upgrade",
+      "speed improvement",
+      "USB-C"
+    ]
+  },
+  {
+    "item_id": "item_0473",
+    "emotion": "amazon",
+    "sentence": "The book is well written and easy to understand guide for meal prep recipes. These recipes are delicious and easy to make. I select this book to see its logical cover and get meal prep recipes on the demand of my husband. The book is really deserve highest rating because all of us are highly satisfied with this book thanks.",
+    "raw_themes": [
+      "meal prep",
+      "recipe book",
+      "positive review"
+    ]
+  },
+  {
+    "item_id": "item_0474",
+    "emotion": "amazon",
+    "sentence": "I know this is supposed to be a dish drying rack, but I can\u2019t wait to use it while washing veggies fresh from the garden. This will be perfect for cleaning large batches of vegetables. I also love the way it rolls up and out of the way.",
+    "raw_themes": [
+      "kitchen organization",
+      "vegetable washing",
+      "multi-purpose kitchenware"
+    ]
+  },
+  {
+    "item_id": "item_0475",
+    "emotion": "amazon",
+    "sentence": "This really is a fun game. It goes by, before you know it a hour has come and gone.",
+    "raw_themes": [
+      "engaging gameplay",
+      "time perception",
+      "positive experience"
+    ]
+  },
+  {
+    "item_id": "item_0476",
+    "emotion": "amazon",
+    "sentence": "As I expected. Great pan. I've always wanted a pan similar to the one my mother used when I was a child. Hopefully I will be able to produce meals as tasty as the ones she did. The first steaks came out very good.",
+    "raw_themes": [
+      "cooking",
+      "nostalgia",
+      "family"
+    ]
+  },
+  {
+    "item_id": "item_0477",
+    "emotion": "amazon",
+    "sentence": "The push up design of this sticky bra is great! I don't wear bras like these often so definitely needed and appreciated the directions to put on. Unfortunately, with my small barely A chest these cups are not a winner. If you really are an A or B cup I think this size would be great, and the adhesive was actually comfortable! I've used their nipple covers which work great on my small chest, but like the adhesive of these much better.",
+    "raw_themes": [
+      "sticky bra",
+      "sizing issues",
+      "product review"
+    ]
+  },
+  {
+    "item_id": "item_0478",
+    "emotion": "amazon",
+    "sentence": "This is the one book everyone who is working at managing their stress needs to read. Today when we are all so frenetic with activities, media, and worries, Less Stress Life shows us a simple and extremely effective way to take a breath, step back and reflect, and consider our options to regain control. I love Jamie's writing style. She writes with openness, wisdom, and humor. I was grateful for her stories because I could relate to nearly everyone of them. They gave me perspective and some valuable tips on my own challenges. She is a model for what she writes about. Her book came about as a result of her own process of dealing with myriad stresses from relationship to major health issues. If you loved Don't Sweat the Small Stuff you will love this more !",
+    "raw_themes": [
+      "stress management",
+      "self-help book",
+      "personal growth"
+    ]
+  },
+  {
+    "item_id": "item_0479",
+    "emotion": "amazon",
+    "sentence": "Very sleek and responsive mouse with excellent battery life. Classy looking white & gold color. Not ideal for hardcore gaming but more than adequate for everything else.",
+    "raw_themes": [
+      "mouse review",
+      "peripherals",
+      "tech accessories"
+    ]
+  },
+  {
+    "item_id": "item_0480",
+    "emotion": "amazon",
+    "sentence": "Comfortable, I am able to wear for long periods of time with no swelling or discomfort.",
+    "raw_themes": [
+      "comfort",
+      "extended wear",
+      "physical well-being"
+    ]
+  },
+  {
+    "item_id": "item_0481",
+    "emotion": "amazon",
+    "sentence": "i can't draw free hand so being able to have a little cheat with these stamped pieces is great. good material and good stamping and it washes off.",
+    "raw_themes": [
+      "art techniques",
+      "product quality",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0482",
+    "emotion": "amazon",
+    "sentence": "Helmets are needed in ALL families. I bought this one for my daughter, who is a grandmother of 12 grandchildren who gather at her house. She has a child friendly back yard and cement pad, with all kinds of things to ride and play on",
+    "raw_themes": [
+      "safety",
+      "family gatherings",
+      "children's activities"
+    ]
+  },
+  {
+    "item_id": "item_0483",
+    "emotion": "amazon",
+    "sentence": "So glad Juliet came to her own and got out from her Father's thumb. Braden was such a good son. We went thru the same thing with my Mother and this brought back so many memories.",
+    "raw_themes": [
+      "family relationships",
+      "parental control",
+      "personal growth",
+      "relatability"
+    ]
+  },
+  {
+    "item_id": "item_0484",
+    "emotion": "amazon",
+    "sentence": "This book is a must read. It was recommended by someone and I have absolutely no regrets in buying and reading. I couldn't put the book down. You will feel every characters emotional stance. Awesome!!!",
+    "raw_themes": [
+      "book recommendation",
+      "emotional depth",
+      "engaging read"
+    ]
+  },
+  {
+    "item_id": "item_0485",
+    "emotion": "amazon",
+    "sentence": "This is bit more expensive than the others on the site but worth it. I like the ability to put it into the microwave to warm the water and keep the infuser in the sink.",
+    "raw_themes": [
+      "product review",
+      "convenience",
+      "value for money"
+    ]
+  },
+  {
+    "item_id": "item_0486",
+    "emotion": "amazon",
+    "sentence": "Dog has been on this forever, works great, a lot easier to buy than going to my vet. Recommend",
+    "raw_themes": [
+      "pet medication",
+      "convenience",
+      "positive review"
+    ]
+  },
+  {
+    "item_id": "item_0487",
+    "emotion": "amazon",
+    "sentence": "I stumbled across this show a few weeks before it's final episode aired. Fans of Buffy the Vampire Slayer or similar shows will likely enjoy it. Really disappointed there won't be a season 4- the show really hits it's stride in season 3.",
+    "raw_themes": [
+      "show recommendation",
+      "show cancellation",
+      "fan disappointment"
+    ]
+  },
+  {
+    "item_id": "item_0488",
+    "emotion": "amazon",
+    "sentence": "Best scale ever! Easy to use love it that the data is on my phone. Best ever",
+    "raw_themes": [
+      "smart scale",
+      "data tracking",
+      "ease of use"
+    ]
+  },
+  {
+    "item_id": "item_0489",
+    "emotion": "amazon",
+    "sentence": "AWESOME PRODUCT HIGHLY RECOMMEND",
+    "raw_themes": [
+      "product review",
+      "recommendation",
+      "positive feedback"
+    ]
+  },
+  {
+    "item_id": "item_0490",
+    "emotion": "amazon",
+    "sentence": "We use one for powdered sugar and the other for popcorn seasoning. They are perfect!",
+    "raw_themes": [
+      "baking",
+      "cooking",
+      "kitchen tools"
+    ]
+  },
+  {
+    "item_id": "item_0491",
+    "emotion": "amazon",
+    "sentence": "Love this and put it on everything! chicken, steak, fish, sausage.. always have a bottle!",
+    "raw_themes": [
+      "versatile seasoning",
+      "food flavoring",
+      "cooking ingredient"
+    ]
+  },
+  {
+    "item_id": "item_0492",
+    "emotion": "amazon",
+    "sentence": "It\u2019s a good book. I learned a lot",
+    "raw_themes": [
+      "book review",
+      "learning"
+    ]
+  },
+  {
+    "item_id": "item_0493",
+    "emotion": "amazon",
+    "sentence": "I order the product and it's working for me. I will continue to use it.",
+    "raw_themes": [
+      "product satisfaction",
+      "continued use"
+    ]
+  },
+  {
+    "item_id": "item_0494",
+    "emotion": "amazon",
+    "sentence": "it was good. my fave movie and book of all time.",
+    "raw_themes": [
+      "personal preference",
+      "favorite media",
+      "positive sentiment"
+    ]
+  },
+  {
+    "item_id": "item_0495",
+    "emotion": "amazon",
+    "sentence": "It was perfect!!!! No complaints!!!",
+    "raw_themes": [
+      "satisfaction",
+      "positive feedback"
+    ]
+  },
+  {
+    "item_id": "item_0496",
+    "emotion": "amazon",
+    "sentence": "love this product! cant go wrong with these for camping!",
+    "raw_themes": [
+      "product review",
+      "camping",
+      "positive sentiment"
+    ]
+  },
+  {
+    "item_id": "item_0497",
+    "emotion": "amazon",
+    "sentence": "For my older dogs hip displasia and arthritis. Have given this for quite a while and it has really helped.",
+    "raw_themes": [
+      "pet health",
+      "hip dysplasia",
+      "arthritis"
+    ]
+  },
+  {
+    "item_id": "item_0498",
+    "emotion": "amazon",
+    "sentence": "This is the best case by far in this kind. First I tried the Proof Life for my 2 iPhones and both fail very bad in the quality.",
+    "raw_themes": [
+      "product review",
+      "product comparison",
+      "quality issues"
+    ]
+  },
+  {
+    "item_id": "item_0499",
+    "emotion": "amazon",
+    "sentence": "Love my inkjet this seller is on point with his advertisement good value for the money",
+    "raw_themes": [
+      "product review",
+      "inkjet printer",
+      "seller feedback"
+    ]
+  },
+  {
+    "item_id": "item_0500",
+    "emotion": "amazon",
+    "sentence": "Just what I needed to clean water bottle straws.",
+    "raw_themes": [
+      "cleaning",
+      "kitchen",
+      "water bottles"
+    ]
+  }
+]

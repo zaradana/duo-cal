@@ -1,0 +1,1 @@
+{"model_name": "gpt-4.1-mini", "raw_text": "2", "parsed_label": 2, "parse_success": true, "label_logprobs": {"2": -0.011053952388465405, "1": -4.511054039001465, "3": -12.011054039001465, "4": -26.44855308532715}, "latency_ms": 1285.7157499529421, "token_usage": {"prompt_tokens": 266, "completion_tokens": 1}, "raw_response": null}

@@ -1,0 +1,1 @@
+{"model_name": "mistral-7b-instruct-v3", "raw_text": " 3", "parsed_label": 3, "parse_success": true, "label_logprobs": {"3": -0.6335361, "2": -0.7585361, "4": -7.07103634, "1": -9.35228634, "5": -14.50853634}, "latency_ms": 1171.4717498980463, "token_usage": {"prompt_tokens": 744, "completion_tokens": 2}, "raw_response": null}

@@ -1,0 +1,23 @@
+You are predicting the star rating of the following Amazon product review on a {{label_min}}-{{label_max}} scale.
+
+Scale:
+1 = Hated it
+  Product failed expectations entirely. Defective, misleading, or unusable.
+2 = Disliked it
+  Significant disappointment. Major flaws outweigh any positives.
+3 = It's okay
+  Meets basic expectations but nothing special. Mixed feelings or lukewarm.
+4 = Liked it
+  Good product with minor shortcomings. Satisfied overall.
+5 = Loved it
+  Exceeded expectations. Strong endorsement, highly satisfied.
+
+Consider both the product assessment and the emotional tone.
+Factual complaints about defects indicate lower ratings than mild preference differences.
+Verified purchase language and specific details suggest authentic experience.
+
+{{examples}}Text: "{{sentence}}"
+
+Return exactly one number from this set: {{label_set}}
+
+Do not explain your answer.

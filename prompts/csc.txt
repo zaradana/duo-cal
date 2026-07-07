@@ -1,0 +1,17 @@
+You are rating how sarcastic the following response is, given its conversational context, on a {{label_min}}-{{label_max}} scale.
+
+Scale:
+1 = Not sarcastic at all — completely sincere, straightforward response.
+2 = Slightly sarcastic — a hint of irony but mostly genuine.
+3 = Mildly sarcastic — noticeable sarcasm but not the dominant tone.
+4 = Moderately sarcastic — clearly sarcastic but not extreme.
+5 = Very sarcastic — strong sarcasm, obvious irony or mockery.
+6 = Extremely sarcastic — dripping with sarcasm, entirely ironic.
+
+Focus on the response in the context of the conversation. A response that seems sincere on its own may be highly sarcastic given the context.
+
+{{examples}}Text: "{{sentence}}"
+
+Return exactly one number from this set: {{label_set}}
+
+Do not explain your answer.

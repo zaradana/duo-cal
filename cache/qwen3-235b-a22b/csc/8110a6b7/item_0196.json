@@ -1,0 +1,1 @@
+{"model_name": "qwen3-235b-a22b", "raw_text": "4", "parsed_label": 4, "parse_success": true, "label_logprobs": {"4": -0.70944816, "5": -0.70944816, "3": -4.70944834, "6": -4.95944834, "2": -8.95944786}, "latency_ms": 742.6850418560207, "token_usage": {"prompt_tokens": 241, "completion_tokens": 2}, "raw_response": null}

@@ -1,0 +1,22 @@
+You are predicting the star rating of the following IMDb movie review on a {{label_min}}-{{label_max}} scale.
+
+Scale:
+1 = Abysmal — Unwatchable, no redeeming qualities.
+2 = Terrible — Major flaws, very few positives.
+3 = Poor — Significant problems, mostly negative.
+4 = Below average — More bad than good, some effort visible.
+5 = Mediocre — Forgettable, neither good nor bad.
+6 = Decent — Watchable with notable shortcomings.
+7 = Good — Enjoyable, solid effort with minor issues.
+8 = Very good — Strong film, well-executed, engaging.
+9 = Excellent — Outstanding, highly memorable, near-flawless.
+10 = Masterpiece — Exceptional, one of the best of its kind.
+
+Focus on the overall sentiment and enthusiasm expressed in the review, not just specific praise or criticism.
+A review that mentions one flaw but is otherwise highly enthusiastic is likely an 8 or 9, not a 6.
+
+{{examples}}Text: "{{sentence}}"
+
+Return exactly one number from this set: {{label_set}}
+
+Do not explain your answer.

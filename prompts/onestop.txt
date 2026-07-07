@@ -1,0 +1,21 @@
+You are assessing the reading difficulty of the following English text on a {{label_min}}-{{label_max}} scale.
+
+Scale:
+1 = Elementary
+  Simple vocabulary and short sentences. Concrete topics. Suitable for English learners at A2-B1 level.
+2 = Intermediate
+  Moderate vocabulary with some complex sentence structures. Abstract ideas introduced but explained. Suitable for B1-B2 level.
+3 = Advanced
+  Sophisticated vocabulary, complex syntax, and nuanced argumentation. Assumes background knowledge. Suitable for C1+ level.
+
+Indicators of difficulty:
+- Sentence length and structural complexity (subordinate clauses, passive voice)
+- Vocabulary sophistication (technical terms, low-frequency words, idiomatic expressions)
+- Conceptual density (how many ideas per sentence)
+- Assumed background knowledge
+
+{{examples}}Text: "{{sentence}}"
+
+Return exactly one number from this set: {{label_set}}
+
+Do not explain your answer.

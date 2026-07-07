@@ -1,0 +1,1 @@
+{"model_name": "gpt-4o", "raw_text": "4", "parsed_label": 4, "parse_success": true, "label_logprobs": {"4": -0.3491874933242798, "3": -1.4898124933242798, "5": -2.6773123741149902, "2": -7.84918737411499, "6": -8.614812850952148, "1": -12.239812850952148}, "latency_ms": 511.54545904137194, "token_usage": {"prompt_tokens": 217, "completion_tokens": 1}, "raw_response": null}

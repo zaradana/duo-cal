@@ -1,0 +1,1 @@
+{"model_name": "llama-3.3-70b", "raw_text": "9", "parsed_label": 9, "parse_success": true, "label_logprobs": {"9": -0.00023779, "10": -8.34398746, "8": -22.50023842}, "latency_ms": 515.7250419724733, "token_usage": {"prompt_tokens": 444, "completion_tokens": 2}, "raw_response": null}

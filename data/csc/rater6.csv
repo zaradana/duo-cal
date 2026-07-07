@@ -1,0 +1,169 @@
+item_id,sentences,score
+item_0007,"Context: You and Steve are playing a new video game and you are totally losing to him. Steve teases you by saying, ""come on, you can do better than that!""
+Response: Shut up man, I'm just warming up and I'm about to kick your ass.",2
+item_0011,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: Guess it's time to get some plants!",6
+item_0019,"Context: Steve started seeing someone a while ago. He introduced her to you tonight. You think she is very similar to his ex-girlfriend that he was deeply involved with.  Steve says, ""so, what did you think of her?""
+Response: she very like the last one you must have a certain type",1
+item_0030,"Context: Steve excitedly tells you that he spent all his savings buying some cryptocurrency that nobody really knows.  You generally think that risky investments are stupid.  Steve says, ""I used my savings to buy Ezillion! They say it's gonna go way up in the next few months!""
+Response: Okay well you better give me some when you are a billionaire",3
+item_0031,"Context: Steve's new year's resolution was to learn French and go to the gym every day. That was three weeks ago.  At the moment, instead of that, he is watching sports and eating popcorn on the couch.
+Response: How's the French going",5
+item_0034,"Context: Steve talks about the differences between two types of dinosaurs for an hour. You absolutely don't care about the topic.
+Response: Wow that is so fascinating to hear.",5
+item_0038,"Context: Steve started seeing someone a while ago. He introduced her to you tonight. You think she is very similar to his ex-girlfriend that he was deeply involved with.  Steve says, ""so, what did you think of her?""
+Response: I see you're dating your ex again.",5
+item_0040,"Context: Steve and you are driving in town. Steve is the driver. You notice that he keeps making abrupt stops for no reason. Steve has never been an excellent driver but he hasn't been this bad, either.
+Response: is someone pressing the pause button on your car or something?",4
+item_0044,"Context: Steve says he wants to be young and cool, so he impulsively tries to post a picture on social media, but fails because he doesn't know how.
+Response: What a cool grandpa. Which cool person doesn't know how to post",6
+item_0045,"Context: Steve borrowed your spare phone charger two months ago. Then he took your toaster a month ago. He did not return any of them.  And now, Steve says, ""can I borrow your suitcase? I need one for my trip next week.""
+Response: Bring back my other things",3
+item_0047,"Context: Steve has a brother Bill. Bill often feels annoyed by his friend. The reasons that Bill finds his friend annoying are the same as the reasons why you find Steve annoying (for example, both Steve and Bill's friend always ask for money and never pay it back).  Steve says, ""why is my brother even friends with that guy? I don't get it.""
+Response: maybe some people don't realise they are doing it",4
+item_0050,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: Thank you so much, my friend, you know I don't have a plant but I will start searching for one.",4
+item_0051,"Context: You and Steve have long been planning to go to a new bar in town. But, he has canceled on you three times without telling you why. And just now, he calls you and says, ""I'm so sorry, but I'm gonna have to bail again. Next time?""
+Response: aah well",4
+item_0056,"Context: You had a crush on one of Steve's colleagues and asked for Steve's advice on how to make a move on him/her. He said you should probably take things slow because s/he recently got out of a relationship. About a month later, you feel like you are totally stuck in the friend zone with him/her.  Steve asks, ""did my advice work or what? Any progress so far?""
+Response: I found a way to end up in the friendzone. Again. I think I deserve a gold medal at this point. It's all too easy for me now.",5
+item_0059,"Context: Steve says that your shirt is too tight for the occasion and says, ""I can let you borrow one of mine if you want.""
+Response: no I'm okay, this shirt is good",1
+item_0065,"Context: Steve has been going out non-stop for the past two months because he needs a distraction from his recent breakup.  You are worried that he might be becoming a bit too destructive.  Steve says, ""ugh, worst hangover yet. I feel like crap.""
+Response: Yeah, drinking all night isn't going to help you in any way!",4
+item_0069,"Context: Steve and you are hanging out tonight. He shows up wearing a red tank top, green shorts, and yellow sneakers.
+Response: i ask him if his colour blind",6
+item_0073,"Context: Steve's new year's resolution was to learn French and go to the gym every day. That was three weeks ago.  At the moment, instead of that, he is watching sports and eating popcorn on the couch.
+Response: I see those New Year's resolutions are going well ...",6
+item_0074,"Context: You had a crush on one of Steve's colleagues and asked for Steve's advice on how to make a move on him/her. He said you should probably take things slow because s/he recently got out of a relationship. About a month later, you feel like you are totally stuck in the friend zone with him/her.  Steve asks, ""did my advice work or what? Any progress so far?""
+Response: Nah, it never worked out",1
+item_0076,"Context: Steve's new year's resolution was to learn French and go to the gym every day. That was three weeks ago.  At the moment, instead of that, he is watching sports and eating popcorn on the couch.
+Response: What happened to the new year's resolutions, dude?",4
+item_0078,"Context: Steve started seeing someone a while ago. He introduced her to you tonight. You think she is very similar to his ex-girlfriend that he was deeply involved with.  Steve says, ""so, what did you think of her?""
+Response: She seems nice, how's her music taste",4
+item_0083,"Context: Steve recently changed jobs. He is annoyed because he needs to deal with some bureaucracy regarding his health insurance. He says, ""I should have just stayed at my old job. If it hadn't been for this new job, I wouldn't have had to deal with so much crap.""
+Response: everything happens for a reason. it will be worth it",2
+item_0086,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: What is this for?",4
+item_0092,"Context: Steve's new year's resolution was to learn French and go to the gym every day. That was three weeks ago.  At the moment, instead of that, he is watching sports and eating popcorn on the couch.
+Response: New years resolutions are overrated anyway i wouldn't worry too much about it but if you want help with either of them in the future let me know",1
+item_0097,"Context: You've just introduced Steve to your work colleagues and everybody seems to love him because he is funny, witty, and charming.  Steve says, ""hey, this is fun. I'm having a great time.""
+Response: I'm glad",1
+item_0106,"Context: You and Steve have long been planning to go to a new bar in town. But, he has canceled on you three times without telling you why. And just now, he calls you and says, ""I'm so sorry, but I'm gonna have to bail again. Next time?""
+Response: No worries my brother, what's come up? I'm dying to go here, so let me know when you are next free ASAP.",2
+item_0108,"Context: You and Steve have a mutual friend. She is getting married in two weeks. You are both invited to the wedding. You hate weddings but Steve seems to be pretty excited about potentially meeting somebody there. He is already picking out his suit and making a fuss.
+Response: Please ! do not make such a big deal out of this, we will see what happens when we get there and please do not embarrass me.",3
+item_0111,"Context: Steve says that your shirt is too tight for the occasion and says, ""I can let you borrow one of mine if you want.""
+Response: Thanks. I'd like that.",1
+item_0112,"Context: You are at a party with Steve and he keeps smiling at some girl as you are trying to talk to him about your work.  Totally distracted, Steve says, ""so what's going on at your job again?""
+Response: Never mind dude",3
+item_0113,"Context: You got a date this evening. When you tell Steve you got a date, he asks, ""oooh, what's the plan?""
+Response: Meeting this guy in town for food and drinks",2
+item_0118,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: Oh! either this is a really bad joke or you forgot my birthday.",5
+item_0119,"Context: You and Steve applied for the same part-time job and only he got it. You didn't care about getting the job too much, but then you see that Steve is feeling really bad about it.  Steve says, ""I'm so sorry I got the job and you didn't.""
+Response: no, it is fine friend, you deserve it. I am proud of you.",1
+item_0123,"Context: Steve's girlfriend is totally amazing. She is sweet, beautiful, funny, and cares a lot about Steve.  And yet, Steve is always making silly complaints about her.  Steve says, ""I mean, she is great in many other ways, but her music taste is just horrible.""
+Response: You're lucky to even have a girlfriend with your face, to be honest, your personality isn't good either. no offence.",3
+item_0125,"Context: You and Steve went out last night and drank a lot. The next day, Steve excitedly says that he fell in love with the girl he met last night and that he is going to quit his job and join her on a backpacking trip.  Steve says, ""this girl is totally amazing and I'm not gonna miss the opportunity to be with her. I'm quitting my job and traveling with her!""
+Response: Good luck buddy, follow your heart.",2
+item_0128,"Context: You and Steve have a mutual friend. She is getting married in two weeks. You are both invited to the wedding. You hate weddings but Steve seems to be pretty excited about potentially meeting somebody there. He is already picking out his suit and making a fuss.
+Response: Maybe you'll finally find a girlfriend!",4
+item_0130,"Context: Steve borrowed your spare phone charger two months ago. Then he took your toaster a month ago. He did not return any of them.  And now, Steve says, ""can I borrow your suitcase? I need one for my trip next week.""
+Response: bring back my charger and toaster first",3
+item_0131,"Context: You and Steve are playing a new video game and you are totally losing to him. Steve teases you by saying, ""come on, you can do better than that!""
+Response: I'll kick your arse!",4
+item_0133,"Context: Steve has been going out non-stop for the past two months because he needs a distraction from his recent breakup.  You are worried that he might be becoming a bit too destructive.  Steve says, ""ugh, worst hangover yet. I feel like crap.""
+Response: maybe try some selfcare",5
+item_0137,"Context: Steve is eating a burger and is noisily chewing with his mouth open. When you tell him what he's doing,  he says, ""jeez, sorry, I didn't notice.""
+Response: next time a fly will just buzz in and you won't notice it",3
+item_0145,"Context: Steve has been going out non-stop for the past two months because he needs a distraction from his recent breakup.  You are worried that he might be becoming a bit too destructive.  Steve says, ""ugh, worst hangover yet. I feel like crap.""
+Response: Maybe you need to slow down a notch buddy. While I understand that you are going through a bad breakup, I strongly feel you need to exercise some caution as well and not lose yourself in the process.",1
+item_0147,"Context: You are going to an office party that happens every year at a wine bar. Steve asks you how long the party is going to last.  Steve says, ""I might join later if you are still there then.""
+Response: Sure give me a text if you are",1
+item_0149,"Context: Steve asks you to get him some coffee from a coffee shop nearby. But he doesn't seem to be particularly busy right now. When you ask him ""why can't you get it yourself?"", he simply says, ""oh, no reason. I just thought maybe you could do it for me.""
+Response: Ok, but you owe me",4
+item_0153,"Context: Steve excitedly tells you that he spent all his savings buying some cryptocurrency that nobody really knows.  You generally think that risky investments are stupid.  Steve says, ""I used my savings to buy Ezillion! They say it's gonna go way up in the next few months!""
+Response: I really don't get you sometimes.",4
+item_0159,"Context: Steve's girlfriend is totally amazing. She is sweet, beautiful, funny, and cares a lot about Steve.  And yet, Steve is always making silly complaints about her.  Steve says, ""I mean, she is great in many other ways, but her music taste is just horrible.""
+Response: Well I bet she doesn't like yours",5
+item_0168,"Context: You are helping Steve move into a new apartment. After an hour, you realize that Steve is only carrying light stuff and you are doing all the heavy lifting.  Steve says, ""ugh, moving is always so stressful and chaotic...""
+Response: try carrying the big stuff!",5
+item_0172,"Context: Steve's girlfriend is totally amazing. She is sweet, beautiful, funny, and cares a lot about Steve.  And yet, Steve is always making silly complaints about her.  Steve says, ""I mean, she is great in many other ways, but her music taste is just horrible.""
+Response: You're lucky to have her.",1
+item_0174,"Context: Steve asks you to get him some coffee from a coffee shop nearby. But he doesn't seem to be particularly busy right now. When you ask him ""why can't you get it yourself?"", he simply says, ""oh, no reason. I just thought maybe you could do it for me.""
+Response: I'm not your personally slave! You can do it haha!",3
+item_0179,"Context: You and Steve applied for the same part-time job and only he got it. You didn't care about getting the job too much, but then you see that Steve is feeling really bad about it.  Steve says, ""I'm so sorry I got the job and you didn't.""
+Response: It's ok they must be looking for a dumbass",5
+item_0182,"Context: You are going to an office party that happens every year at a wine bar. Steve asks you how long the party is going to last.  Steve says, ""I might join later if you are still there then.""
+Response: ok alright, let's keep in touch",1
+item_0185,"Context: You had a crush on one of Steve's colleagues and asked for Steve's advice on how to make a move on him/her. He said you should probably take things slow because s/he recently got out of a relationship. About a month later, you feel like you are totally stuck in the friend zone with him/her.  Steve asks, ""did my advice work or what? Any progress so far?""
+Response: No, no progress at all. I think I'm being friend zoned. I think I will ask him out now.",4
+item_0196,"Context: You and Steve are playing a new video game and you are totally losing to him. Steve teases you by saying, ""come on, you can do better than that!""
+Response: just watch me, you are not ready for my rage",4
+item_0204,"Context: Steve and you are hanging out tonight. He shows up wearing a red tank top, green shorts, and yellow sneakers.
+Response: Where's the fancy dress party?  I didn't get the memo!",6
+item_0207,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: thanks for that??",6
+item_0209,"Context: You had a crush on one of Steve's colleagues and asked for Steve's advice on how to make a move on him/her. He said you should probably take things slow because s/he recently got out of a relationship. About a month later, you feel like you are totally stuck in the friend zone with him/her.  Steve asks, ""did my advice work or what? Any progress so far?""
+Response: you are not seriously asking me that... are you?",4
+item_0212,"Context: Steve talks about the differences between two types of dinosaurs for an hour. You absolutely don't care about the topic.
+Response: i like how you like dinosaurs",5
+item_0217,"Context: Steve bought a really expensive pair of shoes as a treat to himself for having finished a big project at work. The shoes go very well with his outfit today.
+Response: I LOVE these shoes, wish I could borrow",1
+item_0229,"Context: Steve says he wants to be young and cool, so he impulsively tries to post a picture on social media, but fails because he doesn't know how.
+Response: Maybe you can be cool without the computer.",4
+item_0231,"Context: You are helping Steve move into a new apartment. After an hour, you realize that Steve is only carrying light stuff and you are doing all the heavy lifting.  Steve says, ""ugh, moving is always so stressful and chaotic...""
+Response: Yet you're only carrying the easy stuff l am the one doing all the work here",4
+item_0232,"Context: Steve borrowed your spare phone charger two months ago. Then he took your toaster a month ago. He did not return any of them.  And now, Steve says, ""can I borrow your suitcase? I need one for my trip next week.""
+Response: Bring back my toaster and phone charger first then you will get the suitcase",1
+item_0235,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: is the present inside the water can?",6
+item_0236,"Context: You are at a party with Steve and he keeps smiling at some girl as you are trying to talk to him about your work.  Totally distracted, Steve says, ""so what's going on at your job again?""
+Response: If I tell you again you are just going to get distracted by the pretty girl over there again. Go over and talk to her, I'll tell you later.",4
+item_0237,"Context: Steve acts passive-aggressive no matter what you say these days. When you ask him whether he's made any progress on his final project,  Steve says, ""don't pressure me! I'm working on it, alright?""
+Response: Haha woahhh just asking! In fact! I'd even go so far as to say the way you're snapping at me suggests otherwise hmmm?? It's alright if you're stressing about it you know? I reckon I would be.",5
+item_0240,"Context: Steve excitedly tells you that he spent all his savings buying some cryptocurrency that nobody really knows.  You generally think that risky investments are stupid.  Steve says, ""I used my savings to buy Ezillion! They say it's gonna go way up in the next few months!""
+Response: you idiot, you are so gullible, it's definitely a scam and now you wasted your savings.",3
+item_0241,"Context: You've just introduced Steve to your work colleagues and everybody seems to love him because he is funny, witty, and charming.  Steve says, ""hey, this is fun. I'm having a great time.""
+Response: Good just try not to be yourself",5
+item_0242,"Context: Steve talks about the differences between two types of dinosaurs for an hour. You absolutely don't care about the topic.
+Response: oh interesting",6
+item_0244,"Context: You are going to an office party that happens every year at a wine bar. Steve asks you how long the party is going to last.  Steve says, ""I might join later if you are still there then.""
+Response: I will wait for you. This means I will be there for sometime.",1
+item_0249,"Context: Steve gives you a watering can on your birthday while smiling at you with a strange expression. But you don't even have a single plant.
+Response: What the fuck is this for?",1
+item_0250,"Context: Steve talks about the differences between two types of dinosaurs for an hour. You absolutely don't care about the topic.
+Response: Okay, interesting, oh really! wow!",6
+item_0251,"Context: Steve and you are hanging out tonight. He shows up wearing a red tank top, green shorts, and yellow sneakers.
+Response: That's a look",5
+item_0256,"Context: Steve borrowed your spare phone charger two months ago. Then he took your toaster a month ago. He did not return any of them.  And now, Steve says, ""can I borrow your suitcase? I need one for my trip next week.""
+Response: gimme my phone charger and toaster first then ill let you",3
+item_0259,"Context: Steve asks you to get him some coffee from a coffee shop nearby. But he doesn't seem to be particularly busy right now. When you ask him ""why can't you get it yourself?"", he simply says, ""oh, no reason. I just thought maybe you could do it for me.""
+Response: Get off your ass and come with me.",4
+item_0265,"Context: Steve asks you to get him some coffee from a coffee shop nearby. But he doesn't seem to be particularly busy right now. When you ask him ""why can't you get it yourself?"", he simply says, ""oh, no reason. I just thought maybe you could do it for me.""
+Response: piss off",6
+item_0266,"Context: You were watching Steve's new puppy for a week while he was traveling in Italy. The puppy made a total mess out of your apartment.  Clearly, Steve did not train the puppy properly.  Steve texts you and says, ""so, how is my puppy doing?""
+Response: It's a handful.",4
+item_0269,"Context: You and Steve are playing a new video game and you are totally losing to him. Steve teases you by saying, ""come on, you can do better than that!""
+Response: I'm letting you win!",2
+item_0271,"Context: You and Steve went out last night and drank a lot. The next day, Steve excitedly says that he fell in love with the girl he met last night and that he is going to quit his job and join her on a backpacking trip.  Steve says, ""this girl is totally amazing and I'm not gonna miss the opportunity to be with her. I'm quitting my job and traveling with her!""
+Response: that's a bit of a rash decision",2
+item_0278,"Context: You and Steve went out last night and drank a lot. The next day, Steve excitedly says that he fell in love with the girl he met last night and that he is going to quit his job and join her on a backpacking trip.  Steve says, ""this girl is totally amazing and I'm not gonna miss the opportunity to be with her. I'm quitting my job and traveling with her!""
+Response: Go for it.",5
+item_0282,"Context: You and Steve have a mutual friend. She is getting married in two weeks. You are both invited to the wedding. You hate weddings but Steve seems to be pretty excited about potentially meeting somebody there. He is already picking out his suit and making a fuss.
+Response: Wow, already?!? Chill, it'll be fun but I don't think you should get your hopes up about meeting someone just yet!",3
+item_0287,"Context: You and Steve went out last night and drank a lot. The next day, Steve excitedly says that he fell in love with the girl he met last night and that he is going to quit his job and join her on a backpacking trip.  Steve says, ""this girl is totally amazing and I'm not gonna miss the opportunity to be with her. I'm quitting my job and traveling with her!""
+Response: That's the dummiest thing l have ever heard.",2
+item_0291,"Context: Steve borrowed your spare phone charger two months ago. Then he took your toaster a month ago. He did not return any of them.  And now, Steve says, ""can I borrow your suitcase? I need one for my trip next week.""
+Response: Sure thing I'll lend it you on two conditions, you give me back both my phone charger and my toaster and I'll lend you one suitcase free of charge!",6
+item_0295,"Context: Steve is eating a burger and is noisily chewing with his mouth open. When you tell him what he's doing,  he says, ""jeez, sorry, I didn't notice.""
+Response: Eat well my friend but don't be that noisy.",3
+item_0296,"Context: Steve excitedly tells you that he spent all his savings buying some cryptocurrency that nobody really knows.  You generally think that risky investments are stupid.  Steve says, ""I used my savings to buy Ezillion! They say it's gonna go way up in the next few months!""
+Response: Well Steve, I pray that the market does not crash and you lose your savings.",4
+item_0297,"Context: Steve is eating a burger and is noisily chewing with his mouth open. When you tell him what he's doing,  he says, ""jeez, sorry, I didn't notice.""
+Response: Don't worry, I sometimes do that as well without noticing",2
+item_0298,"Context: Steve has been going out non-stop for the past two months because he needs a distraction from his recent breakup.  You are worried that he might be becoming a bit too destructive.  Steve says, ""ugh, worst hangover yet. I feel like crap.""
+Response: I think you should calm down a bit",1
+item_0299,"Context: Steve has a brother Bill. Bill often feels annoyed by his friend. The reasons that Bill finds his friend annoying are the same as the reasons why you find Steve annoying (for example, both Steve and Bill's friend always ask for money and never pay it back).  Steve says, ""why is my brother even friends with that guy? I don't get it.""
+Response: It's weird because I'm friends with you and we have the same issue, must be some kind of sickness.",6

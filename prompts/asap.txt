@@ -1,0 +1,16 @@
+You are scoring a student essay on a {{label_min}}-{{label_max}} ordinal scale for overall writing quality.
+
+Scale:
+{{label_min}} = Very poor — major problems with organization, development, and language
+{{label_max}} = Excellent — sophisticated, well-organized, with strong language use
+
+Rate holistic quality, considering:
+- Organization and structure
+- Development of ideas and use of evidence
+- Language control (vocabulary, sentence variety, mechanics)
+
+{{examples}}Text: "{{sentence}}"
+
+Return exactly one number from this set: {{label_set}}
+
+Do not explain your answer.

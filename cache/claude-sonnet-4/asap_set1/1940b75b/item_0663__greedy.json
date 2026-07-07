@@ -1,0 +1,1 @@
+{"model_name": "claude-sonnet-4", "raw_text": "1", "parsed_label": 1, "parse_success": true, "label_logprobs": null, "latency_ms": 1047.6972910109907, "token_usage": {"prompt_tokens": 411, "completion_tokens": 2}, "raw_response": null}

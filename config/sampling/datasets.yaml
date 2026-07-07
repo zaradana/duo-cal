@@ -1,0 +1,85 @@
+# Sampling experiment datasets
+# Claude N=5 sampling validation
+
+datasets:
+  onestop:
+    label_min: 1
+    label_max: 3
+    description: "OneStopEnglish reading difficulty (1=Ele, 2=Int, 3=Adv)"
+    prompt_template: prompts/onestop.txt
+    experts: [expert1]
+    crowd_raters: []
+    sample_size: 150
+    source: onestop
+
+  asap_set3:
+    label_min: 1
+    label_max: 4
+    description: "ASAP essay scoring set 3 (1=very poor, 4=excellent)"
+    prompt_template: prompts/asap.txt
+    experts: [rater1, rater2]
+    crowd_raters: []
+    sample_size: 200
+    source: asap
+    source_path: data/asap/training_set_rel3.tsv
+
+  amazon:
+    label_min: 1
+    label_max: 5
+    description: "Amazon review star rating (1-5)"
+    prompt_template: prompts/amazon.txt
+    experts: [expert1]
+    crowd_raters: []
+    sample_size: 250
+    source: amazon
+    
+  asap_set1:
+    label_min: 1
+    label_max: 6
+    description: "ASAP essay scoring set 1 (1=very poor, 6=excellent)"
+    prompt_template: prompts/asap.txt
+    experts: [rater1, rater2]
+    crowd_raters: []
+    sample_size: 300
+    source: asap
+    source_path: data/asap/training_set_rel3.tsv
+
+  asap_set5:
+    label_min: 1
+    label_max: 5
+    description: "ASAP essay scoring set 5 (1=very poor, 5=excellent)"
+    prompt_template: prompts/asap.txt
+    experts: [rater1, rater2]
+    crowd_raters: []
+    sample_size: 250
+    source: asap
+    source_path: data/asap/training_set_rel3.tsv
+
+  csc:
+    label_min: 1
+    label_max: 6
+    description: "Sarcasm rating on Likert 1-6 scale (1=not sarcastic, 6=extremely sarcastic)"
+    prompt_template: prompts/csc.txt
+    experts: [rater1, rater2, rater3, rater4, rater5, rater6]
+    crowd_raters: []
+    sample_size: 300
+    source: csc
+
+  imdb:
+    label_min: 1
+    label_max: 10
+    description: "IMDb movie review star rating (1-10)"
+    prompt_template: prompts/imdb.txt
+    experts: [expert1]
+    crowd_raters: []
+    sample_size: 500
+    source: imdb
+
+  paraphrase:
+    label_min: 1
+    label_max: 11
+    description: "Question pair similarity on shifted Likert scale (1=completely different, 11=exact paraphrase)"
+    prompt_template: prompts/paraphrase.txt
+    experts: [rater1, rater2, rater3, rater4]
+    crowd_raters: []
+    source: paraphrase
